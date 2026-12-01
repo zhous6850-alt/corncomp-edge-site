@@ -3,3 +3,6 @@ Allow: /
 Disallow: /api/
 
 Sitemap: https://corn-comp.com/sitemap.xml
+
+User-agent: Google-Extended
+Allow: /
