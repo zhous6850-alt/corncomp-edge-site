@@ -1,0 +1,39 @@
+---
+import { PAPER_FOOD_BOX_SIZE_ROWS, PAPER_FOOD_BOX_SIZE_TEXT } from '../data/paper-food-box-size-table.mjs';
+import { englishInventory, localizedEntry } from '../lib/localization.mjs';
+import { contentText } from '../lib/content-routes.mjs';
+const { language = 'en' } = Astro.props;
+const t = PAPER_FOOD_BOX_SIZE_TEXT[language];
+const marks = { k05: '¹', confirm: '²', lw: '³', inferred: '†' };
+const inventory = englishInventory();
+const rows = t ? PAPER_FOOD_BOX_SIZE_ROWS.map((row) => {
+  const product = inventory.find((item) => item.type === 'product' && item.slug === row.slug);
+  const entry = language === 'en' ? product : localizedEntry(language, product.contentKey);
+  return { ...row, title: contentText(entry.title), route: entry.route };
+}) : [];
+---
+{t && <section class="size-summary" aria-labelledby="size-summary-title">
+  <p class="eyebrow">{t.eyebrow}</p>
+  <h2 id="size-summary-title">{t.title}</h2>
+  <p>{t.intro}</p>
+  <div class="size-summary-scroll" role="region" aria-labelledby="size-summary-title" tabindex="0"><table>
+    <thead><tr>{t.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+    <tbody>{rows.map((row) => <tr>
+      <th scope="row"><a href={row.route}>{row.title}</a></th>
+      <td>{row.sizes}</td>
+      <td>{row.top}{row.marks.includes('lw') && <sup>{marks.lw}</sup>}{row.slug === 'two-compartment-paper-tray' && <sup>{marks.inferred}</sup>}</td>
+      <td>{row.height}{row.slug === 'two-compartment-paper-tray' && <sup>{marks.inferred}</sup>}</td>
+      <td>{row.use ? t.use[row.use] : t.none}{row.marks.filter((m) => m === 'k05' || m === 'confirm' || (m === 'inferred')).map((m) => <sup>{marks[m]}</sup>)}</td>
+    </tr>)}</tbody>
+  </table></div>
+  <ul class="size-summary-notes">
+    <li><sup>¹</sup> {t.notes.k05}</li>
+    <li><sup>²</sup> {t.notes.confirm}</li>
+    <li><sup>³</sup> {t.notes.lw}</li>
+    <li><sup>†</sup> {t.notes.inferred}</li>
+    <li>{t.notes.dash}</li>
+  </ul>
+</section>}
+<style>
+  .size-summary{margin:48px 0;padding-top:40px;border-top:1px solid #d4ddcf}.size-summary h2{margin:8px 0 12px}.size-summary>p:not(.eyebrow){max-width:760px;line-height:1.7;color:#5d6a5c}.size-summary-scroll{overflow-x:auto}.size-summary table{width:100%;border-collapse:collapse;font-size:14px;min-width:720px}.size-summary th,.size-summary td{text-align:left;padding:10px 12px;border-bottom:1px solid #e1e6dc;vertical-align:top}.size-summary thead th{font-size:12px;letter-spacing:.02em;background:#f3f5ef}.size-summary td:nth-child(2),.size-summary td:nth-child(3),.size-summary td:nth-child(4){white-space:nowrap}.size-summary-notes{list-style:none;padding:0;margin:14px 0 0;font-size:12px;line-height:1.6;color:#5d6a5c}
+</style>
