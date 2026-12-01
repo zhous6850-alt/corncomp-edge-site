@@ -21,6 +21,7 @@ import FoodCategoryLanding from '../components/FoodCategoryLanding.astro';
 import { SERVICE_CATEGORY_PREVIEWS } from '../data/service-category-preview.mjs';
 import { BAGASSE_CATEGORY_PREVIEWS } from '../data/bagasse-category-preview.mjs';
 import ProductGroupLanding from '../components/ProductGroupLanding.astro';
+import PaperFoodBoxSizeTable from '../components/PaperFoodBoxSizeTable.astro';
 import mediaInventory from '../data/media.json';
 import { PRODUCT_DIRECTORY_TITLES } from '../data/product-directory.mjs';
 import { mediaFor, mediaListFor } from '../lib/visual-media.mjs';
@@ -136,6 +137,7 @@ const visibleTitle = (value) => contentText(value);
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={routeFor(language, 'home')}>{homeLabel}</a><span>/</span><a href={routeFor(language, 'architecture:products')}>{productsLabel}</a><span>/</span><a href={localizedArchitecture(architectureGroup.route).route}>{visibleTitle(localizedArchitecture(architectureGroup.route).title)}</a><span>/</span><span>{visibleTitle(page.title)}</span></nav>
       <PageHero eyebrow={visibleTitle(localizedArchitecture(architectureGroup.route).title)} title={visibleTitle(page.title)} intro={page.intro} media={categoryMedia(architectureCategory)} compact actions={[{ href: `${contactRoute}?category=${encodeURIComponent(page.title)}&source=${encodeURIComponent(page.route)}`, label: ui.requestQuote }]} />
       <div class="product-grid category-product-grid">{architectureProducts.map((item) => { const localizedItem = localizedEntry(language, item.contentKey); return <EditorialCard title={visibleTitle(localizedItem.title)} href={localizedItem.route} media={productMedia(item)} label={visibleTitle(page.title)} />; })}</div>
+      {architectureCategory.slug === 'paper-food-boxes' && <PaperFoodBoxSizeTable language={language} />}
       <section class="buying-guidance"><div><p class="eyebrow">{sourcingLabel}</p><h2>{b2bLabel}</h2></div><div class="architecture-grid">{page.sections.map((section) => <article class="architecture-card"><h3>{section.title}</h3><p>{section.text}</p></article>)}</div></section>
     </section> : architecture.kind === 'product-group' && ['cups-bowls','food-boxes-containers','bagasse','foodservice-supplies'].includes(architectureGroup.slug) ? <ProductGroupLanding group={architectureGroup.slug} page={page} language={language} /> : architecture.kind === 'product-group' ? <section class="content-shell architecture-page"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href={routeFor(language, 'home')}>{homeLabel}</a><span>/</span><a href={routeFor(language, 'architecture:products')}>{productsLabel}</a><span>/</span><span>{visibleTitle(page.title)}</span></nav>
       <PageHero eyebrow={ui.productGroup} title={visibleTitle(page.title)} intro={page.intro} media={mediaFor(contentKey, language)} compact />
