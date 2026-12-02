@@ -11,6 +11,7 @@ import { SUPPORTED_LANGUAGES, allLocalizedEntries, englishInventory, localizedEn
 import { assertFactParity, productForLanguage } from './product-facts.mjs';
 import { canonicalUrl } from './routes.mjs';
 import { contentText, localizeInternalLinks, normalizeBodyHeadings } from './content-routes.mjs';
+import { blogCoverAlt, blogCoverPath } from './blog-media.mjs';
 import records from '../data/records.json' with { type: 'json' };
 import { PRODUCT_CATEGORIES, PRODUCT_GROUPS, categoryForProduct } from './site-architecture.mjs';
 
@@ -523,8 +524,9 @@ test('blog articles retain imported content and expose working heading navigatio
       assert.match(coverImage, /width="\d+"/);
       assert.match(coverImage, /height="\d+"/);
       assert.match(coverImage, /loading="eager"/);
-      const imageAlt = certificatePreview ? 'BRCGS / FSC / ISO 9001 / BPI' : language === 'en' ? post.featuredMedia.alt : entry.alt;
-      if (!generatedCover) assert.ok(contentText(hero.match(/<img[^>]+alt="([^"]*)"/)?.[1]).includes(imageAlt), `${entry.route}: localized cover alt`);
+      const coverAlt = hero.match(/<img[^>]+alt="([^"]*)"/)?.[1];
+      if (generatedCover || certificatePreview) assert.equal(coverAlt, blogCoverAlt(post, language), `${entry.route}: cover alt`);
+      else assert.ok(contentText(coverAlt).includes(language === 'en' ? post.featuredMedia.alt : entry.alt), `${entry.route}: localized cover alt`);
       const original = normalizeBodyHeadings(localizeInternalLinks(language === 'en' ? post.body : entry.bodyHtml, language, entry.route));
       const body = html.match(/<div class="wordpress-content blog-article__body">([\s\S]*?)<\/div>\s*<\/div>/)?.[1] || '';
       assert.equal(contentText(body), contentText(original), `${entry.route}: imported article copy intact`);
@@ -536,8 +538,14 @@ test('blog articles retain imported content and expose working heading navigatio
       for (const [, id, title] of headings) assert.ok(navigation.includes(`href="#${id}"`) && contentText(navigation).includes(contentText(title)), `${entry.route}: contents link target`);
       const related = html.match(/<section class="blog-related"[^>]*>[\s\S]*?<\/section>/)?.[0] || '';
       assert.ok(related.includes(labels[language][1]));
-      const expected = posts.filter(({ contentKey }) => contentKey !== post.contentKey).slice(0, 3).map(({ contentKey }) => routeFor(language, contentKey));
-      assert.deepEqual([...related.matchAll(/<a href="([^"]+)"/g)].map(([, href]) => href), expected);
+      const expectedRelated = posts.filter(({ contentKey }) => contentKey !== post.contentKey).slice(0, 3);
+      assert.deepEqual([...related.matchAll(/<a href="([^"]+)"/g)].map(([, href]) => href), expectedRelated.map(({ contentKey }) => routeFor(language, contentKey)));
+      for (const other of expectedRelated) {
+        const expectedAlt = blogCoverAlt(other, language);
+        if (!expectedAlt) continue;
+        const img = [...related.matchAll(/<img\b[^>]*>/g)].map((match) => match[0]).find((tag) => tag.includes(blogCoverPath(other)));
+        assert.equal(img?.match(/alt="([^"]*)"/)?.[1], expectedAlt, `${entry.route} related ${other.slug}: cover alt`);
+      }
     }
   }
 });
