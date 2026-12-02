@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {routeFor,SUPPORTED_LANGUAGES} from './localization.mjs';
-test('published localized quote pages retain the approved layout, three markers and WhatsApp-only contact panel',async()=>{
+import { COMPANY_ADDRESS, COMPANY_MAPS_URL } from './company-location.mjs';
+test('published localized quote pages retain the approved layout, three markers and contact panel links',async()=>{
  for(const language of SUPPORTED_LANGUAGES){
   const html=await readFile(new URL(`../../dist${routeFor(language,'architecture:contact')}index.html`,import.meta.url),'utf8');
   assert.ok(html.includes('quote-redesign'),language);
@@ -11,8 +12,10 @@ test('published localized quote pages retain the approved layout, three markers 
   assert.equal((section.match(/<h1\b/g)||[]).length,1);
   assert.equal((section.match(/class="required-mark"/g)||[]).length,3);
   const contacts=section.match(/<div class="direct-options">([\s\S]*?)<div class="next-steps">/)[1];
-  assert.equal((contacts.match(/<a\b/g)||[]).length,1);
+  assert.equal((contacts.match(/<a\b/g)||[]).length,2);
   assert.ok(contacts.includes('href="https://wa.me/6581603123"'));
+  assert.ok(contacts.includes('href="'+COMPANY_MAPS_URL+'"'));
+  assert.ok(contacts.includes(COMPANY_ADDRESS));
   assert.ok(!contacts.includes('mailto:')&&!contacts.includes('tel:'));
   assert.ok(section.includes('action="/api/inquiry" method="post"'));
   assert.ok(!section.includes('undefined'));
@@ -26,6 +29,8 @@ test('published localized quote pages retain the approved layout, three markers 
   assert.equal(contact.inLanguage,language==='zh'?'zh-CN':language);
   assert.equal(contact.mainEntity['@id'],organization['@id']);
   assert.equal(organization.email,'sam.zhou@corn-comp.com');
+  assert.equal(organization.telephone,'+86-574-86961222');
+  assert.equal(organization.hasMap,COMPANY_MAPS_URL);
   assert.ok(html.includes(organization.email));
   assert.equal(contact.breadcrumb['@id'],contact.url+'#breadcrumb');
   const breadcrumb=nodes.find(node=>node['@type']==='BreadcrumbList');

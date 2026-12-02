@@ -11,6 +11,7 @@ import { SUPPORTED_LANGUAGES, allLocalizedEntries, englishInventory, localizedEn
 import { assertFactParity, productForLanguage } from './product-facts.mjs';
 import { canonicalUrl } from './routes.mjs';
 import { contentText, localizeInternalLinks, normalizeBodyHeadings } from './content-routes.mjs';
+import { COMPANY_ADDRESS, COMPANY_MAPS_URL } from './company-location.mjs';
 import { blogCoverAlt, blogCoverPath } from './blog-media.mjs';
 import records from '../data/records.json' with { type: 'json' };
 import { PRODUCT_CATEGORIES, PRODUCT_GROUPS, categoryForProduct } from './site-architecture.mjs';
@@ -619,6 +620,8 @@ test('About presents corporate imagery and Contact keeps its image-free inquiry 
     }
     assert.match(panel, /type="hidden" name="sourcePath"/);
     assert.ok(panel.includes('zhous6850@gmail.com'));
+    assert.ok(panel.includes(COMPANY_ADDRESS), `${language}: factory address`);
+    assert.ok(panel.includes(COMPANY_MAPS_URL), `${language}: maps search url`);
     if (language === 'ar') assert.match(contact, /<html lang="ar" dir="rtl">/);
   }
 });

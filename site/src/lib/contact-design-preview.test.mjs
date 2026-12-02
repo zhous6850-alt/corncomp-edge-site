@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {existsSync} from 'node:fs';
 import {readFile} from 'node:fs/promises';
+import { COMPANY_ADDRESS, COMPANY_MAPS_URL } from './company-location.mjs';
 test('contact design preview preserves the inquiry contract without factory illustration',async()=>{
  const file=new URL('../../dist/design-preview/contact/index.html',import.meta.url);
  assert.ok(existsSync(file),'contact design preview is missing');
@@ -11,8 +12,11 @@ test('contact design preview preserves the inquiry contract without factory illu
  const section=html.match(/<section\b[^>]*quote-redesign[\s\S]*?<script src=/)[0];
  assert.ok(!section.includes('<img'));
  const contacts=html.match(/<div class="direct-options">([\s\S]*?)<div class="next-steps">/)[1];
- assert.equal((contacts.match(/<a\b/g)||[]).length,1);
+ assert.equal((contacts.match(/<a\b/g)||[]).length,2);
  assert.ok(contacts.includes('href="https://wa.me/6581603123"'));
+ assert.ok(contacts.includes('href="'+COMPANY_MAPS_URL+'"'));
+ assert.ok(contacts.includes(COMPANY_ADDRESS));
+ assert.ok(contacts.includes('View on Google Maps'));
  assert.ok(!contacts.includes('mailto:'));
  assert.ok(!contacts.includes('tel:'));
  assert.ok(contacts.includes('zhous6850@gmail.com'));
