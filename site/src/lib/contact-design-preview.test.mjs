@@ -19,7 +19,8 @@ test('contact design preview preserves the inquiry contract without factory illu
  assert.ok(contacts.includes('View on Google Maps'));
  assert.ok(!contacts.includes('mailto:'));
  assert.ok(!contacts.includes('tel:'));
- assert.ok(contacts.includes('zhous6850@gmail.com'));
+ assert.ok(contacts.includes('sam.zhou@corn-comp.com'));
+ assert.ok(!html.includes('zhous6850@gmail.com'));
  assert.ok(contacts.includes('+86 574 8696 1222'));
  const form=html.match(/<form\b[^>]*corncomp-inquiry-form[\s\S]*?<\/form>/)[0];
  assert.ok(form.includes('action="/api/inquiry" method="post"'));

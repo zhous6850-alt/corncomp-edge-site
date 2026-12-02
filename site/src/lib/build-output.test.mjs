@@ -619,7 +619,8 @@ test('About presents corporate imagery and Contact keeps its image-free inquiry 
       assert.ok(panel.includes(`name="${name}"`), `${language}:${name}`);
     }
     assert.match(panel, /type="hidden" name="sourcePath"/);
-    assert.ok(panel.includes('zhous6850@gmail.com'));
+    assert.ok(panel.includes('sam.zhou@corn-comp.com'));
+    assert.ok(!contact.includes('zhous6850@gmail.com'), `${language}: no gmail address`);
     assert.ok(panel.includes(COMPANY_ADDRESS), `${language}: factory address`);
     assert.ok(panel.includes(COMPANY_MAPS_URL), `${language}: maps search url`);
     if (language === 'ar') assert.match(contact, /<html lang="ar" dir="rtl">/);
