@@ -30,6 +30,7 @@ test('all canonical pages retain production social URLs, organization email, sch
     assert.equal(schemas.filter((node) => node['@type'] === 'LocalBusiness').length, 0, route);
     assert.equal(schemas[0]['@id'], 'https://corn-comp.com/#organization', route);
     assert.ok(html.includes('mailto:sam.zhou@corn-comp.com'), route);
+    assert.ok(!html.includes('zhous6850@gmail.com'), `${route}: no gmail address`);
     assert.ok(html.includes('G-R1SHNYEBN8'), route);
     assert.doesNotMatch(html, /<script[^>]+src="https:\/\/www\.googletagmanager\.com/, route);
   }
