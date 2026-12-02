@@ -5,6 +5,7 @@ import { GET } from '../pages/sitemap.xml.js';
 import { allLocalizedEntries, englishInventory, localizedEntry, localizedRedirects, normalizeLocalizedRoute, routeFor } from './localization.mjs';
 import { extractProductFacts } from './product-facts.mjs';
 import { contentText } from './content-routes.mjs';
+import { COMPANY_MAPS_URL, COMPANY_POSTAL_ADDRESS } from './company-location.mjs';
 
 test('all canonical pages retain production social URLs, organization email, schema arrays and consent-gated GA4', async () => {
   for (const { route } of allLocalizedEntries()) {
@@ -20,6 +21,13 @@ test('all canonical pages retain production social URLs, organization email, sch
     assert.ok(Array.isArray(schemas), route);
     assert.equal(schemas.filter((node) => node['@type'] === 'Organization').length, 1, route);
     assert.equal(schemas[0].email, 'sam.zhou@corn-comp.com', route);
+    assert.equal(schemas[0].telephone, '+86-574-86961222', route);
+    assert.deepEqual(schemas[0].address, COMPANY_POSTAL_ADDRESS, route);
+    assert.equal(schemas[0].hasMap, COMPANY_MAPS_URL, route);
+    for (const field of ['geo', 'openingHours', 'openingHoursSpecification', 'aggregateRating', 'priceRange']) {
+      assert.ok(!(field in schemas[0]), `${route}: no ${field}`);
+    }
+    assert.equal(schemas.filter((node) => node['@type'] === 'LocalBusiness').length, 0, route);
     assert.equal(schemas[0]['@id'], 'https://corn-comp.com/#organization', route);
     assert.ok(html.includes('mailto:sam.zhou@corn-comp.com'), route);
     assert.ok(html.includes('G-R1SHNYEBN8'), route);
