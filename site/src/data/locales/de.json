@@ -573,9 +573,9 @@
     },
     "architecture:products/food-boxes-containers/cone-fry-packaging": {
       "route": "/de/products/food-boxes-containers/cone-fry-packaging/",
-      "title": "Spitztüten und Pommes-Verpackungen",
-      "description": "Papiertüten und verschließbare Pommesbecher für Pommes frites, Snacks und den Straßenverkauf.",
-      "intro": "Papiertüten und verschließbare Pommesbecher für Pommes frites, Snacks und den Straßenverkauf.",
+      "title": "Pommes-Verpackung to go: Spitztüten, Becher und Boxen",
+      "description": "Pommes to go Verpackung für Straßenverkauf und Mitnehmen: Spitztüten, verschließbare Pommesbecher oder Pommesboxen aus Kraftpapier.",
+      "intro": "Pommes to go Verpackung für Straßenverkauf und Mitnehmen: Spitztüten, verschließbare Pommesbecher oder Pommesboxen aus Kraftpapier.",
       "sourceHash": "e3cad5f2bfbc1ff6193eddfc3bb292450c057a8c1c524f5d9d291f135aff1789",
       "sections": [
         {
