@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import test from 'node:test';
 import {resourceText,resourceUrl,localizeResourceHtml,localizeResourceSchema,RESOURCE_KEYS} from './resource-localization.mjs';
-import {routeFor} from './localization.mjs';
+import {englishInventory,localizedEntry,routeFor} from './localization.mjs';
+import {contentDescription,contentText} from './content-routes.mjs';
 import catalog from '../data/resource-localization-source.json' with {type:'json'};
 test('all resource translation dictionaries cover the complete reviewed string catalog',async()=>{
   for(const language of ['fr','es','ar','zh','de']){
@@ -39,5 +40,30 @@ test('published quality and blog pages use the approved layouts and localized de
       if(language==='zh')assert.doesNotMatch(main,/食品联系我们|与文章对应|标题和中心/);
     }
     if(key==='architecture:quality')assert.doesNotMatch(html.match(/<main>[\s\S]*?<\/main>/)[0],/href="[^"]*\.pdf/);
+  }
+});
+
+test('localized blog lists use locale title and excerpt for the Canada anti-dumping article and keep other card titles translated', async () => {
+  const escape = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const posts = englishInventory().filter((item) => item.type === 'post');
+  const canada = posts.find((item) => item.slug === 'canada-anti-dumping-paper-food-packaging');
+  const englishTitle = contentText(canada.title);
+  const englishExcerpt = contentDescription(canada);
+  assert.equal(resourceText(englishTitle, 'zh'), localizedEntry('zh', canada.contentKey).title);
+  for (const language of ['fr', 'es', 'ar', 'zh', 'de']) {
+    const entry = localizedEntry(language, canada.contentKey);
+    assert.equal(resourceText(englishTitle, language), entry.title);
+    assert.equal(resourceText(englishExcerpt, language), entry.description);
+    const html = await readFile(new URL('../../dist/' + language + '/blog/index.html', import.meta.url), 'utf8');
+    assert.match(html, new RegExp(escape(entry.title)), language + ' title');
+    assert.match(html, new RegExp(escape(entry.description)), language + ' excerpt');
+    assert.doesNotMatch(html, new RegExp(escape(englishTitle)), language + ' english title leftover');
+    assert.doesNotMatch(html, new RegExp(escape(englishExcerpt)), language + ' english excerpt leftover');
+    for (const post of posts) {
+      if (post.slug === canada.slug) continue;
+      const translatedTitle = resourceText(contentText(post.title), language);
+      assert.notEqual(translatedTitle, contentText(post.title), language + ' ' + post.slug);
+      assert.match(html, new RegExp(escape(translatedTitle)), language + ' ' + post.slug);
+    }
   }
 });
