@@ -67,3 +67,17 @@ test('localized blog lists use locale title and excerpt for the Canada anti-dump
     }
   }
 });
+
+test('localized blog lists use the locale excerpt for the US state packaging-laws article', async () => {
+  const escape = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const post = englishInventory().find((item) => item.slug === 'us-state-plastic-packaging-laws-explained');
+  const englishExcerpt = contentDescription(post);
+  for (const language of ['fr', 'es', 'ar', 'zh', 'de']) {
+    const entry = localizedEntry(language, post.contentKey);
+    assert.ok(entry.description && entry.description.trim(), language + ' missing locale description');
+    assert.equal(resourceText(englishExcerpt, language), entry.description);
+    const html = await readFile(new URL('../../dist/' + language + '/blog/index.html', import.meta.url), 'utf8');
+    assert.match(html, new RegExp(escape(entry.description)), language + ' excerpt');
+    assert.doesNotMatch(html, new RegExp(escape(englishExcerpt)), language + ' english excerpt leftover');
+  }
+});
