@@ -694,6 +694,27 @@ test('the English quality page publishes approved certificate facts, verificatio
   const french = await readBuiltRoute(routeFor('fr', 'architecture:quality'));
   assert.doesNotMatch(french, /Certificates held by Ningbo Corncomp Tech Co\., Ltd\./);
   assert.match(french, /315807/);
+  const preserved = ['CN24/00006923', 'RINA-COC-001953', '01526Q60104R001', '10529571-1', '5296248', '352 g/m²'];
+  const headings = {
+    fr: 'Certificats détenus par Ningbo Corncomp Tech Co., Ltd.',
+    es: 'Certificados que posee Ningbo Corncomp Tech Co., Ltd.',
+    ar: 'الشهادات التي تحملها Ningbo Corncomp Tech Co., Ltd.',
+    zh: 'Ningbo Corncomp Tech Co., Ltd. 持有的证书',
+    de: 'Zertifikate der Ningbo Corncomp Tech Co., Ltd.',
+  };
+  for (const [language, heading] of Object.entries(headings)) {
+    const html = await readBuiltRoute(routeFor(language, 'architecture:quality'));
+    const schemas = structuredNodes(html);
+    assert.equal(visibleH1(html), heading, language);
+    for (const marker of preserved) assert.ok(html.includes(marker), `${language}:${marker}`);
+    const faq = schemas.find((node) => node['@type'] === 'FAQPage');
+    assert.equal(faq.mainEntity.length, 7, language);
+    assert.notEqual(faq.mainEntity[0].name, 'Is Corncomp BRCGS certified?', language);
+    assert.ok(faq.mainEntity[0].acceptedAnswer.text.includes('CN24/00006923'), language);
+    assert.equal(schemas.filter((node) => node['@type'] === 'Organization').length, 1, language);
+    assert.equal(schemas.find((node) => node['@type'] === 'WebPage').name, heading, language);
+    JSON.parse(html.match(/<script type="application\/ld\+json">([^<]*)<\/script>/)[1]);
+  }
 });
 
 test('the Quality editorial cards retain two desktop columns', async () => {
@@ -702,7 +723,7 @@ test('the Quality editorial cards retain two desktop columns', async () => {
   const source = await readFile(new URL('../components/QualityPage.astro', import.meta.url), 'utf8');
   assert.match(source, /\.certificate-grid\{display:grid;grid-template-columns:repeat\(2,/);
   const french = await readBuiltRoute(routeFor('fr', 'architecture:quality'));
-  assert.equal((french.match(/class="quality-certificate"/g) || []).length, 4);
+  assert.equal((french.match(/class="quality-certificate cert-record"/g) || []).length, 4);
 });
 
 

@@ -15,7 +15,7 @@ const groups = {
 const records = companyCertificates().sort((a, b) => ['iso-9001', 'brcgs-packaging', 'fsc-coc', 'bpi-straws'].indexOf(a.key) - ['iso-9001', 'brcgs-packaging', 'fsc-coc', 'bpi-straws'].indexOf(b.key));
 const supplierDocuments = supplyChainDocuments().map((record, index) => ({ ...record, overview: index === 0 ? '/media/din-material-overview.jpg' : '/media/din-container-overview.jpg' }));
 const enquiry = '/contact/?' + new URLSearchParams({ category: 'Quality & product documentation', source: '/quality/' }).toString();
-const approved = !preview && language === 'en';
+const approved = !preview;
 const schema = approved ? qualityPageSchema() : [
   { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Quality & certifications.', url: 'https://corn-comp.com/quality/', about: { '@id': 'https://corn-comp.com/#organization' } },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://corn-comp.com/' }, { '@type': 'ListItem', position: 2, name: 'Quality & certifications', item: 'https://corn-comp.com/quality/' }] },

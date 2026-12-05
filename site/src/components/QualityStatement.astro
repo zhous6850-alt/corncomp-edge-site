@@ -142,4 +142,7 @@ const otherDocumentNotes = [
     .hero-documents { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .statement-hero h1 { max-width: none; }
   }
+  :global(html[dir="rtl"]) .statement-hero h1,
+  :global(html[dir="rtl"]) h2,
+  :global(html[dir="rtl"]) h3 { letter-spacing: normal; line-height: 1.45; }
 </style>
