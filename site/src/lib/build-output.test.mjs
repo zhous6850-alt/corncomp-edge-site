@@ -663,11 +663,46 @@ test('the Quality page uses lazy decorative cards and omits unassigned media', a
   assert.doesNotMatch(html.match(/<main>[\s\S]*?<\/main>/)[0], /href="[^"]*\.pdf/);
 });
 
+test('the English quality page publishes approved certificate facts, verification links and FAQ schema', async () => {
+  const html = await readBuiltRoute('/quality/');
+  assert.match(html, /<title>BRCGS, FSC, ISO 9001 and BPI Certificates \| Corncomp<\/title>/);
+  assert.equal(visibleH1(html), 'Certificates held by Ningbo Corncomp Tech Co., Ltd.');
+  assert.match(html, /paper flexography printing was outsourced/);
+  assert.match(html, /Ningbo CornComp Tech Co\., Ltd\./);
+  assert.match(html, /https:\/\/directory\.brcgs\.com\//);
+  assert.match(html, /https:\/\/search\.fsc\.org\/en\/search\/\?search=RINA-COC-001953/);
+  assert.match(html, /https:\/\/cx\.cnca\.cn\//);
+  assert.match(html, />2, 4</);
+  assert.match(html, /not<\/strong> a third-party GMP certificate/);
+  assert.doesNotMatch(html, /\[CONFIRM\]|CC6008|CC-10-230|validThrough/);
+  const schemas = structuredNodes(html);
+  const ids = schemas.map((node) => node['@id']).filter(Boolean);
+  assert.equal(new Set(ids).size, ids.length);
+  assert.equal(schemas.filter((node) => node['@type'] === 'Organization').length, 1);
+  const organization = schemas.find((node) => node['@type'] === 'Organization');
+  assert.equal(organization.address.postalCode, '315807');
+  assert.equal(organization.legalName, 'Ningbo Corncomp Tech Co., Ltd.');
+  assert.equal(organization.hasCredential.length, 4);
+  assert.ok(organization.hasCredential.every((item) => !('validThrough' in item)));
+  const faq = schemas.find((node) => node['@type'] === 'FAQPage');
+  assert.equal(faq['@id'], 'https://corn-comp.com/quality/#faq');
+  assert.equal(faq.mainEntity.length, 7);
+  assert.equal(faq.isPartOf['@id'], 'https://corn-comp.com/quality/#webpage');
+  const webpage = schemas.find((node) => node['@type'] === 'WebPage');
+  assert.equal(webpage['@id'], 'https://corn-comp.com/quality/#webpage');
+  assert.equal(webpage.name, visibleH1(html));
+  const french = await readBuiltRoute(routeFor('fr', 'architecture:quality'));
+  assert.doesNotMatch(french, /Certificates held by Ningbo Corncomp Tech Co\., Ltd\./);
+  assert.match(french, /315807/);
+});
+
 test('the Quality editorial cards retain two desktop columns', async () => {
   const html = await readBuiltRoute('/quality/');
-  assert.equal((html.match(/class="quality-certificate"/g) || []).length, 4);
+  assert.equal((html.match(/class="quality-certificate cert-record"/g) || []).length, 4);
   const source = await readFile(new URL('../components/QualityPage.astro', import.meta.url), 'utf8');
   assert.match(source, /\.certificate-grid\{display:grid;grid-template-columns:repeat\(2,/);
+  const french = await readBuiltRoute(routeFor('fr', 'architecture:quality'));
+  assert.equal((french.match(/class="quality-certificate"/g) || []).length, 4);
 });
 
 

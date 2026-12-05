@@ -1,8 +1,10 @@
 ---
-const { preview = true } = Astro.props;
+const { preview = true, language = 'en' } = Astro.props;
 import BaseLayout from '../layouts/BaseLayout.astro';
+import QualityStatement from './QualityStatement.astro';
 import ResponsiveMedia from '../components/ResponsiveMedia.astro';
 import { companyCertificates, supplyChainDocuments } from '../data/certificates.mjs';
+import { QUALITY_CREDENTIALS, QUALITY_DOCUMENT_TITLE, QUALITY_META_DESCRIPTION, qualityPageSchema } from '../data/quality-statement.mjs';
 
 const groups = {
   'iso-9001': 'Quality management',
@@ -13,14 +15,17 @@ const groups = {
 const records = companyCertificates().sort((a, b) => ['iso-9001', 'brcgs-packaging', 'fsc-coc', 'bpi-straws'].indexOf(a.key) - ['iso-9001', 'brcgs-packaging', 'fsc-coc', 'bpi-straws'].indexOf(b.key));
 const supplierDocuments = supplyChainDocuments().map((record, index) => ({ ...record, overview: index === 0 ? '/media/din-material-overview.jpg' : '/media/din-container-overview.jpg' }));
 const enquiry = '/contact/?' + new URLSearchParams({ category: 'Quality & product documentation', source: '/quality/' }).toString();
-const schema = [
+const approved = !preview && language === 'en';
+const schema = approved ? qualityPageSchema() : [
   { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Quality & certifications.', url: 'https://corn-comp.com/quality/', about: { '@id': 'https://corn-comp.com/#organization' } },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://corn-comp.com/' }, { '@type': 'ListItem', position: 2, name: 'Quality & certifications', item: 'https://corn-comp.com/quality/' }] },
 ];
 ---
-<BaseLayout title={preview ? 'Quality & Certifications - Design Preview | Corncomp' : 'Quality & Certificates: ISO 9001, BRCGS, FSC, BPI | Corncomp'} description="Corncomp company certificates: ISO 9001:2015, BRCGS Packaging Materials and FSC Chain of Custody, plus BPI for listed printed paper straws. Check scopes." pathname="/quality/" bodyClass="architecture-site" structuredData={schema} image={records[0].image.src}>
+<BaseLayout title={preview ? 'Quality & Certifications - Design Preview | Corncomp' : approved ? QUALITY_DOCUMENT_TITLE : 'Quality & Certificates: ISO 9001, BRCGS, FSC, BPI | Corncomp'} description={approved ? QUALITY_META_DESCRIPTION : 'Corncomp company certificates: ISO 9001:2015, BRCGS Packaging Materials and FSC Chain of Custody, plus BPI for listed printed paper straws. Check scopes.'} pathname="/quality/" bodyClass="architecture-site" structuredData={schema} image={records[0].image.src} organizationCredentials={approved ? QUALITY_CREDENTIALS : undefined}>
   {preview && <div class="preview-note">DESIGN PREVIEW · 质量与认证页 · 正式站未修改</div>}
   <div class="quality-preview">
+    {approved && <QualityStatement records={records} supplierDocuments={supplierDocuments} enquiry={enquiry} />}
+    {!approved && <>
     <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Quality & certifications</span></nav>
     <header class="quality-hero">
       <div class="hero-copy"><p class="eyebrow">CORNCOMP / QUALITY</p><h1>Quality &<br/><span>certifications.</span></h1><p>Review the documents behind our packaging. Confirm the scope for your product, construction and market.</p><a class="primary-action" href="#documents">Explore documents <span aria-hidden="true">↘</span></a></div>
@@ -60,6 +65,7 @@ const schema = [
       <div class="brief-fields"><div><h3>Product & construction</h3><p>Item reference, dimensions, material, coating, print and matching components.</p></div><div><h3>Food & use conditions</h3><p>Food type, contact temperature, holding time and the way it will be served.</p></div><div><h3>Market & required evidence</h3><p>Destination, customer requirements and the certificate or report you need to review.</p></div><a class="primary-action" href={enquiry}>Request product documents <span aria-hidden="true">↗</span></a></div>
     </section>
     <p class="closing-scope">Company or site certification is not automatic certification of every SKU. Food-contact, material and compostability evidence must match the exact product construction and intended use.</p>
+    </>}
   </div>
 
   <dialog id="certificate-viewer" aria-labelledby="certificate-viewer-title" data-viewer-original="ORIGINAL CERTIFICATE" data-viewer-overview="DOCUMENT OVERVIEW" data-viewer-overview-footer="Certificate image only. Use Zoom in to read. Press Escape to close." data-viewer-original-footer="Use Zoom in to read the document. Press Escape to close." data-viewer-zoom="Zoom in" data-viewer-fit="Fit to view" data-viewer-image="certificate image" data-viewer-complete="complete original certificate">
