@@ -11,11 +11,12 @@ import { FAQ_TRANSLATIONS } from '../data/faq-translations.mjs';
 import { CUSTOM_TRANSLATIONS } from '../data/custom-translations.mjs';
 import { FACTORY_TRANSLATIONS } from '../data/factory-translations.mjs';
 import { ABOUT_TRANSLATIONS } from '../data/about-translations.mjs';
+import { QUALITY_TRANSLATIONS } from '../data/quality-translations.mjs';
 
 export const RESOURCE_KEYS = ['architecture:custom-packaging','architecture:custom-packaging/custom-printed-paper-cups','architecture:custom-packaging/custom-paper-straws','architecture:about/factory','architecture:about','architecture:quality','architecture:resources','architecture:resources/guides/paper-cup-sizes','architecture:resources/guides/food-packaging-certifications'];
 const dictionaries = {fr,es,ar,zh,de};
 const normalize = value => contentText(value).trim().replace(/\s+/g,' ');
-const translations = Object.fromEntries(Object.entries(dictionaries).map(([language,dictionary])=>[language,new Map(Object.entries({...CUSTOM_TRANSLATIONS[language],...FACTORY_TRANSLATIONS[language],...FAQ_TRANSLATIONS[language],...dictionary,...ABOUT_TRANSLATIONS[language]}).map(([source,target])=>[normalize(source),target]))]));
+const translations = Object.fromEntries(Object.entries(dictionaries).map(([language,dictionary])=>[language,new Map(Object.entries({...CUSTOM_TRANSLATIONS[language],...FACTORY_TRANSLATIONS[language],...FAQ_TRANSLATIONS[language],...dictionary,...ABOUT_TRANSLATIONS[language],...QUALITY_TRANSLATIONS[language]}).map(([source,target])=>[normalize(source),target]))]));
 export function resourceText(value, language) {
   return translations[language]?.get(normalize(value)) || value;
 }
