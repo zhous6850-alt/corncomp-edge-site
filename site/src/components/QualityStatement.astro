@@ -1,0 +1,145 @@
+---
+import ResponsiveMedia from './ResponsiveMedia.astro';
+import { QUALITY_CERTIFICATES, QUALITY_FAQS, QUALITY_H1 } from '../data/quality-statement.mjs';
+
+const { records, supplierDocuments, enquiry } = Astro.props;
+const imageFor = new Map(records.map((record) => [record.key, record]));
+const ordered = QUALITY_CERTIFICATES.map((certificate) => ({ ...certificate, image: imageFor.get(certificate.key) }));
+const otherDocumentNotes = [
+  'Biodegradable modified resin registered as compostable material (DIN EN 13432:2000-12); document expiry 31 January 2028. This is not a certification of Corncomp paper straws.',
+  'Natural Kraft Paper Food Container specification in the certificate annex (DIN EN 13432:2000-12; ASTM D6400:2023-03); document expiry 31 October 2028. This is not a certification of every Corncomp food box.',
+];
+---
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Certificates</span></nav>
+<header class="quality-hero statement-hero">
+  <div class="hero-copy">
+    <p class="eyebrow">CORNCOMP / CERTIFICATES</p>
+    <h1>{QUALITY_H1}</h1>
+    <p>Ningbo Corncomp Tech Co., Ltd., a paper food-packaging manufacturer in Ningbo, China, holds four third-party certificates: BRCGS Packaging Materials, FSC Chain of Custody, ISO 9001:2015, and BPI certification for listed printed paper straws. Each certificate has its own holder wording, site, product or system scope, and expiry date. Company or site certification is not automatic certification of every SKU.</p>
+    <p>Dates below are those printed on the displayed documents. Confirm current validity in the official directory, and confirm that the exact item, construction and intended use fall inside the stated scope, before relying on a claim.</p>
+  </div>
+</header>
+<aside class="name-note">
+  <p><strong>Name spelling:</strong> This website and the ISO, BRCGS and FSC certificates use <strong>Ningbo Corncomp Tech Co., Ltd.</strong> The BPI certificate and the <a href="https://products.bpiworld.org/companies/ningbo-corncomp-tech-co-ltd">BPI product catalog</a> use <strong>Ningbo CornComp Tech Co., Ltd.</strong> (capital C in “Comp”). These refer to the same company. When you verify a record, try both spellings if a search does not return a result.</p>
+</aside>
+
+<section id="documents" class="documents-section" aria-labelledby="documents-title">
+  <div class="section-heading">
+    <h2 id="documents-title">Original documents on this page</h2>
+    <p>Select a certificate image to view the complete original. The tables repeat the holder, number, scope and dates printed on those documents.</p>
+  </div>
+  <div class="hero-documents" aria-label="Corncomp certificate images">
+    {ordered.map(({ image }) => <a class="hero-document" href={image.image.src} data-certificate data-title={image.title} aria-label={'Enlarge original certificate: ' + image.title}>
+      <ResponsiveMedia media={image.image} />
+      <span>{image.title}<b aria-hidden="true">↗</b></span>
+    </a>)}
+  </div>
+  {ordered.map((certificate) => <article class="quality-certificate cert-record" id={certificate.key}>
+    <h3>{certificate.title}</h3>
+    <p class="cert-lead">{certificate.lead}</p>
+    <div class="cert-table-scroll">
+      <table>
+        <caption>{certificate.tableCaption}</caption>
+        <thead><tr><th scope="col">Field</th><th scope="col">{certificate.tableCaption}</th></tr></thead>
+        <tbody>
+          {certificate.rows.map(([label, value]) => <tr><th scope="row">{label}</th><td>{certificate.key === 'bpi-straws' && label === 'Document expiry' ? <time datetime="2027-09-30">{value}</time> : value}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+    {certificate.notes?.map((note) => <p>{note}</p>)}
+    <p><strong>Verify:</strong> {certificate.verify.map((part) => part.href ? <a href={part.href} target="_blank" rel="noopener noreferrer">{part.text}</a> : part.text)}</p>
+    <p class="document-note">{certificate.caveat}</p>
+  </article>)}
+</section>
+
+<section id="materials" class="materials-section" aria-labelledby="materials-title">
+  <div class="material-intro">
+    <p class="eyebrow">SUPPLY-CHAIN DOCUMENTS</p>
+    <h2 id="materials-title">Documents that are not Corncomp-held certificates</h2>
+    <p>The quality page also displays two DIN CERTCO documents. They name other certificate holders. Review them separately from the four Corncomp-held certificates, and match the listed material or construction to the proposed product.</p>
+  </div>
+  <div class="material-documents">
+    {supplierDocuments.map((record, index) => <article class="material-document">
+      <div>
+        <h3>{record.title}</h3>
+        <p class="holder">{record.holder}</p>
+        <p>{otherDocumentNotes[index]}</p>
+        <p class="document-note">Registration no. {record.certificateNumber}.</p>
+      </div>
+      <figure class="material-overview">
+        <button type="button" data-overview data-image={record.overview} data-title={record.title} aria-label={'Enlarge overview: ' + record.title}>
+          <img src={record.overview} width="212" height="300" alt={record.title + ' certificate image'} loading="lazy" />
+          <span>Enlarge ↗</span>
+        </button>
+        <figcaption>Certificate image</figcaption>
+      </figure>
+    </article>)}
+  </div>
+</section>
+
+<section id="factory-wording" class="gmp-note" aria-labelledby="gmp-title">
+  <h2 id="gmp-title">Factory wording that is not a certificate</h2>
+  <p>Corncomp’s factory description refers to a GMP-standard clean workshop. That wording describes the company’s workshop standard. It is <strong>not</strong> a third-party GMP certificate.</p>
+</section>
+
+<section id="faq" class="faq-section" aria-labelledby="faq-title">
+  <h2 id="faq-title">Frequently asked questions</h2>
+  {QUALITY_FAQS.map((item) => <article>
+    <h3>{item.question}</h3>
+    <p>{item.answer.map((part) => part.href ? <a href={part.href} {...(part.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{part.text}</a> : part.text)}</p>
+  </article>)}
+</section>
+
+<section id="product-brief" class="product-brief" aria-labelledby="brief-title">
+  <div class="brief-heading">
+    <h2 id="brief-title">Which documents does your order need?</h2>
+    <p>Company or site certification is not automatic certification of every SKU. Name the exact item, construction, printing, coating and destination market.</p>
+  </div>
+  <a class="primary-action" href={enquiry}>Request product documents <span aria-hidden="true">↗</span></a>
+</section>
+
+<style>
+  .statement-hero { display: block; padding-bottom: 12px; }
+  .statement-hero h1 { max-width: 18em; font-size: clamp(34px, 4vw, 52px); letter-spacing: -.04em; line-height: 1.12; margin: 0 0 22px; }
+  h2 { font-size: clamp(28px, 3vw, 40px); letter-spacing: -.03em; line-height: 1.15; margin: 0 0 16px; }
+  h3 { font-size: 26px; letter-spacing: -.02em; line-height: 1.2; }
+  a { text-underline-offset: 3px; }
+  .primary-action { display: inline-flex; gap: 18px; align-items: center; min-height: 52px; padding: 16px 22px; background: #3d6145; border-radius: 3px; color: #f3f1dd; text-decoration: none; font-weight: 700; font-size: 13px; }
+  .primary-action:hover { background: #1c3927; }
+  .materials-section { display: grid; gap: 28px; background: #edf1e7; padding: 36px; margin-top: 12px; }
+  .material-document { display: grid; grid-template-columns: 1fr auto; gap: 24px; padding: 20px 0; border-top: 1px solid #cbd5c3; }
+  .material-document:first-child { border-top: 0; padding-top: 0; }
+  .material-document h3 { margin: 0 0 10px; }
+  .material-document p, .holder { font-size: 14px; line-height: 1.7; }
+  .material-overview { margin: 0; width: 90px; }
+  .material-overview img { display: block; width: 90px; height: 128px; object-fit: contain; background: #fff; padding: 6px; }
+  .material-overview button { border: 0; background: transparent; padding: 0; color: inherit; cursor: zoom-in; }
+  .material-overview figcaption, .material-overview button span { display: block; margin-top: 8px; font-size: 10px; color: var(--muted); }
+  .hero-copy > p:not(.eyebrow) { max-width: 68ch; }
+  .hero-copy > p + p { margin-top: 16px; }
+  .name-note { margin: 8px 0 12px; padding: 18px 20px; background: #edf1e7; border: 1px solid var(--line); }
+  .name-note p { margin: 0; max-width: 78ch; font-size: 15px; line-height: 1.7; }
+  .hero-documents { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin: 8px 0 36px; }
+  .hero-document { display: block; min-width: 0; text-decoration: none; }
+  .hero-document :global(img) { display: block; width: 100%; height: 160px; object-fit: contain; background: #fff; padding: 8px; border: 1px solid var(--line); }
+  .hero-document > span { display: flex; justify-content: space-between; gap: 8px; margin-top: 8px; font-size: 12px; line-height: 1.4; }
+  .cert-record { display: block; margin: 0 0 28px; padding: 28px; border: 1px solid var(--line); background: #fff; }
+  .cert-record h3 { margin-top: 0; }
+  .cert-lead { font-size: 16px; line-height: 1.7; max-width: 78ch; }
+  .cert-table-scroll { overflow-x: auto; margin: 18px 0; }
+  table { width: 100%; border-collapse: collapse; min-width: 520px; }
+  caption { caption-side: bottom; padding-top: 8px; color: var(--muted); font-size: 12px; text-align: left; }
+  th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: start; line-height: 1.55; }
+  thead th { font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+  tbody th { width: 28%; font-size: 13px; font-weight: 700; }
+  td { font-size: 14px; }
+  .cert-record p { max-width: 78ch; font-size: 15px; line-height: 1.7; }
+  .gmp-note, .faq-section { padding: 28px 0; border-top: 1px solid var(--line); }
+  .faq-section article { padding: 8px 0 16px; max-width: 78ch; }
+  .faq-section h3 { font-size: 20px; margin-bottom: 8px; }
+  .product-brief { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 24px; }
+  @media (max-width: 900px) {
+    .hero-documents { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .statement-hero h1 { max-width: none; }
+  }
+</style>

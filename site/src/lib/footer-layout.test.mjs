@@ -11,6 +11,7 @@ test('shared footer groups navigation separately from business contact details i
       const footer = html.match(/<footer\b[^>]*>[\s\S]*?<\/footer>/)?.[0] || '';
       assert.equal((footer.match(/<nav\b/g) || []).length, 2, `${language}: two navigation groups`);
       assert.match(footer, /<address\b/);
+      assert.match(footer, /315807/);
       assert.match(footer, /href="mailto:sam.zhou@corn-comp.com"/);
       assert.match(footer, />sam.zhou@corn-comp.com<\/a>/);
       assert.doesNotMatch(footer, /inquiry@corn-comp\.com/);
