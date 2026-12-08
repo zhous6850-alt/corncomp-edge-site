@@ -1426,7 +1426,7 @@
     },
     "product:natural-kraft-closed-snack-cup": {
       "route": "/de/products/natural-kraft-closed-snack-cup/",
-      "title": "Top-closing kraft fried pot, 3 Größen",
+      "title": "Verschließbarer Pommesbecher aus Kraftpapier, 3 Größen",
       "description": "Dieser natürliche kraftgebratene Topf hat eine gebogene Form mit Top-Verschluss, der hilft, Pommes Frites und andere Snacks mitzunehmen.",
       "sourceHash": "3d7ba604a4ed8eae3512980e178d27ef2787f3935b5ce459d2dac677b09909c6",
       "summary": "Dieser natürliche kraftgebratene Topf hat eine gebogene Form mit Top-Verschluss, der hilft, Pommes Frites und andere Snacks mitzunehmen. Je nach Portion werden drei Höhen vorgeschlagen.",
@@ -1440,10 +1440,10 @@
     },
     "product:cardboard-open-wrap-cup": {
       "route": "/de/products/cardboard-open-wrap-cup/",
-      "title": "Wrap- und Burrito-Halter aus Kraftpapier, 4 Größen",
-      "description": "Offene Burrito-Halter aus Naturkraftpapier in vier Größen, randvoll ca. 360–630 ml, Karton 250–320 g/m², Boden 60 mm. Für Wraps, Burritos, Pommes und Hot Dogs.",
+      "title": "Wrap- und Burritohalter aus Kraftpapier, 4 Größen",
+      "description": "Offene Burritohalter aus Naturkraftpapier in vier Größen, randvoll ca. 360–630 ml, Karton 250–320 g/m². Für Wraps, Burritos, Pommes und Hot Dogs.",
       "sourceHash": "1ce7cfed039edef5032ea964989d4f33f07087916ba0bf82dc2b8a41cc4ae310",
-      "summary": "Dieser offene Halter aus Naturkraftpapier eignet sich für Wraps, Burritos, Pommes frites, Hot Dogs und andere Speisen zum Mitnehmen. Dank niedriger Vorderseite und höherer Rückseite bleibt das Essen im kompakten Format sichtbar und gut zugänglich. Das Kartongewicht ist von 250 bis 320 g/m² wählbar.",
+      "summary": "Dieser offene Burritohalter aus Naturkraftpapier eignet sich für Wraps, Burritos, Pommes frites, Hot Dogs und andere Speisen zum Mitnehmen. Dank niedriger Vorderseite und höherer Rückseite bleibt das Essen im kompakten Format sichtbar und gut zugänglich. Das Kartongewicht ist von 250 bis 320 g/m² wählbar.",
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Ungefähres Randvollvolumen, berechnet mit 60 mm Boden, 90 mm Randdurchmesser und dem Mittel aus vorderer und hinterer Höhe: CC01OWC100K ca. 360 ml; CC01OWC5.5K ca. 430 ml; CC01OWC135K ca. 510 ml; CC01OWC160K ca. 630 ml. Es handelt sich um Schätzwerte, nicht um gemessene Füllmengen; prüfen Sie ein Muster mit Ihrem Produkt.</p><p>Das Kartongewicht ist von 250 bis 320 g/m² wählbar. Corncomp kann FSC-Dokumente zur Produktkette (Chain of Custody) bereitstellen; ob FSC-Material und -Kennzeichnung für Ihre Bestellung gelten, ist zu bestätigen.</p><p>Die vier Formate eignen sich für Catering-Trucks, Take-Out-Schalter, Cafés, Festivals und Caterer. Verwenden Sie sie für Burritos und Tortilla-Wraps, Pommes frites und andere trockene Snacks, Hot Dogs oder Paninis. Das Kraft-Finish sorgt für eine schlichte Präsentation.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
@@ -1454,7 +1454,7 @@
     },
     "product:frite-cone-black": {
       "route": "/de/products/frite-cone-black/",
-      "title": "Schwarz gebraten Cornet, 3 Größen",
+      "title": "Schwarze Pommes-Spitztüte, 3 Größen",
       "description": "Der Corncomp Black Cone serviert Pommes Frites, Chips, Zwiebelwäscher und andere trockene Snacks zum Mitnehmen.",
       "sourceHash": "b9440c82f4a7dcfe4c1653c3e53aa5eaf19c47d327763be212f72a9a393cd16a",
       "summary": "Der Corncomp Black Cone serviert Pommes Frites, Chips, Zwiebelwäscher und andere trockene Snacks zum Mitnehmen. Sein schwarzes Finish bietet eine nüchterne und moderne Präsentation.",
@@ -1468,7 +1468,7 @@
     },
     "product:frite-cone-kraft": {
       "route": "/de/products/frite-cone-kraft/",
-      "title": "Kraft Fried Cornet, 3 Formate",
+      "title": "Pommes-Spitztüte aus Kraftpapier, 3 Größen",
       "description": "Corncomps natürlicher Kraftkegel serviert Pommes Frites, Chips, Zwiebelwäscher und andere trockene Snacks, die in einem etwas sperrigen Format weggenommen werden.",
       "sourceHash": "29c25bbf287ee9ad5352b306686f8837f2a742d395db45d4398bcada4d22b309",
       "summary": "Corncomps natürlicher Kraftkegel serviert Pommes Frites, Chips, Zwiebelwäscher und andere trockene Snacks, die in einem etwas sperrigen Format weggenommen werden. Seine konische Form erleichtert den Service mit einer Hand.",
