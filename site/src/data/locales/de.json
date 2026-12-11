@@ -42,7 +42,7 @@
       "Attribute": "Merkmale",
       "Detail": "Einzelheiten",
       "Description": "Beschreibung",
-      "Cup Size Reference": "Inhalt des Referenzbechers",
+      "Cup Size Reference": "Bechergröße (Referenz)",
       "Lid Diameter": "Deckeldurchmesser",
       "Volume": "Volumen",
       "Top diameter": "Oberer Durchmesser",
@@ -245,12 +245,12 @@
       "route": "/de/products/",
       "title": "Papierlebensmittelverpackungen für Großhandels- und kundenspezifische Projekte",
       "description": "Entdecken Sie Becher, Schüsseln, Schachteln, Strohhalme, Besteck und Corncomp-Papierteller für den Vertrieb und kundenspezifische Projekte.",
-      "intro": "Suchen Sie im Format, vergleichen Sie die Katalogspezifikationen und geben Sie die in Ihrer Anwendung ausgewählte Referenz an. Von seinem Ningbo-Standort aus unterstützt Corncomp Großhandelslieferungen, personalisierte Druck- und Vertriebsprojekte.",
+      "intro": "Suchen Sie im Format, vergleichen Sie die Katalogspezifikationen und geben Sie die in Ihrer Anfrage ausgewählte Artikelnummer an. Von seinem Ningbo-Standort aus unterstützt Corncomp Großhandelslieferungen, personalisierte Druck- und Vertriebsprojekte.",
       "sourceHash": "eabbc9d2376522b876ebe7c970045561bae01cd701654e1a23c5a0d5a6336c70",
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -258,7 +258,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -272,7 +272,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -280,7 +280,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -294,7 +294,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -302,7 +302,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -316,7 +316,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -324,7 +324,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -338,7 +338,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -346,7 +346,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -362,7 +362,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -370,7 +370,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -384,7 +384,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -392,7 +392,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -406,7 +406,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -414,7 +414,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -428,7 +428,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -436,7 +436,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -450,7 +450,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -458,7 +458,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -472,7 +472,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -480,7 +480,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -494,7 +494,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -502,7 +502,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -516,7 +516,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -524,7 +524,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -538,7 +538,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -546,7 +546,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -560,7 +560,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -568,7 +568,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -582,7 +582,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -590,7 +590,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -604,7 +604,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -612,7 +612,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -626,7 +626,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -634,7 +634,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -648,7 +648,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -656,7 +656,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -764,7 +764,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -772,7 +772,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": [
@@ -807,7 +807,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -815,7 +815,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": [
@@ -845,7 +845,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -853,7 +853,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": [
@@ -878,7 +878,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -886,7 +886,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": [
@@ -916,7 +916,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -924,7 +924,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": [
@@ -949,7 +949,7 @@
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -957,7 +957,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": [
@@ -1329,7 +1329,7 @@
       "route": "/de/quality/",
       "title": "Zertifikate der Ningbo Corncomp Tech Co., Ltd.",
       "description": "Konsultieren Sie die Qualitätssysteme, Corncomp-Zertifikate und Kontrollpunkte in den Produktdokumenten.",
-      "intro": "Identifizieren Sie verfügbare Dokumente und deren Umfang. Vor der Bestellung bestätigen Sie das Zertifikat oder den Prüfbericht, der für die ausgewählte Referenz erforderlich ist.",
+      "intro": "Identifizieren Sie verfügbare Dokumente und deren Umfang. Vor der Bestellung bestätigen Sie das Zertifikat oder den Prüfbericht, der für den ausgewählten Artikel erforderlich ist.",
       "sourceHash": "955d561be106048ae108e9acc50a6743434599de814858bfff723a248ca1e2d9",
       "sections": [
         {
@@ -1366,12 +1366,12 @@
       "route": "/de/contact/",
       "title": "Anfordern eines Angebots",
       "description": "Geben Sie Corncomp das gewünschte Produkt, Menge, Anpassung, Muster und Ziel.",
-      "intro": "Geben Sie das Produkt oder seine Referenz, Menge, grafische Anforderungen, Verpackung, Bestimmungsort und erforderliche Dokumentation an. Das Team wird die Spezifikationen überprüfen, bevor es ein Angebot erstellt.",
+      "intro": "Geben Sie das Produkt oder seine Artikelnummer, Menge, grafische Anforderungen, Verpackung, Bestimmungsort und erforderliche Dokumentation an. Das Team wird die Spezifikationen überprüfen, bevor es ein Angebot erstellt.",
       "sourceHash": "63bdda1b5832cfb5c9462bc803308a22b88075bdd9bcf9c49912329b989d6d4a",
       "sections": [
         {
           "title": "Vorbereitung eines professionellen Kaufs",
-          "text": "In den Blättern sind die Abmessungen des Katalogs, Referenzen und übereinstimmende Komponenten anzugeben, soweit verfügbare Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
+          "text": "In den Unterlagen sind die Abmessungen des Katalogs, die Artikelnummern und die passenden Komponenten anzugeben, soweit die verfügbaren Daten dies bestätigen. Material, Zertifizierung, Verpackung, Mindestmenge und Frist müssen für jede Bestellung bestätigt werden."
         },
         {
           "title": "Customization und Distributor Brand",
@@ -1379,7 +1379,7 @@
         },
         {
           "title": "Überprüfen Sie die notwendigen Dokumente",
-          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jede Referenz oder Struktur ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
+          "text": "Firmenzertifikate und Testberichte decken nicht automatisch jeden Artikel oder jede Ausführung ab. Fragen Sie, welche Dokumente für den Artikel gelten, den Sie bestellen möchten."
         }
       ],
       "links": []
@@ -1391,7 +1391,7 @@
       "sourceHash": "e68552aad61cb54ee415efc883a4daba0e8d6abb208c5f3794a114af933f6352",
       "summary": "Ovale Papierteller von Corncomp in zwei Größen für Gastronomie, Catering und Veranstaltungen. Jede Größe ist in Schrumpfpackungen zu je 50 Stück verpackt, mit 20 Packungen pro Karton.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Geben Sie die genaue Referenz und die Abmessungen an, um ein Muster oder ein Angebot anzufordern. Corncomp wird das Format und die Details der Bestellung vor der Produktion bestätigen.</p>",
+      "comparisonHtml": "<p>Geben Sie die genaue Artikelnummer und die Abmessungen an, um ein Muster oder ein Angebot anzufordern. Corncomp wird das Format und die Details der Bestellung vor der Produktion bestätigen.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Gibt es eine andere Form?</strong> Siehe <a href=\"/de/products/round-paper-plate/\">Runder Papierteller</a>.</p>",
       "documentScope": "Corncomp verfügt über ISO 9001 Qualitätsmanagementdokumente und BRCGS Verpackungsmaterialien. Zertifikat BRCGS CN24/00006923 ist Level B und wurde von SGS United Kingdom Ltd ausgestellt. Corncomp besitzt auch das FSC-Produktkettenzertifikat (Chain of Custody) RINA-COC-001953; amfori BSCI-Dokumente sind auf Anfrage erhältlich. Diese Dokumente betreffen das Unternehmen, das Managementsystem oder die Fabrik. Ihre Anwendbarkeit auf diesen Teller oder die Bestellung muss vor dem Kauf bestätigt werden. FSC-Angaben und -Kennzeichnungen sind nur nach Überprüfung des Materials und des Umfangs der Bestellung verfügbar.",
@@ -1405,7 +1405,7 @@
       "sourceHash": "7b0eaacddda695ca53d94947a862e9724540a52c0b1614f9e4f04436ddfddd45",
       "summary": "Der runde Papierteller von Corncomp ist in fünf Größen von 5 bis 10 Zoll erhältlich. Jede Größe ist in Schrumpfpackungen zu je 50 Stück verpackt, mit 20 Packungen pro Karton.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Die fünf Durchmesser erfüllen unterschiedliche Servicebedürfnisse. Geben Sie die genaue Referenz und den Durchmesser für Corncomp an, um das Format vor der Bestellung zu bestätigen.</p>",
+      "comparisonHtml": "<p>Die fünf Durchmesser erfüllen unterschiedliche Servicebedürfnisse. Geben Sie die genaue Artikelnummer und den Durchmesser für Corncomp an, um das Format vor der Bestellung zu bestätigen.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Gibt es eine andere Form?</strong> Siehe <a href=\"/de/products/oval-paper-plate/\">Ovaler Papierteller</a>.</p>",
       "documentScope": "Corncomp kann auf Anfrage relevante Firmen- und Fabrikdokumente zur Verfügung stellen. Vor dem Kauf bestätigen Sie die Zertifizierungs-, Material-, Kennzeichnungs- und Bestellanforderungen für das ausgewählte Produkt.",
@@ -1450,7 +1450,7 @@
       "comparisonHtml": "<p>Ungefähres Randvollvolumen, berechnet mit 60 mm Boden, 90 mm Randdurchmesser und dem Mittel aus vorderer und hinterer Höhe: CC01OWC100K ca. 360 ml; CC01OWC5.5K ca. 430 ml; CC01OWC135K ca. 510 ml; CC01OWC160K ca. 630 ml. Es handelt sich um Schätzwerte, nicht um gemessene Füllmengen; prüfen Sie ein Muster mit Ihrem Produkt.</p><p>Das Kartongewicht ist von 250 bis 320 g/m² wählbar. Corncomp kann FSC-Dokumente zur Produktkette (Chain of Custody) bereitstellen; ob FSC-Material und -Kennzeichnung für Ihre Bestellung gelten, ist zu bestätigen.</p><p>Die vier Formate eignen sich für Catering-Trucks, Take-Out-Schalter, Cafés, Festivals und Caterer. Verwenden Sie sie für Burritos und Tortilla-Wraps, Pommes frites und andere trockene Snacks, Hot Dogs oder Paninis. Das Kraft-Finish sorgt für eine schlichte Präsentation.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Was ist ein Burrito-Sleeve?</strong> Ein Burrito-Sleeve ist ein oben offener Papierbecher, der einen Burrito oder Wrap aufrecht hält, sodass er aus der Hand gegessen werden kann und sichtbar bleibt. Diese Kraftpapier-Ausführung hat eine niedrige Vorder- und eine höhere Rückseite und einen Boden von 60 mm. Sie ist in vier Größen mit ca. 360, 430, 510 und 630 ml randvoll erhältlich (Schätzwerte, keine gemessenen Füllmengen); das Kartongewicht ist von 250 bis 320 g/m² wählbar. Dieselbe Form gibt es auch in Weiß: <a href=\"/de/products/food-boxes-containers/wrap-boxes/white-open-wrap-cup/\">Offene Wrapbecher aus weißem Karton</a>.</p><p><strong>Was ist der Unterschied zu einer Wrapbox?</strong> Der Burrito-Sleeve ist oben offen, hat kein Fenster und wird beim Essen in der Hand gehalten. Eine Wrapbox wie die <a href=\"/de/products/cardboard-wrap-box-pla-window/\">Wrapbox mit PLA-Fenster</a> ist eine Kartonbox mit transparentem PLA-Fenster, in der Wraps, Burritos und gerollte Sandwiches aufrecht präsentiert und mitgenommen werden.</p><p><strong>Was sind die Dimensionen?</strong> Vier Größen mit Vorder- / Hinterhöhen von 60/100mm bis 120/160mm und einem 60mm Boden.</p><p><strong>Ist ein Druck möglich?</strong> Druckoptionen können verfügbar sein. Bestätigen Sie Druckmotiv, Material, Mindestmenge und Lieferzeit für jede Bestellung.</p>",
-      "documentScope": "Corncomp kann Informationen zu ISO 9001 Qualitätsmanagement, BRCGS Packaging Materials, zur FSC-Produktkette (Chain of Custody) und zu amfori BSCI bereitstellen. Diese Dokumente betreffen das Unternehmen, die Fabrik oder die Rückverfolgbarkeitssysteme; sie zertifizieren nicht allein jedes Produkt. Bestätigen Sie ihre Anwendbarkeit auf Referenz, Material, Kennzeichnung und Bestellung.",
+      "documentScope": "Corncomp kann Informationen zu ISO 9001 Qualitätsmanagement, BRCGS Packaging Materials, zur FSC-Produktkette (Chain of Custody) und zu amfori BSCI bereitstellen. Diese Dokumente betreffen das Unternehmen, die Fabrik oder die Rückverfolgbarkeitssysteme; sie zertifizieren nicht allein jedes Produkt. Ob diese Dokumente für das Produkt, das Material, die Kennzeichnung und die Bestellung gelten, muss für die ausgewählte Artikelnummer und die Bestellung bestätigt werden.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Offener Burritohalter aus Kraftpapier mit Pommes frites"
     },
@@ -1521,7 +1521,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie wählt man den richtigen Deckel?</strong> Überprüfen Sie den Durchmesser der Kante und die genaue Kombination. Siehe <a href=\"/de/products/cups-bowls/paper-cups/\">Palette von Papierbechern</a>.</p>",
       "documentScope": "Bestätigen Sie die Dokumente, die für die genauen Spezifikationen und die Bestellung gelten, mit Corncomp.",
-      "orderTerms": "Geben Sie den Bezug und den Durchmesser an, um ein Angebot oder eine Probe anzufordern. Corncomp wird die Kompatibilität, die aktuelle Mindestmenge, die Verpackung, die Lieferzeit und die Dokumente der Bestellung vor der Produktion bestätigen.",
+      "orderTerms": "Geben Sie die Artikelnummer und den gewünschten Durchmesser an, um ein Angebot oder eine Probe anzufordern. Corncomp wird die Kompatibilität, die aktuelle Mindestmenge, die Verpackung, die Lieferzeit und die Dokumente der Bestellung vor der Produktion bestätigen.",
       "alt": "Schwarzer PLA-Deckel für Kaffeebecher, auf weißem Hintergrund"
     },
     "product:pla-lid-for-coffee-cup-white": {
@@ -1535,7 +1535,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie wählt man den richtigen Deckel?</strong> Überprüfen Sie den Durchmesser der Kante und die genaue Kombination. Siehe <a href=\"/de/products/cups-bowls/paper-cups/\">Palette von Papierbechern</a>.</p>",
       "documentScope": "Bestätigen Sie die Dokumente, die für die genauen Spezifikationen und die Bestellung gelten, mit Corncomp.",
-      "orderTerms": "Geben Sie den Bezug und den Durchmesser an, um ein Angebot oder eine Probe anzufordern. Corncomp wird die Kompatibilität, die aktuelle Mindestmenge, die Verpackung, die Lieferzeit und die Dokumente der Bestellung vor der Produktion bestätigen.",
+      "orderTerms": "Geben Sie die Artikelnummer und den gewünschten Durchmesser an, um ein Angebot oder eine Probe anzufordern. Corncomp wird die Kompatibilität, die aktuelle Mindestmenge, die Verpackung, die Lieferzeit und die Dokumente der Bestellung vor der Produktion bestätigen.",
       "alt": "Weißer PLA-Deckel für Kaffeebecher, auf weißem Hintergrund"
     },
     "product:ripple-natural-kraft-paper-cup-horizon-style": {
@@ -1549,7 +1549,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wo kann man andere Formate vergleichen?</strong> Siehe <a href=\"/de/products/cups-bowls/paper-cups/\">Palette von Papierbechern</a> oder leiten Sie Ihre Spezifikationen an Corncomp weiter.</p>",
       "documentScope": "Bestätigen Sie die Dokumente, die für die genauen Spezifikationen und die Bestellung gelten, mit Corncomp.",
-      "orderTerms": "Angabe der Referenz-, Mengen- und Druckanforderungen. Corncomp bestätigt die verfügbaren Proben, die Mindestmenge, die Lieferzeit, die erforderlichen Grafikdateien und die anwendbaren Dokumente.",
+      "orderTerms": "Geben Sie Artikelnummer, Menge und Druckanforderungen an. Corncomp bestätigt die verfügbaren Proben, die Mindestmenge, die Lieferzeit, die erforderlichen Grafikdateien und die anwendbaren Dokumente.",
       "alt": "Naturkraftbecher mit horizontalen Wellen auf weißem Hintergrund"
     },
     "product:ripple-natural-kraft-paper-cup-vertical-style": {
@@ -1563,7 +1563,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wo kann man andere Formate vergleichen?</strong> Siehe <a href=\"/de/products/cups-bowls/paper-cups/\">Palette von Papierbechern</a> oder leiten Sie Ihre Spezifikationen an Corncomp weiter.</p>",
       "documentScope": "Bestätigen Sie die Dokumente, die für die genauen Spezifikationen und die Bestellung gelten, mit Corncomp.",
-      "orderTerms": "Angabe der Referenz-, Mengen- und Druckanforderungen. Corncomp bestätigt die verfügbaren Proben, die Mindestmenge, die Lieferzeit, die erforderlichen Grafikdateien und die anwendbaren Dokumente.",
+      "orderTerms": "Geben Sie Artikelnummer, Menge und Druckanforderungen an. Corncomp bestätigt die verfügbaren Proben, die Mindestmenge, die Lieferzeit, die erforderlichen Grafikdateien und die anwendbaren Dokumente.",
       "alt": "Naturkraftbecher mit vertikalen Wellen auf weißem Hintergrund"
     },
     "product:double-wall-white-cardboard-paper-cup": {
@@ -1604,21 +1604,21 @@
       "comparisonHtml": "<p>Vergleichen Sie die Eisbecher mit 75 mm, 85 mm und 95 mm oberem Durchmesser mit den Varianten mit 103 mm und 105 mm, je nach geplanter Portion. Der Katalog nennt einen Eisbecher in Kraftfarbe, legt aber keine feste Mindestmenge fest und macht keine Angaben zur Leistung der Beschichtung oder zu einer Produktzertifizierung für diese Artikel.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Fordern Sie ein Angebot für die ausgewählte Artikelnummer an. Beide Angaben hängen von der Bestellung ab und sind nicht im Katalog festgelegt.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Kraftfarbene Eisbecher in sechs Größen"
     },
     "product:cpla-cutlery": {
       "route": "/de/products/cpla-cutlery/",
       "title": "Besteck aus CPLA: Gabeln, Messer und Löffel",
-      "description": "Die CPLA-Serie umfasst drei Referenzen: ein 160 mm Messer, eine 153 mm Gabel und einen 149 mm Löffel.",
+      "description": "Die CPLA-Serie umfasst drei Artikel: ein 160 mm Messer, eine 153 mm Gabel und einen 149 mm Löffel.",
       "sourceHash": "475f3d1881817341b4347099f6b4dfbf5c8108ab28ff4a34a5f1d04b07b4398b",
-      "summary": "Die CPLA-Serie umfasst drei Referenzen: ein 160 mm Messer, eine 153 mm Gabel und einen 149 mm Löffel. Gewichte und Mengen pro Karton sind in der Tabelle angegeben.",
+      "summary": "Die CPLA-Serie umfasst drei Artikel: ein 160 mm Messer, eine 153 mm Gabel und einen 149 mm Löffel. Gewichte und Mengen pro Karton sind in der Tabelle angegeben.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Geben Sie die Referenz des Messers, der Gabel oder des Löffels an. Fragen Sie nach Material, Nutzungstemperatur und Lebensendedokumenten für den genauen Artikel: Die Katalogtabelle legt diese Eigenschaften nicht fest.</p>",
+      "comparisonHtml": "<p>Geben Sie die Artikelnummer des Messers, der Gabel oder des Löffels an. Fragen Sie nach Material, Nutzungstemperatur und Lebensendedokumenten für den genauen Artikel: Die Katalogtabelle legt diese Eigenschaften nicht fest.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Fordern Sie ein Angebot für die ausgewählte Artikelnummer an. Beide Angaben hängen von der Bestellung ab und sind nicht im Katalog festgelegt.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Gabel, Messer und Löffel aus CPLA"
     },
@@ -1627,12 +1627,12 @@
       "title": "Besteck aus Holz: Gabeln, Messer und Löffel",
       "description": "Das Sortiment von Corncomp Holzbesteck umfasst 140 mm und 160 mm Gabeln, Messer und Löffel.",
       "sourceHash": "aecd87263be116149d9bde712976c47dab0fc4ca02370ad6dd60fca817fc6d19",
-      "summary": "Das Sortiment von Corncomp Holzbesteck umfasst 140 mm und 160 mm Gabeln, Messer und Löffel. Der Katalog listet sechs Referenzen mit jeweils 5 000 Stück pro Karton auf.",
+      "summary": "Das Sortiment von Corncomp Holzbesteck umfasst 140 mm und 160 mm Gabeln, Messer und Löffel. Der Katalog listet sechs Artikelnummern mit jeweils 5 000 Stück pro Karton auf.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Wählen Sie die Länge von 140 mm oder 160 mm und Referenz. Der Katalog gibt nicht an, ob es sich um Bambus oder Birke handelt: bestätigen Sie das Wesen und die Dokumente, die für den Auftrag von Corncomp spezifisch sind.</p>",
+      "comparisonHtml": "<p>Wählen Sie die Länge von 140 mm oder 160 mm und die Artikelnummer. Der Katalog gibt nicht an, ob es sich um Bambus oder Birke handelt: bestätigen Sie das Wesen und die Dokumente, die für den Auftrag von Corncomp spezifisch sind.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Fordern Sie ein Angebot für die ausgewählte Artikelnummer an. Beide Angaben hängen von der Bestellung ab und sind nicht im Katalog festgelegt.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Holzgabeln, Messer und Löffel von 140 mm und 160 mm"
     },
@@ -1687,7 +1687,7 @@
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Es eignet sich für Cafés, Catering-Theken, Catering-Service und Self-Service-Displays. Das Fenster zeigt einen Teil des Inhalts an.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Wie viele Formate gibt es im Katalog?</strong> Vier Referenzen mit ihren Dimensionen.</p><p><strong>Welches Fenster wird verwendet?</strong> Die Karte zeigt die PLA an.</p><p><strong>Was ist die Konditionierung?</strong> Jede Größe ist mit 500 Stück in einer Plastiktüte verpackt.</p>",
+      "faq": "<p><strong>Wie viele Formate gibt es im Katalog?</strong> Vier Artikelnummern mit ihren Abmessungen.</p><p><strong>Welches Fenster wird verwendet?</strong> Die Karte zeigt die PLA an.</p><p><strong>Was ist die Konditionierung?</strong> Jede Größe ist mit 500 Stück in einer Plastiktüte verpackt.</p>",
       "documentScope": "Corncomp kann auf Anfrage relevante Firmen- und Fabrikdokumente zur Verfügung stellen. Vor dem Kauf bestätigen Sie die Zertifizierungs-, Material-, Kennzeichnungs- und Bestellanforderungen für das ausgewählte Produkt.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Natural Power Sandwich Box mit transparentem PLA Fenster"
@@ -1699,10 +1699,10 @@
       "sourceHash": "5e231e5c7a079bb20f3fe45b5cb898d09b51b46d3727babde40e8023e9a09798",
       "summary": "Corncomp bietet Kraftburger in fünf Formaten für Burger, Sandwiches und andere Take-Out-Lebensmittel an. Die natürliche kraftgelenkte Deckelbox schließt sich um das Lebensmittel herum; die Mengen pro Karton sind in der Tabelle angegeben.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Vergleichen Sie die Abmessungen des Lebensmittels mit dem notwendigen Innenraum, bevor Sie die Referenz auswählen. Zur Überprüfung von Passform, Verschluss und Aufmachung werden Proben verwendet.</p>",
+      "comparisonHtml": "<p>Vergleichen Sie die Abmessungen des Lebensmittels mit dem notwendigen Innenraum, bevor Sie die Artikelnummer auswählen. Zur Überprüfung von Passform, Verschluss und Aufmachung werden Proben verwendet.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Welche Dimensionen werden vorgeschlagen?</strong> Fünf Formate, 105 x 105 x 85mm bis 180 x 165 x 75mm.</p><p><strong>Können wir Proben vergleichen?</strong> Ja, geben Sie die Referenzen in Ihrer Bewerbung an.</p><p><strong>Können wir die Boxen drucken?</strong> Bestätigen Sie die erforderlichen Optionen, Dateien, Mindestmenge und Zeitrahmen.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "faq": "<p><strong>Welche Dimensionen werden vorgeschlagen?</strong> Fünf Formate, 105 x 105 x 85mm bis 180 x 165 x 75mm.</p><p><strong>Können wir Proben vergleichen?</strong> Ja, geben Sie die Artikelnummern in Ihrer Anfrage an.</p><p><strong>Können wir die Boxen drucken?</strong> Bestätigen Sie die erforderlichen Optionen, Dateien, Mindestmenge und Zeitrahmen.</p>",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Natürliche offene und geschlossene Kraft Burger Box"
     },
@@ -1713,10 +1713,10 @@
       "sourceHash": "d26c299b3580f862afe344dec8c3b636364d31eecb5300f9badf83743c5f4a73",
       "summary": "Diese Kraftfaltbox ist in sieben Formaten erhältlich. Es ist für Mahlzeiten, Begleitungen und Portionen mit mehreren Abmessungen auf dem Boden und in der Höhe bestimmt.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Die Dimensionen von CC01B10K05 geben den aktuellen Corncomp-Katalog wieder. Bestätigen Sie die oberen und unteren Messungen dieser Referenz vor der Bestellung. Geben Sie den Verweis auf die angeforderten Proben oder ein Angebot an.</p>",
+      "comparisonHtml": "<p>Die Dimensionen von CC01B10K05 geben den aktuellen Corncomp-Katalog wieder. Bestätigen Sie die oberen und unteren Maße dieses Artikels vor der Bestellung. Geben Sie den Verweis auf die angeforderten Proben oder ein Angebot an.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Welche Formate sind verfügbar?</strong> Sieben Formate, darunter eine kompakte Minibox und mehrere größere Formate.</p><p><strong>Können wir Proben vergleichen?</strong> Ja, geben Sie die gewünschten Referenzen in Ihrer Anwendung an.</p><p><strong>Ist Drucken möglich?</strong> Bestätigen Sie die erforderlichen Optionen, Dateien, Mindestmenge und Zeitrahmen für die ausgewählte Referenz.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "faq": "<p><strong>Welche Formate sind verfügbar?</strong> Sieben Formate, darunter eine kompakte Minibox und mehrere größere Formate.</p><p><strong>Können wir Proben vergleichen?</strong> Ja, geben Sie die gewünschten Artikelnummern in Ihrer Anfrage an.</p><p><strong>Ist Drucken möglich?</strong> Bestätigen Sie die erforderlichen Optionen, Dateien, Mindestmenge und Lieferzeit für den ausgewählten Artikel.</p>",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Natural Power Lunch Box offen und geschlossen"
     },
@@ -1730,7 +1730,7 @@
       "comparisonHtml": "<p>Vergleichen Sie die obere Öffnung, den Boden und die Höhe mit dem Abschnitt. Fragen Sie nach Proben, um Passform und Präsentation vor der Bestellung zu überprüfen.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Welche Höhen werden vorgeschlagen?</strong> 100mm und 95mm.</p><p><strong>Wie frage ich nach einer Probe?</strong> Geben Sie CC01RD16DR oder CC01RD26DR in Ihrer Anfrage an.</p><p><strong>Können wir die Box drucken?</strong> Ja, im Offset- oder Flexodruck. Die Mindestmenge beträgt 30 000 Stück für Standardboxen und 50 000 Stück für individuelle Aufträge; die Lieferzeit beträgt ca. einen Monat.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Standard-Mindestmenge: 30 000 Stück; individuelle Aufträge: 50 000 Stück. Bedruckung im Offset- oder Flexodruck. Lieferzeit ca. ein Monat. Bestätigen Sie mit Corncomp Muster, Grafikdateien und die gewählte Artikelnummer.",
       "alt": "Bedruckte Dönerbox aus Papier mit rundem Boden"
     },
@@ -1743,8 +1743,8 @@
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Der Griff klappt für Verpackung und Transport. Vergleichen Sie die Abmessungen von oben, unten und Höhe mit Ihrer Portion und bitten Sie dann um Proben, um die Passform und den Griff zu überprüfen.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Worum geht es bei Anse?</strong> Der Katalog zeigt einen Metallgriff an.</p><p><strong>Welche Höhen werden vorgeschlagen?</strong> 85mm, 101mm und 110mm.</p><p><strong>Können wir um Muster oder einen Druck bitten?</strong> Ja. Geben Sie die Referenz an; Druck, Mindestmenge und Frist werden für die Bestellung bestätigt.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "faq": "<p><strong>Worum geht es bei Anse?</strong> Der Katalog zeigt einen Metallgriff an.</p><p><strong>Welche Höhen werden vorgeschlagen?</strong> 85mm, 101mm und 110mm.</p><p><strong>Können wir um Muster oder einen Druck bitten?</strong> Ja. Geben Sie die Artikelnummer an; Druck, Mindestmenge und Lieferzeit werden für den ausgewählten Artikel und die Bestellung bestätigt.</p>",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Weiße Karton-Lebensmittelbox mit Metallgriff"
     },
@@ -1757,8 +1757,8 @@
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Der Katalog identifiziert die Manse als PP. Vergleichen Sie die Abmessungen von oben, unten und Höhe mit Ihrer Portion und bitten Sie dann um Proben, um die Passform und den Griff zu überprüfen.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Worum geht es bei Anse?</strong> Das Modell ist eine quadratische Kraft-Food-Box mit PP-Griff.</p><p><strong>Welche Höhen werden vorgeschlagen?</strong> Vier Größen von 63mm bis 110mm.</p><p><strong>Können wir um Muster oder einen Druck bitten?</strong> Ja. Geben Sie die Referenz an; Druck, Mindestmenge und Frist werden für die Bestellung bestätigt.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "faq": "<p><strong>Worum geht es bei Anse?</strong> Das Modell ist eine quadratische Kraft-Food-Box mit PP-Griff.</p><p><strong>Welche Höhen werden vorgeschlagen?</strong> Vier Größen von 63mm bis 110mm.</p><p><strong>Können wir um Muster oder einen Druck bitten?</strong> Ja. Geben Sie die Artikelnummer an; Druck, Mindestmenge und Lieferzeit werden für den ausgewählten Artikel und die Bestellung bestätigt.</p>",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Natural Power Food Box mit PP Klappgriff"
     },
@@ -1837,12 +1837,12 @@
       "title": "PLA-Deckel für Suppenbecher, 2 Durchmesser",
       "description": "Das Sortiment an transparenten PLA-Deckeln für Suppenbecher hat zwei Formate im Katalog.",
       "sourceHash": "8f6f2320c866f5666fc66bf59a4728ecf4ae519ab567d9ddcec54fccd0b2fe10",
-      "summary": "Das Sortiment an transparenten PLA-Deckeln für Suppenbecher hat zwei Formate im Katalog. Jede Referenz gibt einen Durchmesser und Gewicht an.",
+      "summary": "Das Sortiment an transparenten PLA-Deckeln für Suppenbecher hat zwei Formate im Katalog. Jede Artikelnummer gibt einen Durchmesser und ein Gewicht an.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Vergleichen Sie den Durchmesser des Deckels mit dem oberen Durchmesser des Glases. Die Bereiche von <a href=\"/de/products/natural-kraft-soup-cup/\">Krafttöpfe</a>, <a href=\"/de/products/cardboard-soup-cup/\">Weiße Kartongläser</a> und <a href=\"/de/products/bamboo-paper-soup-cup/\">Bagassetöpfe</a> Durchmesser größer als 96 mm und 115 mm sind. Bestätigen Sie die physische Anpassung mit genauen Referenzen.</p>",
+      "comparisonHtml": "<p>Vergleichen Sie den Durchmesser des Deckels mit dem oberen Durchmesser des Glases. Die Bereiche von <a href=\"/de/products/natural-kraft-soup-cup/\">Krafttöpfe</a>, <a href=\"/de/products/cardboard-soup-cup/\">Weiße Kartongläser</a> und <a href=\"/de/products/bamboo-paper-soup-cup/\">Bagassetöpfe</a> Durchmesser größer als 96 mm und 115 mm sind. Bestätigen Sie die Passform mit den genauen Artikelnummern.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Welche Formate sind verfügbar?</strong> CC02PLALID96 ist 96 mm und wiegt 3,8 g. CC02PLALID115 ist 115 mm und wiegt 6,8 g.</p><p><strong>Ist der Deckel im Glas enthalten?</strong> Der Katalog stellt sie separat dar. Bestätigen Sie die Kombination im Angebot.</p>",
-      "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die sich auf die genaue Referenz und die Anforderungen des Zielmarktes beziehen. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
+      "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die für den genauen Artikel und die Anforderungen des Zielmarktes gelten. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
       "orderTerms": "Bestätigen Sie die Materialdokumentation, den Zertifizierungsumfang, die Kennzeichnung, die Mindestmenge und den Produktionsplan für den Auftrags- und Zielmarkt.",
       "alt": "Transparente PLA-Deckel für 96 mm und 115 mm Suppenbecher"
     },
@@ -1853,10 +1853,10 @@
       "sourceHash": "a8cbe0002bf36c9cb70fcbf70c45d5ff4b8ebc44f138c06446e3a2d8120fdcf4",
       "summary": "Dieser Deckel ist in zwei Durchmessern im Katalog erhältlich. Sein natürliches Kraftpapier-Aussehen ist auf die Palette der Corncomp-Suppenbecher aus Kraftpapier abgestimmt.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Vergleichen Sie den Nenndurchmesser mit dem <a href=\"/de/products/natural-kraft-soup-cup/\">Natursuppentopf</a>, mit Gruppen von 96 mm und 115 mm in der Tabelle. Bestätigen Sie die endgültige Assoziation durch Referenz.</p>",
+      "comparisonHtml": "<p>Vergleichen Sie den Nenndurchmesser mit dem <a href=\"/de/products/natural-kraft-soup-cup/\">Natursuppentopf</a>, mit Gruppen von 96 mm und 115 mm in der Tabelle. Bestätigen Sie die endgültige Kombination anhand der Artikelnummer.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Welche Durchmesser werden vorgeschlagen?</strong> CC01SBKLID96 misst 96 mm und CC01SBKLID115 misst 115 mm.</p><p><strong>Gibt es eine weiße Version?</strong> Siehe <a href=\"/de/products/cardboard-lid/\">weißer Kartondeckel</a>.</p><p><strong>Ist der Durchmesser ausreichend?</strong> Es ermöglicht die Vorauswahl eines Deckels; Bestätigen Sie dann die Referenzen oder fordern Sie eine Probe an.</p>",
-      "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die sich auf die genaue Referenz und die Anforderungen des Zielmarktes beziehen. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
+      "faq": "<p><strong>Welche Durchmesser werden vorgeschlagen?</strong> CC01SBKLID96 misst 96 mm und CC01SBKLID115 misst 115 mm.</p><p><strong>Gibt es eine weiße Version?</strong> Siehe <a href=\"/de/products/cardboard-lid/\">weißer Kartondeckel</a>.</p><p><strong>Ist der Durchmesser ausreichend?</strong> Es ermöglicht die Vorauswahl eines Deckels; Bestätigen Sie dann die Artikelnummern oder fordern Sie eine Probe an.</p>",
+      "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die für den genauen Artikel und die Anforderungen des Zielmarktes gelten. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
       "orderTerms": "Die Dimensionen des Katalogs werden verwendet, um das Produkt zu identifizieren. Druck, Kennzeichnung, Materialdokumentation, Zertifizierungsumfang, Mindestmenge und Zeitplan müssen im Angebot und in der Bestellung bestätigt werden.",
       "alt": "Kraftdeckel für 96 mm und 115 mm Suppenbecher"
     },
@@ -1867,11 +1867,11 @@
       "sourceHash": "b3e5155ea3233c9a4e751c38bbc688deee95a8ad206aa4fd8c9813e5a88fd068",
       "summary": "Weiße Papierdeckel für Corncomp-Suppenbecher sind in zwei Durchmessern erhältlich, mit getrennten Artikelnummern für 96 mm und 115 mm.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Vergleichen Sie den Durchmesser mit dem Topf und bestätigen Sie dann die genauen Referenzen. Diese Durchmessergruppen sind in der <a href=\"/de/products/cardboard-soup-cup/\">Weiße Kartongläser</a> und <a href=\"/de/products/natural-kraft-soup-cup/\">Krafttöpfe</a>Der Durchmesser ersetzt kein Muster oder eine schriftliche Passformbestätigung.</p>",
+      "comparisonHtml": "<p>Vergleichen Sie den Durchmesser mit dem Becher und bestätigen Sie dann die genauen Artikelnummern. Diese Durchmessergruppen sind in der <a href=\"/de/products/cardboard-soup-cup/\">Weiße Kartongläser</a> und <a href=\"/de/products/natural-kraft-soup-cup/\">Krafttöpfe</a>Der Durchmesser ersetzt kein Muster oder eine schriftliche Passformbestätigung.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Welche Durchmesser werden vorgeschlagen?</strong> CC01SBLID96: 96 mm; CC01SBLID115: 115 mm.</p><p><strong>Passt das 96-mm-Modell in einen 96-mm-Topf?</strong> Der Nenndurchmesser allein garantiert dies nicht. Bestätigen Sie die Zusammenarbeit mit Corncomp.</p><p><strong>Ist der Druck inklusive?</strong> Grafik- und Druckanforderungen müssen im Angebot bestätigt werden.</p>",
-      "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die sich auf die genaue Referenz und die Anforderungen des Zielmarktes beziehen. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
-      "orderTerms": "Materialdokumentation, Druck, Kennzeichnung, Zertifizierungsumfang, Mindestmenge und Zeitpunkt hängen von der verschlüsselten Bestellung ab.",
+      "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die für den genauen Artikel und die Anforderungen des Zielmarktes gelten. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
+      "orderTerms": "Materialdokumentation, Druck, Kennzeichnung, Zertifizierungsumfang, Mindestmenge und Produktionszeitplan hängen von der im Angebot genannten Bestellung ab.",
       "alt": "Weiße Kartondeckel für 96 mm und 115 mm Suppenbecher"
     },
     "product:bamboo-paper-soup-cup": {
@@ -1881,11 +1881,11 @@
       "sourceHash": "98c77be9d6f82885637e3a33257b670886f309db17ed10f3ddc03f457a5dce0c",
       "summary": "Das Sortiment der Bagasse-Suppenbecher, von Corncomp auch als Bagasse-Papierbecher bezeichnet, hat vier Formate. Drei sind 96 mm im Durchmesser und 115 mm im Durchmesser.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Verwenden Sie die Referenzen, um Rohrrohrfasergläser zu vergleichen oder um Proben zu bitten. Der Katalog identifiziert die Familie und Dimensionen. Corncomp schlägt vor <a href=\"/de/products/cardboard-lid/\">Kartonüberzüge</a>, <a href=\"/de/products/natural-kraft-lid/\">Naturkraft</a> und <a href=\"/de/products/pla-lid-2/\">in PLA</a> 96 mm und 115 mm; bestätigen Sie die physische Einstellung und Referenzen vor der Bestellung.</p>",
+      "comparisonHtml": "<p>Verwenden Sie die Artikelnummern, um Bagasse-Suppenbecher zu vergleichen oder um Proben zu bitten. Der Katalog identifiziert die Familie und Dimensionen. Corncomp schlägt vor <a href=\"/de/products/cardboard-lid/\">Kartonüberzüge</a>, <a href=\"/de/products/natural-kraft-lid/\">Naturkraft</a> und <a href=\"/de/products/pla-lid-2/\">in PLA</a> 96 mm und 115 mm; bestätigen Sie die Passform und die ausgewählten Artikelnummern vor der Bestellung.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Welche Höhen werden vorgeschlagen?</strong> 60 mm, 67 mm, 93 mm und 116 mm.</p><p><strong>Welche Referenz hat einen Durchmesser größer als 115 mm?</strong> CC01SBOWLW26. Die anderen drei haben einen Durchmesser von mehr als 96 mm.</p><p><strong>Welche Dokumente benötigen Sie?</strong> Diejenigen, die für das genaue Produkt, Material, Bestellung und Ziel gelten.</p>",
-      "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die sich auf die genaue Referenz und die Anforderungen des Zielmarktes beziehen. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
-      "orderTerms": "Die Spezifikationen folgen dem Katalog. Bestätigen Sie die Zusammensetzung, die anwendbaren Dokumente, den Zertifizierungsumfang, die Kennzeichnung, die Mindestmenge und den Zeitpunkt für den verschlüsselten Produkt- und Zielmarkt.",
+      "faq": "<p><strong>Welche Höhen werden vorgeschlagen?</strong> 60 mm, 67 mm, 93 mm und 116 mm.</p><p><strong>Welcher Artikel hat einen oberen Durchmesser von 115 mm?</strong> CC01SBOWLW26. Die anderen drei Artikel haben einen oberen Durchmesser von 96 mm.</p><p><strong>Welche Dokumente benötigen Sie?</strong> Diejenigen, die für das genaue Produkt, Material, Bestellung und Ziel gelten.</p>",
+      "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die für den genauen Artikel und die Anforderungen des Zielmarktes gelten. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
+      "orderTerms": "Die Spezifikationen folgen dem Katalog. Bestätigen Sie die Zusammensetzung, die anwendbaren Dokumente, den Zertifizierungsumfang, die Kennzeichnung, die Mindestmenge und den Produktionszeitplan für das im Angebot genannte Produkt und den Zielmarkt.",
       "alt": "Bagasse-Papier-Suppenbecher mit passendem Deckel"
     },
     "product:cardboard-soup-cup": {
@@ -1895,10 +1895,10 @@
       "sourceHash": "fe5de82eae8c8a0a853d25a9fb25f3054d2053be225504a76abaa6334ab3e427",
       "summary": "Das Sortiment weißer Pappe-Suppentöpfe hat fünf Katalogformate, die in zwei größere Durchmesser unterteilt sind: 96 mm und 115 mm.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Geben Sie die genaue Referenz für die Muster oder das Angebot an, da der kleinere Durchmesser, die geringere Höhe und die geringere Menge je Karton variieren. Vergleichen <a href=\"/de/products/cardboard-lid/\">Kartonüberzüge</a>, <a href=\"/de/products/natural-kraft-lid/\">Kraft</a> und <a href=\"/de/products/pla-lid-2/\">in PLA</a> 96 mm und 115 mm, dann bestätigen Sie die Kombination durch Referenz.</p>",
+      "comparisonHtml": "<p>Geben Sie die genaue Artikelnummer für die Muster oder das Angebot an, da sich die einzelnen Größen in Durchmesser, Höhe und Menge je Karton unterscheiden. Vergleichen <a href=\"/de/products/cardboard-lid/\">Kartonüberzüge</a>, <a href=\"/de/products/natural-kraft-lid/\">Kraft</a> und <a href=\"/de/products/pla-lid-2/\">in PLA</a> 96 mm und 115 mm, dann bestätigen Sie die Kombination anhand der Artikelnummer.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Welche Höhen werden vorgeschlagen?</strong> Fünf Größen von 60 mm bis 133 mm.</p><p><strong>Welche Referenzen haben eine Höhe von 96 mm?</strong> CC01BOWL8, CC01BOWL12 und CC01BOWL16.</p><p><strong>Sind die Deckel getrennt?</strong> Der Katalog präsentiert die Töpfe und Deckel separat. Bestätigen Sie die Referenz- und Handelsbedingungen des Deckels im Angebot.</p>",
-      "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die sich auf die genaue Referenz und die Anforderungen des Zielmarktes beziehen. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
+      "faq": "<p><strong>Welche Höhen werden vorgeschlagen?</strong> Fünf Größen von 60 mm bis 133 mm.</p><p><strong>Welche Artikelnummern haben eine Höhe von 96 mm?</strong> CC01BOWL8, CC01BOWL12 und CC01BOWL16.</p><p><strong>Sind die Deckel getrennt?</strong> Der Katalog präsentiert die Töpfe und Deckel separat. Bestätigen Sie die Artikelnummer des Deckels und die Bestellbedingungen im Angebot.</p>",
+      "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die für den genauen Artikel und die Anforderungen des Zielmarktes gelten. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
       "orderTerms": "Die Tabelle gibt die Abmessungen und Mengen pro Karton des Katalogs wieder. Custom Printing wird als verfügbar angezeigt. Bestätigen Sie Grafikdateien, Materialdokumente, Zertifizierungs- oder Kennzeichnungsumfang, Mindestmenge und Zeitrahmen für Angebot und Bestellung.",
       "alt": "Weiße Suppentöpfe aus Pappe mit Papier und transparenten Deckeln"
     },
@@ -1909,24 +1909,24 @@
       "sourceHash": "7bacc370dc1bc893e122c288fc170f0833695e93f0b90ea9199e7f4a3c17fed1",
       "summary": "Dieses Sortiment umfasst fünf Formate für Suppen und andere zubereitete Speisen. Kleine Modelle haben einen oberen Durchmesser von 96 mm; die beiden größten, 115 mm.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Verwenden Sie Referenzen und Dimensionen, um ein Angebot anzufordern. Die Deckel mit 96 mm und 115 mm sind erhältlich in <a href=\"/de/products/natural-kraft-lid/\">Kraft</a>, <a href=\"/de/products/cardboard-lid/\">weißem Karton</a> und <a href=\"/de/products/pla-lid-2/\">PLA</a>. Der Durchmesser allein ersetzt nicht eine Nachstellprüfung: Bestätigung der Topf- und Deckelreferenzen.</p>",
+      "comparisonHtml": "<p>Verwenden Sie Artikelnummern und Abmessungen, um ein Angebot anzufordern. Die Deckel mit 96 mm und 115 mm sind erhältlich in <a href=\"/de/products/natural-kraft-lid/\">Kraft</a>, <a href=\"/de/products/cardboard-lid/\">weißem Karton</a> und <a href=\"/de/products/pla-lid-2/\">PLA</a>. Der Durchmesser allein ersetzt nicht eine Nachstellprüfung: Bestätigen Sie die Artikelnummern von Becher und Deckel.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Welche Referenzen haben eine Höhe von 96 mm?</strong> CC01BOWLK8, CC01BOWLK12 und CC01BOWLK16.</p><p><strong>Welche Referenzen haben eine Höhe von 115 mm?</strong> CC01BOWLK26 und CC01BOWLK32.</p><p><strong>Ist der Deckel inbegriffen?</strong> Der Katalog stellt sie separat dar. Bestätigen Sie die Kombination und die kommerziellen Bedingungen im Angebot.</p>",
-      "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die sich auf die genaue Referenz und die Anforderungen des Zielmarktes beziehen. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
+      "faq": "<p><strong>Welche Artikelnummern haben eine Höhe von 96 mm?</strong> CC01BOWLK8, CC01BOWLK12 und CC01BOWLK16.</p><p><strong>Welche Artikelnummern haben eine Höhe von 115 mm?</strong> CC01BOWLK26 und CC01BOWLK32.</p><p><strong>Ist der Deckel inbegriffen?</strong> Der Katalog stellt sie separat dar. Bestätigen Sie die Kombination und die kommerziellen Bedingungen im Angebot.</p>",
+      "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die für den genauen Artikel und die Anforderungen des Zielmarktes gelten. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
       "orderTerms": "Abmessungen und Mengen pro Karton folgen dem Corncomp-Katalog. Druck, Kennzeichnung, Materialdokumente, Zertifizierungsumfang, Mindestmenge und Lieferzeit hängen von den numerischen Spezifikationen und der Bestellung ab. Fordern Sie eine schriftliche Bestätigung an, wenn diese Punkte Ihr Projekt betreffen.",
       "alt": "Suppenbecher aus Kraftpapier mit Papierdeckel und transparenten Deckeln"
     },
     "product:paper-lid": {
       "route": "/de/products/paper-lid/",
       "title": "Papierdeckel für Salatschale, 4 Varianten",
-      "description": "Die Papierdeckel für Salatschalen haben vier Referenzen: Kraft- und Kartonserie, jeweils in größeren Abmessungen von 150 mm und 185 mm.",
+      "description": "Die Papierdeckel für Salatschalen haben vier Artikelnummern: Kraft- und Kartonserie, jeweils in den Durchmessern 150 mm und 185 mm.",
       "sourceHash": "0e23f368ecaaf55d8cfc8783077ead411cb83c119980da421c92e34f24aa3018",
-      "summary": "Die Papierdeckel für Salatschalen haben vier Referenzen: Kraft- und Kartonserie, jeweils in größeren Abmessungen von 150 mm und 185 mm. Wählen Sie nach der Referenz der Schüssel.",
+      "summary": "Die Papierdeckel für Salatschalen haben vier Artikelnummern: Kraft- und Kartonserie, jeweils in den Durchmessern 150 mm und 185 mm. Wählen Sie nach der Artikelnummer der Schale.",
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Vergleichen Sie 150 mm und 185 mm Deckel mit dem <a href=\"/de/products/kraft-paper-bowl/\">Kraftbehälter</a> und <a href=\"/de/products/cardboard-bamboo-bowl/\">weiße Kartonschale</a>Bestätigen Sie die genauen Assoziations- und Materialdokumente vor der Bestellung.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Bitte kontaktieren Sie uns, um die Mindestbestellmenge und Lieferzeit für den gewählten Deckel zu bestätigen. Deckel werden in der Regel unbedruckt geliefert. Bei besonderen Druckwünschen kontaktieren Sie uns bitte, um die Machbarkeit und Bestellbedingungen zu klären.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Papierumschläge für Salatschalen, Kraft- und Kartonserien"
     },
@@ -1935,26 +1935,26 @@
       "title": "PLA Deckel für Salatschale, 150 und 185 mm",
       "description": "Die PLA Deckel für Salatschalen sind in den Abmessungen 150 mm und 185 mm höher erhältlich.",
       "sourceHash": "3284a8c9850112e70458a147e8c4a7afa620d6367b64b29987a3c92d758cd130",
-      "summary": "Die PLA Deckel für Salatschalen sind in den Abmessungen 150 mm und 185 mm höher erhältlich. Der Katalog zeigt das PLA-Material, Referenzen und Gewichte an.",
+      "summary": "Die PLA Deckel für Salatschalen sind in den Abmessungen 150 mm und 185 mm höher erhältlich. Der Katalog zeigt das PLA-Material, die Artikelnummern und die Gewichte an.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Wählen Sie den 150 mm oder 185 mm Deckel, abhängig vom oberen Durchmesser des <a href=\"/de/products/kraft-paper-bowl/\">Kraftbehälter</a> oder <a href=\"/de/products/cardboard-bamboo-bowl/\">weiße Kartonschale</a>Bestätigen Sie die Anpassungs- und Material- oder End-of-Life-Dokumente für die genaue Referenz.</p>",
+      "comparisonHtml": "<p>Wählen Sie den 150 mm oder 185 mm Deckel, abhängig vom oberen Durchmesser des <a href=\"/de/products/kraft-paper-bowl/\">Kraftbehälter</a> oder <a href=\"/de/products/cardboard-bamboo-bowl/\">weiße Kartonschale</a>Bestätigen Sie die Passform und die Material- oder Entsorgungsdokumente für die genaue Artikelnummer.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Bitte kontaktieren Sie uns, um die Mindestbestellmenge und Lieferzeit für den gewählten Deckel zu bestätigen. Deckel werden in der Regel unbedruckt geliefert. Bei besonderen Druckwünschen kontaktieren Sie uns bitte, um die Machbarkeit und Bestellbedingungen zu klären.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "PLA-Deckel für 150 und 185 mm Salatschalen"
     },
     "product:pp-lid": {
       "route": "/de/products/pp-lid/",
       "title": "PP Deckel für Salatschale, 4 Varianten",
-      "description": "Die PP-Deckelserie umfasst vier Varianten in zwei Referenzreihen, jeweils mit 150 mm und 185 mm oberem Durchmesser.",
+      "description": "Die PP-Deckelserie umfasst vier Varianten in zwei Artikelreihen, jeweils mit 150 mm und 185 mm oberem Durchmesser.",
       "sourceHash": "d31037c081be6748bbc1b4992ea9c34934d438445f8e0ec125ede9263ef8e99e",
-      "summary": "Die PP-Deckelserie umfasst vier Varianten in zwei Referenzreihen, jeweils mit 150 mm und 185 mm oberem Durchmesser. Der Katalog gibt Abmessungen und Gewichte an, ohne die Leistungsunterschiede zwischen den Serien zu erklären.",
+      "summary": "Die PP-Deckelserie umfasst vier Varianten in zwei Artikelreihen, jeweils mit 150 mm und 185 mm oberem Durchmesser. Der Katalog gibt Abmessungen und Gewichte an, ohne die Leistungsunterschiede zwischen den Serien zu erklären.",
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Wählen Sie den 150 mm oder 185 mm Deckel, abhängig vom oberen Durchmesser der Schüssel. Bestätigen Sie die Variante und Passform vor der Bestellung. Schalen vergleichen <a href=\"/de/products/kraft-paper-bowl/\">Kraft</a> und <a href=\"/de/products/cardboard-bamboo-bowl/\">aus weißem Karton</a>.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Bitte kontaktieren Sie uns, um die Mindestbestellmenge und Lieferzeit für den gewählten Deckel zu bestätigen. Deckel werden in der Regel unbedruckt geliefert. Bei besonderen Druckwünschen kontaktieren Sie uns bitte, um die Machbarkeit und Bestellbedingungen zu klären.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "PP-Deckel für 150- und 185-mm-Salatschalen"
     },
@@ -1963,12 +1963,12 @@
       "title": "PET-Deckel für Salatschale, 150 und 185 mm",
       "description": "Dieser transparente PET-Deckel ist mit 150 mm und 185 mm oberem Durchmesser erhältlich.",
       "sourceHash": "2107f04ba0b01e65b0f229182b76a75e4e0fb03d297bec0f4173016500e24591",
-      "summary": "Dieser transparente PET-Deckel ist mit 150 mm und 185 mm oberem Durchmesser erhältlich. Verwenden Sie die Referenz und den Durchmesser, um gemäß der gewählten Schüssel zu wählen.",
+      "summary": "Dieser transparente PET-Deckel ist mit 150 mm und 185 mm oberem Durchmesser erhältlich. Verwenden Sie die Artikelnummer und den Durchmesser, um den Deckel passend zur gewählten Schale auszuwählen.",
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Die Durchmesser von 150 mm und 185 mm entsprechen denen für <a href=\"/de/products/kraft-paper-bowl/\">Kraftschalen</a> und <a href=\"/de/products/cardboard-bamboo-bowl/\">weiße Kartonschalen</a>Bestätigen Sie die Passform der bestellten Kombination.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Bitte kontaktieren Sie uns, um die Mindestbestellmenge und Lieferzeit für den gewählten Deckel zu bestätigen. Deckel werden in der Regel unbedruckt geliefert. Bei besonderen Druckwünschen kontaktieren Sie uns bitte, um die Machbarkeit und Bestellbedingungen zu klären.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Transparente PET-Deckel für 150 mm und 185 mm Salatschalen"
     },
@@ -1979,10 +1979,10 @@
       "sourceHash": "52b0e8fec67b99faf31e33a06cb34869b961e60517ac35e34d0937ed63db2cd0",
       "summary": "Diese Schale ist in sechs Größen mit oberem Durchmesser von 150 mm oder 185 mm erhältlich. Der Katalog identifiziert sich als Pappschale, ohne das Vorhandensein von Bambusfasern festzustellen. Custom Printing wird als verfügbar angezeigt.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Der weiße Bereich hat Höhen von 50 bis 84 mm. Vergleichen Sie Durchmesser und Referenz mit dem <a href=\"/de/products/kraft-paper-bowl/\">Kraftbehälter</a> und den Salatdeckel vor der Bestellung ausgewählt.</p><p><a href=\"/de/products/cups-bowls/salad-bowls/#salad-specifications\">Alle sechs Salatschalengrößen vergleichen</a></p>",
+      "comparisonHtml": "<p>Der weiße Bereich hat Höhen von 50 bis 84 mm. Vergleichen Sie Durchmesser und Artikelnummer mit dem <a href=\"/de/products/kraft-paper-bowl/\">Kraftbehälter</a> und den Salatdeckel vor der Bestellung ausgewählt.</p><p><a href=\"/de/products/cups-bowls/salad-bowls/#salad-specifications\">Alle sechs Salatschalengrößen vergleichen</a></p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Die Mindestbestellmenge beträgt 30 000 Stück pro Artikel bzw. 50 000 Stück pro Artikel bei Aufträgen mit individuellem Druck. Die Lieferzeit beträgt etwa 30 Tage nach Auftragsbestätigung.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Weiße Kartonsalatschale, 150 mm und 185 mm im Katalog"
     },
@@ -1993,10 +1993,10 @@
       "sourceHash": "ba1a4a1de73bc3ebb2c6ca3af1e79be85c63fc60144b69d29ce683c8722d2d42",
       "summary": "Die Corncomp Kraft Bowl-Serie hat sechs Größen mit Durchmessern von 150 mm und 185 mm für Salate und andere zubereitete Lebensmittel. Jede Größe wird mit 300 Stück pro Karton angegeben.",
       "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Die 150-mm-Schüssel existiert in Höhen von 50, 60 und 79 mm; die 185-mm-Schüssel in Höhen von 60, 70 und 84 mm. Die Deckel sind separat in <a href=\"/de/products/pet-lid/\">PET</a>, <a href=\"/de/products/pp-lid/\">PP</a>, <a href=\"/de/products/pla-lid/\">PLA</a> und <a href=\"/de/products/paper-lid/\">Papier</a>Bestätigen Sie die Assoziation mit den bestellten Referenzen.</p><p><a href=\"/de/products/cups-bowls/salad-bowls/#salad-specifications\">Alle sechs Salatschalengrößen vergleichen</a></p>",
+      "comparisonHtml": "<p>Die 150-mm-Schüssel existiert in Höhen von 50, 60 und 79 mm; die 185-mm-Schüssel in Höhen von 60, 70 und 84 mm. Die Deckel sind separat in <a href=\"/de/products/pet-lid/\">PET</a>, <a href=\"/de/products/pp-lid/\">PP</a>, <a href=\"/de/products/pla-lid/\">PLA</a> und <a href=\"/de/products/paper-lid/\">Papier</a>Bestätigen Sie die Kombination mit den bestellten Artikelnummern.</p><p><a href=\"/de/products/cups-bowls/salad-bowls/#salad-specifications\">Alle sechs Salatschalengrößen vergleichen</a></p>",
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Gibt es eine weiße Schüssel?</strong> Die <a href=\"/de/products/cardboard-bamboo-bowl/\">weiße Kartonschale</a> wird in den gleichen sechs Dimensionen vorgeschlagen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Die Mindestbestellmenge beträgt 30 000 Stück pro Artikel bzw. 50 000 Stück pro Artikel bei Aufträgen mit individuellem Druck. Die Lieferzeit beträgt etwa 30 Tage nach Auftragsbestätigung.</p>",
-      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
+      "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
       "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Kraftpapierschale mit Salat, Größe 150 und 185 mm im Katalog"
     },
@@ -2015,7 +2015,7 @@
       "route": "/de/blog/how-to-verify-supplier-sustainability-certifications/",
       "title": "So überprüfen Sie Nachhaltigkeitszertifizierungen eines Verpackungslieferanten",
       "description": "Überprüfen Sie FSC-, BPI- und BRC-Zertifikate auf offizieller Basis, bevor Sie sich auf Ansprüche eines Verpackungslieferanten verlassen.",
-      "bodyHtml": "<p>Prüfen Sie im Verzeichnis der Zertifizierungsstelle den Inhaber oder Standort, die Gültigkeit und den Geltungsbereich. Gleichen Sie anschließend den konkreten Artikel oder die Aussage ab.</p><p><a href=\"https://search.fsc.org/\">FSC Search</a> · <a href=\"https://products.bpiworld.org/\">BPI Product Catalog</a> · <a href=\"https://directory.brcgs.com/\">BRCGS Directory</a></p><p>Ein Zertifizierungslogo auf einem Produktblatt beweist nicht, dass der Lieferant das Zertifikat erhalten hat. FSC, BPI und BRC unterhalten öffentliche Basen, die es Käufern ermöglichen, Erklärungen zu überprüfen. Hier sind die Punkte zu überprüfen.</p>\n<table><thead><tr><th scope=\"col\">System</th><th scope=\"col\">Offizielles Verzeichnis</th><th scope=\"col\">Was abzugleichen ist</th></tr></thead><tbody><tr><td>FSC</td><td><a href=\"https://search.fsc.org/\">FSC Search</a></td><td>Zertifikatsinhaber, Status, Geltungsbereich und Aussage auf Verkaufsdokumenten</td></tr><tr><td>BPI</td><td><a href=\"https://products.bpiworld.org/\">BPI Product Catalog</a></td><td>Gelisteter fertiger Artikel und anwendbares Kompostierbarkeitssystem</td></tr><tr><td>BRCGS</td><td><a href=\"https://directory.brcgs.com/\">BRCGS Directory</a></td><td>Produktionsstandort, anwendbarer Standard, Status und Geltungsbereich</td></tr></tbody></table>\n<h2>FSC-Produktkette</h2>\n<p><img alt=\"Loupe sur un document, illustration de la vérification des certifications d’un fournisseur\" src=\"/media/wp/616-verifying-certification-documents.jpg\"/></p>\n<p>Durchsuchen Sie das Zertifikat in der öffentlichen FSC-Datenbank nach Name des Inhabers oder nach Code im FSC-C###### Format. Überprüfen Sie vier Elemente: gültiger Status, nicht abgelaufen, ausgesetzt oder zurückgezogen; ein Firmenname, der dem Namen des Lieferanten und nicht seinem eigenen Zeichen entspricht; ein Geltungsbereich, der die tatsächliche Produktkategorie abdeckt; und die ausstellende Zertifizierungsstelle. Ein Zertifikat, das auf ein Material beschränkt ist, erstreckt sich nicht auf ein anderes.</p>\n<p>Ein FSC-zertifiziertes Unternehmen verkauft nicht unbedingt nur zertifizierte Produkte. Der in der Basis angegebene Umfang definiert die Grenzen der Behauptung.</p>\n<h2>Zertifizierung der Kompostierbarkeit BPI</h2>\n<p>Die BPI-Datenbank listet jeden zertifizierten Artikel nach Hersteller und Referenznummer auf. Die Zertifizierung betrifft bestimmte Fertigprodukte, nicht das Unternehmen als Ganzes. Suchen Sie nach dem genauen Produkt oder der Referenz: Einige Artikel in einem Katalog können zertifiziert werden, ohne dass andere zertifiziert werden.</p>\n<h2>BRC Global Standard für Verpackungsmaterialien</h2>\n<p>Die BRC-Zertifikate, heute BRCGS, sind im offiziellen BRCGS-Verzeichnis verifiziert. Es gibt die Anzahl, Ebene, Art des Audits und das Ablaufdatum an. Die Bescheinigung muss gültig sein. Es wird regelmäßig nach geplanten Audits neu herausgegeben; eine abgelaufene Nummer in einer alten Broschüre bestätigt die aktuelle Einhaltung nicht.</p>\n<h2>Warnzeichen</h2>\n<ul><li>Eine fehlende Nummer an der Basis der ausstellenden Stelle ist das direkteste Zeichen eines hergestellten Anspruchs.</li><li>Ein abgelaufenes oder zurückgezogenes Zertifikat verbleibt in den aktuellen Handelsdokumenten.</li><li>Der Inhaber der Bescheinigung entspricht nicht der Rechnungsstellungsstelle.</li><li>Eine Bescheinigung, die für ein Material oder eine Kategorie gültig ist, wird verwendet, um eine Behauptung über eine andere zu rechtfertigen.</li><li>Der Lieferant weigert sich, die relevanten Unterlagen für das Produkt oder Material vorzulegen. Öffentliche nummern sind vorzuziehen, wo sie vorhanden sind, aber nicht alle produktspezifischen begründungen werden auf den websites der lieferanten veröffentlicht.</li></ul>\n<h2>Checkliste</h2>\n<table><thead><tr><th>Überprüfung</th><th>Warum es tun</th><th>Beantragtes Dokument</th><th>Informationen Corncomp</th></tr></thead><tbody>\n<tr><td>gültiger Status</td><td>Ein abgelaufenes, ausgesetztes oder zurückgezogenes Zertifikat bestätigt die aktuelle Einhaltung nicht.</td><td>Aktuelle Zertifikatsnummer und Status.</td><td><a href=\"/de/quality/\">Bescheinigungen</a></td></tr>\n<tr><td>Korrespondenz des Namens</td><td>Ein Handelszeichen kann die juristische Person maskieren.</td><td>Vollständiger rechtlicher Name auf der Bescheinigung.</td><td><a href=\"/de/quality/\">Zertifizierungen und Firmenidentität</a> ; <a href=\"/de/about/\">Über</a></td></tr>\n<tr><td>Umfang des Produkts oder Materials</td><td>Ein Zertifikat erstreckt sich nicht auf andere Materialien oder Produkte.</td><td>Beschreibung des Umfangs in Bezug auf Ihre Referenz oder Spezifikation.</td><td><a href=\"/de/quality/\">Anwendbarkeit der Bescheinigungen</a></td></tr>\n<tr><td>Verbundene Fertigungsstätte</td><td>Stellen Sie sicher, dass die geprüfte Website die Bestellung tatsächlich produziert.</td><td>Anschrift des mit dem Zertifikat verbundenen zertifizierten Standorts.</td><td><a href=\"/de/about/factory/\">Fabrik und Fertigung</a></td></tr>\n<tr><td>Dokumente auf Anfrage erhältlich</td><td>Nicht alle produzierten Dokumente werden auf der Website des Lieferanten veröffentlicht.</td><td>Auftragsspezifische Bescheinigungsunterlagen.</td><td><a href=\"/de/contact/\">Kontakt Corncomp</a></td></tr>\n</tbody></table>\n<p>Benötigen Sie Dokumente für Ihre Spezifikationen? <a href=\"/de/contact/\">Kontakt Corncomp</a>.</p>\n<h2>Überprüfen Sie vor der ersten Bestellung, dann regelmäßig</h2>\n<p><img alt=\"Certificat imprimé illustrant un document de certification de durabilité d’un fournisseur\" src=\"/media/wp/617-certificate-document.jpg\"/></p>\n<p>Einige Minuten pro Zertifikat reichen aus, um diese Prüfungen vor der ersten Bestellung durchzuführen. Für eine fortgesetzte Beziehung, wiederholen Sie regelmäßig: Zertifikate verfallen und müssen erneuert werden. Ein vor zwei Jahren zertifizierter Lieferant ist möglicherweise kein Lieferant mehr.</p>\n<p>Corncomp öffentliche Audit-Nummern, Standards und Links sind auf der Seite <a href=\"/de/quality/\">Qualität und Zertifizierung</a>Kontaktieren Sie das Team für Dokumente, die für eine Bestellung spezifisch sind und nicht veröffentlicht werden. Um die Vorwürfe zu verstehen, siehe die Guides <a href=\"/de/blog/bpi-vs-fsc-certification/\">BPI und FSC</a> und <a href=\"/de/blog/pla-vs-bagasse-vs-fsc-paper/\">PLA, Bagasse und FSC-Papier</a>Der Anwendungsbereich der Bescheinigungen zählt auch im Rahmen der <a href=\"/de/blog/eu-single-use-plastics-directive-explained/\">Europäische Einweg-Kunststoffrichtlinie</a> und <a href=\"/de/blog/us-state-plastic-packaging-laws-explained/\">Vereinigte Staaten Plastic Packaging Gesetze</a>.</p>",
+      "bodyHtml": "<p>Prüfen Sie im Verzeichnis der Zertifizierungsstelle den Inhaber oder Standort, die Gültigkeit und den Geltungsbereich. Gleichen Sie anschließend den konkreten Artikel oder die Aussage ab.</p><p><a href=\"https://search.fsc.org/\">FSC Search</a> · <a href=\"https://products.bpiworld.org/\">BPI Product Catalog</a> · <a href=\"https://directory.brcgs.com/\">BRCGS Directory</a></p><p>Ein Zertifizierungslogo auf einem Produktblatt beweist nicht, dass der Lieferant das Zertifikat erhalten hat. FSC, BPI und BRC unterhalten öffentliche Basen, die es Käufern ermöglichen, Erklärungen zu überprüfen. Hier sind die Punkte zu überprüfen.</p>\n<table><thead><tr><th scope=\"col\">System</th><th scope=\"col\">Offizielles Verzeichnis</th><th scope=\"col\">Was abzugleichen ist</th></tr></thead><tbody><tr><td>FSC</td><td><a href=\"https://search.fsc.org/\">FSC Search</a></td><td>Zertifikatsinhaber, Status, Geltungsbereich und Aussage auf Verkaufsdokumenten</td></tr><tr><td>BPI</td><td><a href=\"https://products.bpiworld.org/\">BPI Product Catalog</a></td><td>Gelisteter fertiger Artikel und anwendbares Kompostierbarkeitssystem</td></tr><tr><td>BRCGS</td><td><a href=\"https://directory.brcgs.com/\">BRCGS Directory</a></td><td>Produktionsstandort, anwendbarer Standard, Status und Geltungsbereich</td></tr></tbody></table>\n<h2>FSC-Produktkette</h2>\n<p><img alt=\"Loupe sur un document, illustration de la vérification des certifications d’un fournisseur\" src=\"/media/wp/616-verifying-certification-documents.jpg\"/></p>\n<p>Durchsuchen Sie das Zertifikat in der öffentlichen FSC-Datenbank nach Name des Inhabers oder nach Code im FSC-C###### Format. Überprüfen Sie vier Elemente: gültiger Status, nicht abgelaufen, ausgesetzt oder zurückgezogen; ein Firmenname, der dem Namen des Lieferanten und nicht seinem eigenen Zeichen entspricht; ein Geltungsbereich, der die tatsächliche Produktkategorie abdeckt; und die ausstellende Zertifizierungsstelle. Ein Zertifikat, das auf ein Material beschränkt ist, erstreckt sich nicht auf ein anderes.</p>\n<p>Ein FSC-zertifiziertes Unternehmen verkauft nicht unbedingt nur zertifizierte Produkte. Der in der Basis angegebene Umfang definiert die Grenzen der Behauptung.</p>\n<h2>Zertifizierung der Kompostierbarkeit BPI</h2>\n<p>Die BPI-Datenbank listet jeden zertifizierten Artikel nach Hersteller und Referenznummer auf. Die Zertifizierung betrifft bestimmte Fertigprodukte, nicht das Unternehmen als Ganzes. Suchen Sie nach dem genauen Produkt oder der Artikelnummer: Einige Artikel in einem Katalog können zertifiziert werden, ohne dass andere zertifiziert werden.</p>\n<h2>BRC Global Standard für Verpackungsmaterialien</h2>\n<p>Die BRC-Zertifikate, heute BRCGS, sind im offiziellen BRCGS-Verzeichnis verifiziert. Es gibt die Anzahl, Ebene, Art des Audits und das Ablaufdatum an. Die Bescheinigung muss gültig sein. Es wird regelmäßig nach geplanten Audits neu herausgegeben; eine abgelaufene Nummer in einer alten Broschüre bestätigt die aktuelle Einhaltung nicht.</p>\n<h2>Warnzeichen</h2>\n<ul><li>Eine fehlende Nummer an der Basis der ausstellenden Stelle ist das direkteste Zeichen eines hergestellten Anspruchs.</li><li>Ein abgelaufenes oder zurückgezogenes Zertifikat verbleibt in den aktuellen Handelsdokumenten.</li><li>Der Inhaber der Bescheinigung entspricht nicht der Rechnungsstellungsstelle.</li><li>Eine Bescheinigung, die für ein Material oder eine Kategorie gültig ist, wird verwendet, um eine Behauptung über eine andere zu rechtfertigen.</li><li>Der Lieferant weigert sich, die relevanten Unterlagen für das Produkt oder Material vorzulegen. Öffentliche nummern sind vorzuziehen, wo sie vorhanden sind, aber nicht alle produktspezifischen begründungen werden auf den websites der lieferanten veröffentlicht.</li></ul>\n<h2>Checkliste</h2>\n<table><thead><tr><th>Überprüfung</th><th>Warum es tun</th><th>Beantragtes Dokument</th><th>Informationen Corncomp</th></tr></thead><tbody>\n<tr><td>gültiger Status</td><td>Ein abgelaufenes, ausgesetztes oder zurückgezogenes Zertifikat bestätigt die aktuelle Einhaltung nicht.</td><td>Aktuelle Zertifikatsnummer und Status.</td><td><a href=\"/de/quality/\">Bescheinigungen</a></td></tr>\n<tr><td>Korrespondenz des Namens</td><td>Ein Handelszeichen kann die juristische Person maskieren.</td><td>Vollständiger rechtlicher Name auf der Bescheinigung.</td><td><a href=\"/de/quality/\">Zertifizierungen und Firmenidentität</a> ; <a href=\"/de/about/\">Über</a></td></tr>\n<tr><td>Umfang des Produkts oder Materials</td><td>Ein Zertifikat erstreckt sich nicht auf andere Materialien oder Produkte.</td><td>Beschreibung des Umfangs in Bezug auf Ihre Artikelnummer oder Spezifikation.</td><td><a href=\"/de/quality/\">Anwendbarkeit der Bescheinigungen</a></td></tr>\n<tr><td>Verbundene Fertigungsstätte</td><td>Stellen Sie sicher, dass die geprüfte Website die Bestellung tatsächlich produziert.</td><td>Anschrift des mit dem Zertifikat verbundenen zertifizierten Standorts.</td><td><a href=\"/de/about/factory/\">Fabrik und Fertigung</a></td></tr>\n<tr><td>Dokumente auf Anfrage erhältlich</td><td>Nicht alle produzierten Dokumente werden auf der Website des Lieferanten veröffentlicht.</td><td>Auftragsspezifische Bescheinigungsunterlagen.</td><td><a href=\"/de/contact/\">Kontakt Corncomp</a></td></tr>\n</tbody></table>\n<p>Benötigen Sie Dokumente für Ihre Spezifikationen? <a href=\"/de/contact/\">Kontakt Corncomp</a>.</p>\n<h2>Überprüfen Sie vor der ersten Bestellung, dann regelmäßig</h2>\n<p><img alt=\"Certificat imprimé illustrant un document de certification de durabilité d’un fournisseur\" src=\"/media/wp/617-certificate-document.jpg\"/></p>\n<p>Einige Minuten pro Zertifikat reichen aus, um diese Prüfungen vor der ersten Bestellung durchzuführen. Für eine fortgesetzte Beziehung, wiederholen Sie regelmäßig: Zertifikate verfallen und müssen erneuert werden. Ein vor zwei Jahren zertifizierter Lieferant ist möglicherweise kein Lieferant mehr.</p>\n<p>Corncomp öffentliche Audit-Nummern, Standards und Links sind auf der Seite <a href=\"/de/quality/\">Qualität und Zertifizierung</a>Kontaktieren Sie das Team für Dokumente, die für eine Bestellung spezifisch sind und nicht veröffentlicht werden. Um die Vorwürfe zu verstehen, siehe die Guides <a href=\"/de/blog/bpi-vs-fsc-certification/\">BPI und FSC</a> und <a href=\"/de/blog/pla-vs-bagasse-vs-fsc-paper/\">PLA, Bagasse und FSC-Papier</a>Der Anwendungsbereich der Bescheinigungen zählt auch im Rahmen der <a href=\"/de/blog/eu-single-use-plastics-directive-explained/\">Europäische Einweg-Kunststoffrichtlinie</a> und <a href=\"/de/blog/us-state-plastic-packaging-laws-explained/\">Vereinigte Staaten Plastic Packaging Gesetze</a>.</p>",
       "alt": "Loupe auf einem Dokument, Illustration der Überprüfung von Zertifizierungen eines Lieferanten",
       "sourceHash": "d0350c4f22064cf3c60a1b7799437ee2137045b16ffdd099876dc012dcafac06",
       "dateModified": "2026-09-24",
@@ -2048,7 +2048,7 @@
       "route": "/de/blog/pla-vs-bagasse-vs-fsc-paper/",
       "title": "PLA, Bagasse oder FSC-Papier: geeignetes Material auswählen",
       "description": "Vergleichen Sie PLA-, Bagasse- und FSC-zertifiziertes Papier für Lebensmittelverpackungen: Wärme, Zertifizierung und Gebrauchstauglichkeit.",
-      "bodyHtml": "<p>Für warme Speisen kommen Bagasse-Schalen, für Schachteln und Becher Karton und für transparente Kaltgetränkedeckel PLA infrage. Prüfen Sie Hitze-, Fett- und Feuchtebeständigkeit am Endprodukt. FSC betrifft die Faserherkunft. Kompostierbarkeit und Entsorgungsweg sind separat zu prüfen. Lassen Sie bei transparenten Deckeln für kalte Anwendungen die Einsatzbedingungen vom Lieferanten bestätigen.</p><p><a href=\"https://search.fsc.org/\">FSC Search</a> · <a href=\"https://products.bpiworld.org/\">BPI Product Catalog</a></p><p>Um Kunststoffverpackungen zu ersetzen, muss ein geeignetes Material ausgewählt werden. PLA, Bagasse und FSC-zertifiziertes Papier haben jeweils ihre eigenen Vorteile. Ein Wahlfehler kann zu einem erweichten Behälter, einem wärmeverformten Deckel oder einem schwer zu rechtfertigenden Anspruch auf Kompostierbarkeit führen.</p>\n<h2>FSC-zertifiziertes Papier und Kraftkarton</h2>\n<p><img alt=\"Forêt de pins gérée durablement illustrant la traçabilité des fibres de bois selon la chaîne de contrôle FSC\" src=\"/media/wp/613-sustainably-managed-forest---fsc-wood-fiber-sourcing.jpg\"/></p>\n<p>FSC gilt für Holzfasermaterialien, einschließlich Kraft und Karton aus verantwortungsvoll bewirtschafteten Wäldern. Die Angabe eignet sich für Strohhalme, Becher, Schalen und Schachteln aus echtem Papier; siehe <a href=\"/de/products/food-boxes-containers/paper-food-boxes/\">FSC-zertifizierte Mahlzeitboxen</a> und <a href=\"/de/products/cups-bowls/salad-bowls/\">FSC-zertifizierte Papierschalen</a> Corncomp. Von den drei verglichenen Materialien bietet nur diese Kategorie eine Produktkette (Chain of Custody): Jedes zertifizierte Produkt kann bis zu seiner Waldquelle zurückverfolgt werden.</p>\n<p>Das FSC-Papier allein hat wenig Widerstand gegen Feuchtigkeit und Fett. Karton ohne Beschichtung erweicht schnell im Kontakt mit heißen Flüssigkeiten oder fetthaltigen Lebensmitteln. Die meisten Restaurierungspapierverpackungen haben daher eine Beschichtung oder sind mit einem Deckel oder Fenster aus einem anderen Material verbunden.</p>\n<p>Einige kraftgeformte Lebensmittelbehälter, einschließlich Corncomps Natural Kraft Paper Food Container, haben eine separate DIN CERTCO-Zertifizierung der industriellen Kompostierbarkeit gemäß DIN EN 13432 und ASTM D6400 durch die angeschlossene Produktionsgesellschaft Ningbo Millionpack Co., Ltd. Diese Zertifizierung ergänzt die FSC-Produktkette, ohne sie zu ersetzen.</p>\n<h2>PLA, Polymilchsäure</h2>\n<p>PLA ist ein Biokunststoff pflanzlichen Ursprungs, der aus fermentierter Stärke, meist Mais, gewonnen wird. Es ist das transparenteste aller drei Materialien, nicht nur transluzent. Es wird daher häufig für Deckel, Fenster und Becher für kalte Getränke gewählt, deren Inhalt sichtbar bleiben muss.</p>\n<p>Seine Grenze ist die Hitze: Es erweicht bei relativ niedrigen Temperaturen und ist nicht geeignet für heiße Suppen, Kaffee oder Lebensmittel, die direkt aus dem Braten kommen. Kompostierbarkeit ist eine Frage der industriellen Kompostierung, nicht der häuslichen Kompostierung. Es braucht eine kommerzielle Einrichtung, die wie geplant zusammenbricht; Bei Deponien ist sein Verhalten näher an herkömmlichem Plastik. Corncomp schlägt eine <a href=\"/de/products/pla-lid/\">Deckel PLA</a> für Salatschalen und eine hitzebeständige kristallisierte PLA Option im Bereich von <a href=\"/de/products/cpla-cutlery/\">SPLA abgedeckt</a>.</p>\n<h2>Bagasse, Zuckerrohrfasern</h2>\n<p>Die Bagasse wird nach Extraktion des Safts aus dem restlichen Rohrzellstoff geformt. Sie bewertet daher eher ein landwirtschaftliches Nebenprodukt als ein neues Material. Natürlich starr und viel hitzebeständiger als PLA, wird es oft für Suppentöpfe, heiße Speisenschüsseln und Take-Out-Behälter verwendet, die ihre Form vor Dampf und heißen Flüssigkeiten behalten müssen.</p>\n<p>Bagasse gehört zum gleichen BPI/ASTM D6400-Kompostierbarkeits-Framework wie PLA. Corncomp bietet in diesem Zusammenhang BPI-zertifizierte Bagasse-Produkte an; Die Anwendbarkeit der Zertifizierung variiert je nach Spezifikation. Da Bagasse keine Holzfaser ist, trägt sie keine FSC-Zertifizierung. Diese Unterscheidung wird manchmal in den kommerziellen Argumenten der Lieferanten verschwommen. Corncomp Bagasse Suppentöpfe sind Teil der <a href=\"/de/products/cups-bowls/\">Palette von Schüsseln und Suppentöpfen</a>.</p>\n<h2>Vergleichstabelle</h2>\n<table><thead><tr><th>Material</th><th>Derzeitige Verwendung</th><th>Beständigkeit gegen Hitze und Fett</th><th>Kompostierbarkeit</th><th>Aktuelle Zertifizierung</th></tr></thead><tbody>\n<tr><td>Papier und Kraft FSC</td><td>Strohhalme, Becher, Kisten und Markendruck</td><td>Abhängig von Karton, Beschichtung und Einsatzbedingungen</td><td>FSC ist keine Kompostierbarkeits-Zertifizierung. Einige geformte Behälter, wie Natural Kraft Paper Food Container, haben separate DIN CERTCO.</td><td>FSC-Produktkette, mit DIN CERTCO für bestimmte Spezifikationen</td></tr>\n<tr><td>PLA</td><td>Transparente Deckel, Fenster und Kaltgetränkebecher</td><td>niedrig</td><td>Prüfen Sie, ob der fertige Artikel für industrielle oder häusliche Kompostierung zertifiziert ist</td><td>Prüfen Sie den genauen Eintrag im BPI Product Catalog</td></tr>\n<tr><td>Bagasse</td><td>Heiße Suppentöpfe, Schüsseln und Entnahmebehälter</td><td>hoch</td><td>Prüfen Sie die Zertifizierung des fertigen Artikels und akzeptierte Entsorgungswege</td><td>Prüfen Sie den genauen Eintrag im BPI Product Catalog</td></tr>\n</tbody></table>\n<p>Die Anwendbarkeit der Zertifizierung variiert je nach Produkt und seinen Spezifikationen. Siehe Verifizierungsnummern und Links auf der Seite <a href=\"/de/quality/\">Qualität und Zertifizierung</a>.</p>\n<h2>Verbinden Sie mehrere Themen</h2>\n<p><img alt=\"Gobelet en papier et boîte alimentaire compostables illustrant des emballages associant plusieurs matières\" src=\"/media/wp/603-compostable-paper-cup-and-food-box-packaging.jpg\"/></p>\n<p>Nur wenige Restaurierungsmarken verwenden überall nur ein Material. Eine zertifizierte FSC-Kraft kann mit einem PLA-Fenster kombiniert werden, um den Inhalt anzuzeigen, oder ein Bagasse-Suppentopf zu einem FSC-zertifizierten Papierdeckel. Die Anpassung jeder Komponente an ihre Funktion ermöglicht im Allgemeinen eine geeignetere Verpackung und besser unterstützte Ansprüche.</p>\n<p>Um die Vorwürfe zu verstehen, konsultieren Sie die <a href=\"/de/blog/bpi-vs-fsc-certification/\">Unterschiede zwischen BPI und FSC</a> und die Methode für <a href=\"/de/blog/how-to-verify-supplier-sustainability-certifications/\">Prüfen Sie die Zertifizierungen eines Lieferanten</a>.</p>\n<p>Corncomp stellt seine Papierstrohhalme intern her und bietet eine Auswahl an Produkten in PLA und Bagasse an, einschließlich bestimmter Spezifikationen, die von produktspezifischen Zertifizierungen abgedeckt werden. Die Quelle der Herstellung und Anwendbarkeit der Zertifizierungen variieren je nach Produkt und müssen für die bestellte Referenz bestätigt werden. Siehe <a href=\"/de/products/\">Katalog</a> und Seite <a href=\"/de/quality/\">Qualität und Zertifizierung</a>Für Mindestmengen, Fristen und kundenspezifischen Druck konsultieren Sie die <a href=\"/de/contact/\">Informationen und Ersuchen vor der Bestellung</a>.</p>\n<p>Die Guides auf der <a href=\"/de/blog/eu-single-use-plastics-directive-explained/\">Europäische Einweg-Kunststoffrichtlinie</a> und <a href=\"/de/blog/us-state-plastic-packaging-laws-explained/\">Gesetze amerikanischer Staaten</a> die relevanten Sachverhalte auf diesen geregelten Märkten darstellen.</p>\n<p>Um ein Material auszuwählen, <a href=\"/de/custom-packaging/\">präsentieren Sie Ihr Produkt und seine Verwendung</a>, oder <a href=\"/de/contact/\">Kontakt mit Corncomp</a> für eine Empfehlung.</p>",
+      "bodyHtml": "<p>Für warme Speisen kommen Bagasse-Schalen, für Schachteln und Becher Karton und für transparente Kaltgetränkedeckel PLA infrage. Prüfen Sie Hitze-, Fett- und Feuchtebeständigkeit am Endprodukt. FSC betrifft die Faserherkunft. Kompostierbarkeit und Entsorgungsweg sind separat zu prüfen. Lassen Sie bei transparenten Deckeln für kalte Anwendungen die Einsatzbedingungen vom Lieferanten bestätigen.</p><p><a href=\"https://search.fsc.org/\">FSC Search</a> · <a href=\"https://products.bpiworld.org/\">BPI Product Catalog</a></p><p>Um Kunststoffverpackungen zu ersetzen, muss ein geeignetes Material ausgewählt werden. PLA, Bagasse und FSC-zertifiziertes Papier haben jeweils ihre eigenen Vorteile. Ein Wahlfehler kann zu einem erweichten Behälter, einem wärmeverformten Deckel oder einem schwer zu rechtfertigenden Anspruch auf Kompostierbarkeit führen.</p>\n<h2>FSC-zertifiziertes Papier und Kraftkarton</h2>\n<p><img alt=\"Forêt de pins gérée durablement illustrant la traçabilité des fibres de bois selon la chaîne de contrôle FSC\" src=\"/media/wp/613-sustainably-managed-forest---fsc-wood-fiber-sourcing.jpg\"/></p>\n<p>FSC gilt für Holzfasermaterialien, einschließlich Kraft und Karton aus verantwortungsvoll bewirtschafteten Wäldern. Die Angabe eignet sich für Strohhalme, Becher, Schalen und Schachteln aus echtem Papier; siehe <a href=\"/de/products/food-boxes-containers/paper-food-boxes/\">FSC-zertifizierte Mahlzeitboxen</a> und <a href=\"/de/products/cups-bowls/salad-bowls/\">FSC-zertifizierte Papierschalen</a> Corncomp. Von den drei verglichenen Materialien bietet nur diese Kategorie eine Produktkette (Chain of Custody): Jedes zertifizierte Produkt kann bis zu seiner Waldquelle zurückverfolgt werden.</p>\n<p>Das FSC-Papier allein hat wenig Widerstand gegen Feuchtigkeit und Fett. Karton ohne Beschichtung erweicht schnell im Kontakt mit heißen Flüssigkeiten oder fetthaltigen Lebensmitteln. Die meisten Restaurierungspapierverpackungen haben daher eine Beschichtung oder sind mit einem Deckel oder Fenster aus einem anderen Material verbunden.</p>\n<p>Einige kraftgeformte Lebensmittelbehälter, einschließlich Corncomps Natural Kraft Paper Food Container, haben eine separate DIN CERTCO-Zertifizierung der industriellen Kompostierbarkeit gemäß DIN EN 13432 und ASTM D6400 durch die angeschlossene Produktionsgesellschaft Ningbo Millionpack Co., Ltd. Diese Zertifizierung ergänzt die FSC-Produktkette, ohne sie zu ersetzen.</p>\n<h2>PLA, Polymilchsäure</h2>\n<p>PLA ist ein Biokunststoff pflanzlichen Ursprungs, der aus fermentierter Stärke, meist Mais, gewonnen wird. Es ist das transparenteste aller drei Materialien, nicht nur transluzent. Es wird daher häufig für Deckel, Fenster und Becher für kalte Getränke gewählt, deren Inhalt sichtbar bleiben muss.</p>\n<p>Seine Grenze ist die Hitze: Es erweicht bei relativ niedrigen Temperaturen und ist nicht geeignet für heiße Suppen, Kaffee oder Lebensmittel, die direkt aus dem Braten kommen. Kompostierbarkeit ist eine Frage der industriellen Kompostierung, nicht der häuslichen Kompostierung. Es braucht eine kommerzielle Einrichtung, die wie geplant zusammenbricht; Bei Deponien ist sein Verhalten näher an herkömmlichem Plastik. Corncomp schlägt eine <a href=\"/de/products/pla-lid/\">Deckel PLA</a> für Salatschalen und eine hitzebeständige kristallisierte PLA Option im Bereich von <a href=\"/de/products/cpla-cutlery/\">SPLA abgedeckt</a>.</p>\n<h2>Bagasse, Zuckerrohrfasern</h2>\n<p>Die Bagasse wird nach Extraktion des Safts aus dem restlichen Rohrzellstoff geformt. Sie bewertet daher eher ein landwirtschaftliches Nebenprodukt als ein neues Material. Natürlich starr und viel hitzebeständiger als PLA, wird es oft für Suppentöpfe, heiße Speisenschüsseln und Take-Out-Behälter verwendet, die ihre Form vor Dampf und heißen Flüssigkeiten behalten müssen.</p>\n<p>Bagasse gehört zum gleichen BPI/ASTM D6400-Kompostierbarkeits-Framework wie PLA. Corncomp bietet in diesem Zusammenhang BPI-zertifizierte Bagasse-Produkte an; Die Anwendbarkeit der Zertifizierung variiert je nach Spezifikation. Da Bagasse keine Holzfaser ist, trägt sie keine FSC-Zertifizierung. Diese Unterscheidung wird manchmal in den kommerziellen Argumenten der Lieferanten verschwommen. Corncomp Bagasse Suppentöpfe sind Teil der <a href=\"/de/products/cups-bowls/\">Palette von Schüsseln und Suppentöpfen</a>.</p>\n<h2>Vergleichstabelle</h2>\n<table><thead><tr><th>Material</th><th>Derzeitige Verwendung</th><th>Beständigkeit gegen Hitze und Fett</th><th>Kompostierbarkeit</th><th>Aktuelle Zertifizierung</th></tr></thead><tbody>\n<tr><td>Papier und Kraft FSC</td><td>Strohhalme, Becher, Kisten und Markendruck</td><td>Abhängig von Karton, Beschichtung und Einsatzbedingungen</td><td>FSC ist keine Kompostierbarkeits-Zertifizierung. Einige geformte Behälter, wie Natural Kraft Paper Food Container, haben separate DIN CERTCO.</td><td>FSC-Produktkette, mit DIN CERTCO für bestimmte Spezifikationen</td></tr>\n<tr><td>PLA</td><td>Transparente Deckel, Fenster und Kaltgetränkebecher</td><td>niedrig</td><td>Prüfen Sie, ob der fertige Artikel für industrielle oder häusliche Kompostierung zertifiziert ist</td><td>Prüfen Sie den genauen Eintrag im BPI Product Catalog</td></tr>\n<tr><td>Bagasse</td><td>Heiße Suppentöpfe, Schüsseln und Entnahmebehälter</td><td>hoch</td><td>Prüfen Sie die Zertifizierung des fertigen Artikels und akzeptierte Entsorgungswege</td><td>Prüfen Sie den genauen Eintrag im BPI Product Catalog</td></tr>\n</tbody></table>\n<p>Die Anwendbarkeit der Zertifizierung variiert je nach Produkt und seinen Spezifikationen. Siehe Verifizierungsnummern und Links auf der Seite <a href=\"/de/quality/\">Qualität und Zertifizierung</a>.</p>\n<h2>Verbinden Sie mehrere Themen</h2>\n<p><img alt=\"Gobelet en papier et boîte alimentaire compostables illustrant des emballages associant plusieurs matières\" src=\"/media/wp/603-compostable-paper-cup-and-food-box-packaging.jpg\"/></p>\n<p>Nur wenige Restaurierungsmarken verwenden überall nur ein Material. Eine zertifizierte FSC-Kraft kann mit einem PLA-Fenster kombiniert werden, um den Inhalt anzuzeigen, oder ein Bagasse-Suppentopf zu einem FSC-zertifizierten Papierdeckel. Die Anpassung jeder Komponente an ihre Funktion ermöglicht im Allgemeinen eine geeignetere Verpackung und besser unterstützte Ansprüche.</p>\n<p>Um die Vorwürfe zu verstehen, konsultieren Sie die <a href=\"/de/blog/bpi-vs-fsc-certification/\">Unterschiede zwischen BPI und FSC</a> und die Methode für <a href=\"/de/blog/how-to-verify-supplier-sustainability-certifications/\">Prüfen Sie die Zertifizierungen eines Lieferanten</a>.</p>\n<p>Corncomp stellt seine Papierstrohhalme intern her und bietet eine Auswahl an Produkten in PLA und Bagasse an, einschließlich bestimmter Spezifikationen, die von produktspezifischen Zertifizierungen abgedeckt werden. Die Quelle der Herstellung und Anwendbarkeit der Zertifizierungen variieren je nach Produkt und müssen für den bestellten Artikel bestätigt werden. Siehe <a href=\"/de/products/\">Katalog</a> und Seite <a href=\"/de/quality/\">Qualität und Zertifizierung</a>Für Mindestmengen, Fristen und kundenspezifischen Druck konsultieren Sie die <a href=\"/de/contact/\">Informationen und Ersuchen vor der Bestellung</a>.</p>\n<p>Die Guides auf der <a href=\"/de/blog/eu-single-use-plastics-directive-explained/\">Europäische Einweg-Kunststoffrichtlinie</a> und <a href=\"/de/blog/us-state-plastic-packaging-laws-explained/\">Gesetze amerikanischer Staaten</a> die relevanten Sachverhalte auf diesen geregelten Märkten darstellen.</p>\n<p>Um ein Material auszuwählen, <a href=\"/de/custom-packaging/\">präsentieren Sie Ihr Produkt und seine Verwendung</a>, oder <a href=\"/de/contact/\">Kontakt mit Corncomp</a> für eine Empfehlung.</p>",
       "alt": "Nachhaltig bewirtschafteter Kiefernwald veranschaulicht die FSC-Produktkette von Holzfasern",
       "sourceHash": "81bc70e9e8baf0dc1948cab8eb2a1bcfe4cb0730a7f01279d58b6d84c9247634",
       "dateModified": "2026-09-24",

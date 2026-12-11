@@ -40,5 +40,6 @@ test('llms.txt keeps company claims inside the verified scope', () => {
   assert.doesNotMatch(source, /password|api[_ -]?key|token/i);
   assert.doesNotMatch(source, /alliance/i);
   assert.match(source, /sam\.zhou@corn-comp\.com/);
-  assert.doesNotMatch(source, /\+86|\btelephone|\bphone\b/i);
+  assert.match(source, /\+86-574-86961222/);
+  assert.doesNotMatch(source, /0086-574-86961222|\+86 574 8696 1222|\+86 57486961222/);
 });

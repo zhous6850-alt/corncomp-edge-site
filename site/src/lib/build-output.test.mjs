@@ -280,7 +280,7 @@ test('the footer preserves company contact, social, copyright and floating inqui
   const html = await readFile(new URL('../../dist/index.html', import.meta.url), 'utf8');
 
   assert.match(html, /No\.2 Building, No\.3 Wanquanhe Road/);
-  assert.match(html, /0086-574-86961222/);
+  assert.match(html, /\+86-574-86961222/);
   assert.match(html, /\+65 8160 3123/);
   assert.match(html, /\+86 138 0663 2002/);
   assert.match(html, /sam\.zhou@corn-comp\.com/);
