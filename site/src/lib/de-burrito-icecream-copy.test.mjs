@@ -82,3 +82,38 @@ test('German fry product names are proper German on their SKU pages and wherever
     for (const old of oldFryNames) assert.ok(!html.includes(old), route + ' still has ' + old);
   }
 });
+
+test('German kraft ice cream cup page names top and bottom diameters correctly and the white cup table matches', async () => {
+  const kraft = await read('/de/products/kraft-colour-ice-cream-cup/');
+  assert.match(kraft, /Die oberen Durchmesser reichen von 75 mm bis 105 mm; die Tabelle nennt Artikelnummern, untere Durchmesser und Höhen\./);
+  assert.doesNotMatch(kraft, /größeren Durchmesser|geringere Durchmesser|Hoch \(mm\)|vorgesehenem Abschnitt|ein Glas Kraftfarbe/);
+  assert.ok(kraft.includes('Obermaß (mm)') && kraft.includes('Bodenmaß (mm)'));
+  const white = await read('/de/products/cups-bowls/ice-cream-cups/cardboard-ice-cream-cup/');
+  assert.ok(white.includes('Obermaß (mm)') && white.includes('Bodenmaß (mm)'));
+  assert.doesNotMatch(white, /Hoch \(mm\)/);
+});
+
+test('German open wrap cup page uses Burritohalter in the image alt and no leftover Burrito-Halter', async () => {
+  const html = await read('/de/products/cardboard-open-wrap-cup/');
+  assert.ok(html.includes('alt="Offener Burritohalter aus Kraftpapier mit Pommes frites"'));
+  assert.ok(!html.includes('Burrito-Halter'));
+  const white = await read('/de/products/food-boxes-containers/wrap-boxes/white-open-wrap-cup/');
+  assert.ok(!white.includes('Burrito-Halter'));
+});
+
+test('German fries SKU pages carry no machine-translated fragments, hyphenated to-go or frozen-bag wording', async () => {
+  const banned = /Black Cone|kraftgebraten|Schwarz gebraten|Cornet|gebratene[rn]? |Zwiebelwäscher|Take-Out|Verzögerung|weggenommen|Kegel|Naturkraftgebratener|Top-Verschluss|Top-closing|to-go|Seitenfaltenbeutel|Kissenbeutel|Tiefkühl|Kanada|Canada/;
+  const expectations = {
+    '/de/products/frite-cone-black/': ['Die schwarze Pommes-Spitztüte von Corncomp', 'Zwiebelringe', 'Take-away-Theken', 'Pommes-Spitztüte aus Kraftpapier</a>', 'Schwarze Pommes-Spitztüte auf weißem|Schwarze Pommes-Spitztüte aus Papier mit Pommes frites'],
+    '/de/products/frite-cone-kraft/': ['Die Pommes-Spitztüte aus Naturkraftpapier von Corncomp', 'Zwiebelringe', 'Schwarze Pommes-Spitztüte</a>'],
+    '/de/products/natural-kraft-closed-snack-cup/': ['Dieser Pommesbecher aus Naturkraftpapier', 'geschlossener Oberseite', 'Wie viele Becher sind in einem Karton verpackt?'],
+  };
+  for (const [route, needles] of Object.entries(expectations)) {
+    const html = await read(route);
+    const main = html.match(/<main[\s\S]*?<\/main>/)[0].replace(/<script[\s\S]*?<\/script>/g, '');
+    assert.doesNotMatch(main, banned, route);
+    assert.doesNotMatch(html.match(/<title>[^<]*<\/title>/)[0] + (html.match(/<meta name="description" content="[^"]*"/)?.[0] || ''), banned, route + ' head');
+    for (const needle of needles) assert.match(html, new RegExp(needle.replace(/[.*+?^${}()[\]\\]/g, (c) => (c === '|' ? c : '\\' + c))), route + ' ' + needle);
+    assert.doesNotMatch(main, /Anwendbarkeit auf Referenz|von der Referenz/, route);
+  }
+});
