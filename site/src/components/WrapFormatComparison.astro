@@ -1,0 +1,31 @@
+---
+import { englishInventory, localizedEntry, routeFor } from '../lib/localization.mjs';
+import { contentText } from '../lib/content-routes.mjs';
+import { WRAP_COMPARISON_PRODUCTS, WRAP_FORMAT_COMPARISON } from '../data/wrap-format-comparison.mjs';
+const { language } = Astro.props;
+const copy = WRAP_FORMAT_COMPARISON[language];
+const inventory = englishInventory();
+const links = (slugs) => slugs.map((slug) => inventory.find((item) => item.type === 'product' && item.slug === slug)).map((item) => ({ href: routeFor(language, item.contentKey), title: contentText(localizedEntry(language, item.contentKey).title) }));
+const sleeveLinks = links(WRAP_COMPARISON_PRODUCTS.sleeve);
+const boxLinks = links(WRAP_COMPARISON_PRODUCTS.box);
+---
+{copy && <section id={copy.id} class="format-comparison" aria-labelledby="format-comparison-title">
+  <h2 id="format-comparison-title">{copy.title}</h2>
+  <p class="format-comparison__intro">{copy.intro}</p>
+  <table>
+    <caption>{copy.caption}</caption>
+    <thead><tr><th scope="col">{copy.feature}</th><th scope="col">{copy.sleeve}</th><th scope="col">{copy.box}</th></tr></thead>
+    <tbody>
+      {copy.rows.map(([label, sleeve, box]) => <tr><th scope="row">{label}</th><td data-label={copy.sleeve}>{sleeve}</td><td data-label={copy.box}>{box}</td></tr>)}
+      <tr><th scope="row">{copy.pages}</th><td data-label={copy.sleeve}><ul>{sleeveLinks.map((link) => <li><a href={link.href}>{link.title}</a></li>)}</ul></td><td data-label={copy.box}><ul>{boxLinks.map((link) => <li><a href={link.href}>{link.title}</a></li>)}</ul></td></tr>
+    </tbody>
+  </table>
+  <p class="format-comparison__note">{copy.note}</p>
+</section>}
+<style>
+  .format-comparison{margin:34px 0 28px;scroll-margin-top:125px}.format-comparison h2{font-size:clamp(26px,2.8vw,34px);line-height:1.2;letter-spacing:-.03em;margin:0 0 14px}.format-comparison__intro{font-size:15px;line-height:1.7;color:#617065;max-width:900px;margin:0 0 20px}
+  .format-comparison table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #dce3da;font-size:14px;line-height:1.6}.format-comparison caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .format-comparison th,.format-comparison td{padding:14px 16px;border-bottom:1px solid #dce3da;text-align:start;vertical-align:top}.format-comparison thead th{background:#1c3927;color:#fffdf8;font-size:13px;letter-spacing:.02em}.format-comparison tbody th{width:17%;background:#f7f9f4;color:#1c3927;font-weight:700}.format-comparison td{width:41.5%;color:#35503b;overflow-wrap:anywhere}
+  .format-comparison ul{margin:0;padding:0;list-style:none}.format-comparison li+li{margin-top:6px}.format-comparison td a{font-weight:700;text-underline-offset:4px}.format-comparison__note{font-size:13px;line-height:1.6;color:#617065;margin:12px 0 0}
+  @media(max-width:700px){.format-comparison table,.format-comparison tbody,.format-comparison tr,.format-comparison td,.format-comparison tbody th{display:block;width:100%}.format-comparison thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.format-comparison tbody th{border-bottom:0;padding-bottom:6px}.format-comparison td{padding-top:6px;border-bottom:0}.format-comparison td::before{content:attr(data-label);display:block;font-size:11px;font-weight:700;letter-spacing:.06em;color:#587253;margin-bottom:2px}.format-comparison tr{border-bottom:1px solid #dce3da}}
+</style>
