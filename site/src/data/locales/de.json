@@ -1723,15 +1723,18 @@
     "product:doner-box": {
       "route": "/de/products/doner-box/",
       "title": "Dönerbox aus Papier, 2 Größen",
-      "description": "Dönerbox aus Papier in zwei Größen (CC01RD16DR, CC01RD26DR). Offset- oder Flexodruck, Mindestmenge ab 30 000 Stück, Lieferzeit ca. ein Monat.",
+      "seoTitle": "Dönerbox bedrucken: Papier mit Logo, 2 Größen",
+      "h1": "Dönerbox bedrucken: Papier-Dönerbox mit Logo in 2 Größen",
+      "description": "Dönerbox bedrucken lassen: Kraftpapier oder Weißkarton, 2 Größen (CC01RD16DR, CC01RD26DR), Offset- oder Flexodruck, bedruckt ab 50 000 Stück.",
       "sourceHash": "0a631e24459d7e2e53839eca75edae9ade0e7d151a926843590314e7eb3418cb",
-      "summary": "Diese Dönerbox aus Papier hat einen konischen Körper und einen runden Boden. Zwei Größen sind für Döner, Wraps und ähnliche Portionen zum Mitnehmen erhältlich.",
-      "specificationHeading": "Spezifikationen des Katalogs",
-      "comparisonHtml": "<p>Vergleichen Sie die obere Öffnung, den Boden und die Höhe mit dem Abschnitt. Fragen Sie nach Proben, um Passform und Präsentation vor der Bestellung zu überprüfen.</p>",
+      "summary": "Diese Papier-Dönerbox hat einen konischen Körper und einen runden Boden. Zwei Größen sind für Döner, Wraps und ähnliche Portionen zum Mitnehmen erhältlich. Sie lässt sich im Offset- oder Flexodruck mit Ihrem Logo bedrucken.",
+      "specificationHeading": "Spezifikationen der Dönerbox",
+      "comparisonHtml": "<p>Vergleichen Sie obere Öffnung, Boden und Höhe mit der Portion, die Sie verpacken möchten. Fragen Sie nach Mustern, um Passform und Präsentation vor der Bestellung zu prüfen.</p><h2>Dönerbox bedrucken lassen</h2><p>Beide Größen können individuell bedruckt werden, auch vollflächig. Gedruckt wird im Offset- oder Flexodruck; die Anzahl der Farben richtet sich nach Ihren Anforderungen und Ihrer Druckdatei.</p><p>Die Dönerbox ist aus Kraftpapier und aus weißem Karton erhältlich. Als Beschichtung stehen PE, PLA und eine wasserbasierte Beschichtung zur Verfügung. Die Dönerbox ist fettbeständig und auslaufsicher; prüfen Sie die Eignung für Ihr Füllgut vor der Festlegung anhand von Mustern.</p><p>Die Mindestbestellmenge beträgt 30 000 Stück pro Artikel bzw. 50 000 Stück pro Artikel bei Aufträgen mit individuellem Druck. Die Lieferzeit beträgt etwa 30 Tage nach Auftragsbestätigung.</p><p>Nennen Sie für ein Druckangebot Artikelnummer, Menge, Material, Beschichtung und Druckdatei. Hinweise zu Druckdaten und Ablauf finden Sie unter <a href=\"/de/custom-packaging/\">Individuell bedruckte Lebensmittelverpackungen</a>.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Welche Höhen werden vorgeschlagen?</strong> 100mm und 95mm.</p><p><strong>Wie frage ich nach einer Probe?</strong> Geben Sie CC01RD16DR oder CC01RD26DR in Ihrer Anfrage an.</p><p><strong>Können wir die Box drucken?</strong> Ja, im Offset- oder Flexodruck. Die Mindestmenge beträgt 30 000 Stück für Standardboxen und 50 000 Stück für individuelle Aufträge; die Lieferzeit beträgt ca. einen Monat.</p>",
+      "bodyOrderingHeading": "Bestellbedingungen und Dokumente",
+      "faq": "<h2>Häufige Fragen zur Dönerbox</h2><p><strong>Welche Größen gibt es?</strong> Zwei Größen: CC01RD16DR mit 82 × 75 mm oberer Öffnung, 78 mm Boden und 100 mm Höhe sowie CC01RD26DR mit 100 × 88 mm oberer Öffnung, 95 mm Boden und 95 mm Höhe.</p><p><strong>Kann ich die Dönerbox bedrucken lassen?</strong> Ja, im Offset- oder Flexodruck, auch vollflächig. Die Anzahl der Farben richtet sich nach Ihren Anforderungen.</p><p><strong>Aus welchem Material ist die Dönerbox und welche Beschichtung gibt es?</strong> Die Dönerbox gibt es aus Kraftpapier und aus weißem Karton, mit PE-, PLA- oder wasserbasierter Beschichtung.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Die Mindestbestellmenge beträgt 30 000 Stück pro Artikel bzw. 50 000 Stück pro Artikel bei Aufträgen mit individuellem Druck. Die Lieferzeit beträgt etwa 30 Tage nach Auftragsbestätigung.</p><p><strong>Wie frage ich nach einem Muster?</strong> Geben Sie CC01RD16DR oder CC01RD26DR in Ihrer Anfrage an.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche Dokumente für den ausgewählten Artikel, das Material, die Kennzeichnung und die Bestellung gelten.",
-      "orderTerms": "Standard-Mindestmenge: 30 000 Stück; individuelle Aufträge: 50 000 Stück. Bedruckung im Offset- oder Flexodruck. Lieferzeit ca. ein Monat. Bestätigen Sie mit Corncomp Muster, Grafikdateien und die gewählte Artikelnummer.",
+      "orderTerms": "Mindestbestellmenge: 30 000 Stück pro Artikel, bei Aufträgen mit individuellem Druck 50 000 Stück pro Artikel. Druck im Offset- oder Flexodruck, auch vollflächig. Lieferzeit: etwa 30 Tage nach Auftragsbestätigung. Bestätigen Sie mit Corncomp Muster, Material, Beschichtung, Druckdatei und Artikelnummer.",
       "alt": "Bedruckte Dönerbox aus Papier mit rundem Boden"
     },
     "product:white-cardboard-box-wire-handle": {
@@ -2058,7 +2061,7 @@
     "architecture:products/bagasse": {
       "route": "/de/products/bagasse/",
       "title": "Bagasse-Geschirr",
-      "description": "Bagasse-Geschirr。 Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
+      "description": "Bagasse-Geschirr. Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "intro": "Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "sections": [
         {
@@ -2080,7 +2083,7 @@
     "architecture:products/food-boxes-containers/paper-trays": {
       "route": "/de/products/food-boxes-containers/paper-trays/",
       "title": "Papierschalen",
-      "description": "Papierschalen。 Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
+      "description": "Papierschalen. Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "intro": "Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "sections": [
         {
@@ -2102,7 +2105,7 @@
     "architecture:products/food-boxes-containers/square-food-boxes": {
       "route": "/de/products/food-boxes-containers/square-food-boxes/",
       "title": "Quadratische Speiseboxen",
-      "description": "Quadratische Speiseboxen。 Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
+      "description": "Quadratische Speiseboxen. Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "intro": "Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "sections": [
         {
@@ -2124,7 +2127,7 @@
     "architecture:products/food-boxes-containers/round-food-boxes": {
       "route": "/de/products/food-boxes-containers/round-food-boxes/",
       "title": "Speiseboxen mit rundem Boden",
-      "description": "Speiseboxen mit rundem Boden。 Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
+      "description": "Speiseboxen mit rundem Boden. Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "intro": "Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "sections": [
         {
@@ -2146,7 +2149,7 @@
     "architecture:products/food-boxes-containers/menu-boxes": {
       "route": "/de/products/food-boxes-containers/menu-boxes/",
       "title": "Menüboxen",
-      "description": "Menüboxen。 Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
+      "description": "Menüboxen. Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "intro": "Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "sections": [
         {
@@ -2168,7 +2171,7 @@
     "architecture:products/foodservice-supplies/paper-bags": {
       "route": "/de/products/foodservice-supplies/paper-bags/",
       "title": "Papiertüten",
-      "description": "Papiertüten。 Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
+      "description": "Papiertüten. Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "intro": "Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "sections": [
         {
@@ -2190,7 +2193,7 @@
     "architecture:products/foodservice-supplies/compostable-waste-bags": {
       "route": "/de/products/foodservice-supplies/compostable-waste-bags/",
       "title": "Kompostierbare Abfallbeutel",
-      "description": "Kompostierbare Abfallbeutel。 Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
+      "description": "Kompostierbare Abfallbeutel. Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "intro": "Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "sections": [
         {
@@ -2212,7 +2215,7 @@
     "architecture:products/bagasse/bagasse-plates": {
       "route": "/de/products/bagasse/bagasse-plates/",
       "title": "Runde Bagasse-Teller und Teller mit Fächern",
-      "description": "Runde Bagasse-Teller und Teller mit Fächern。 Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
+      "description": "Runde Bagasse-Teller und Teller mit Fächern. Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "intro": "Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "sections": [
         {
@@ -2234,7 +2237,7 @@
     "architecture:products/bagasse/bagasse-bowls": {
       "route": "/de/products/bagasse/bagasse-bowls/",
       "title": "Bagasse-Schalen",
-      "description": "Bagasse-Schalen。 Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
+      "description": "Bagasse-Schalen. Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "intro": "Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "sections": [
         {
@@ -2256,7 +2259,7 @@
     "architecture:products/bagasse/bagasse-trays": {
       "route": "/de/products/bagasse/bagasse-trays/",
       "title": "Bagasse-Menüschalen und quadratische Teller",
-      "description": "Bagasse-Menüschalen und quadratische Teller。 Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
+      "description": "Bagasse-Menüschalen und quadratische Teller. Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "intro": "Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "sections": [
         {
@@ -2278,7 +2281,7 @@
     "architecture:products/bagasse/bagasse-clamshells": {
       "route": "/de/products/bagasse/bagasse-clamshells/",
       "title": "Bagasse-Klappboxen",
-      "description": "Bagasse-Klappboxen。 Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
+      "description": "Bagasse-Klappboxen. Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "intro": "Vergleichen Sie Modelle, Artikelnummern und Maße aus dem Katalog und fragen Sie Ihre Auswahl an.",
       "sections": [
         {

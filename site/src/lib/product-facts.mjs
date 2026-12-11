@@ -61,7 +61,7 @@ export function localizedProductBody(entry, facts, ui) {
     `<h2>${escapeHtml(entry.specificationHeading)}</h2>`,
     ...tables,
     entry.comparisonHtml,
-    `<h2>${escapeHtml(entry.orderingHeading)}</h2>`,
+    `<h2>${escapeHtml(entry.bodyOrderingHeading || entry.orderingHeading)}</h2>`,
     `<p>${escapeHtml(entry.documentScope)}</p>`,
     `<p>${escapeHtml(entry.orderTerms)}</p>`,
     entry.faq,
