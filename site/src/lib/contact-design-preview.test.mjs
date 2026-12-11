@@ -21,7 +21,7 @@ test('contact design preview preserves the inquiry contract without factory illu
  assert.ok(!contacts.includes('tel:'));
  assert.ok(contacts.includes('sam.zhou@corn-comp.com'));
  assert.ok(!html.includes('zhous6850@gmail.com'));
- assert.ok(contacts.includes('+86 574 8696 1222'));
+ assert.ok(contacts.includes('+86-574-86961222'));
  const form=html.match(/<form\b[^>]*corncomp-inquiry-form[\s\S]*?<\/form>/)[0];
  assert.ok(form.includes('action="/api/inquiry" method="post"'));
  assert.deepEqual([...form.matchAll(/<(?:input|textarea)\b[^>]*name="([^"]+)"/g)].map(m=>m[1]),['name','email','company','country','phone','productName','productSku','quantity','category','message','sourcePath','website']);
