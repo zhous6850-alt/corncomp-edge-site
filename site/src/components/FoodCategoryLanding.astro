@@ -1,6 +1,7 @@
 ---
 import ResponsiveMedia from './ResponsiveMedia.astro';
 import StrawProcurement from './StrawProcurement.astro';
+import WrapFormatComparison from './WrapFormatComparison.astro';
 import {SECONDARY_SELECTION_NOTES} from '../data/secondary-selection-notes.mjs';
 import { englishInventory, localizedEntry, routeFor, uiFor } from '../lib/localization.mjs';
 import { contentText } from '../lib/content-routes.mjs';
@@ -41,6 +42,7 @@ const media=item=>{
  <nav class="category-tabs" aria-label="Product formats">{sections.map(section=><a href={`#${section.id}`}>{section.title}<sup>{section.products.length}</sup></a>)}<a href={quote}>{ui.requestQuote} ↗</a></nav>
  {sections.map((section,index)=><section id={section.id} class="product-section"><div class="section-heading"><div><p class="eyebrow">{t.select}</p><h2>{section.title}</h2></div><p>{section.intro}</p></div><div class:list={['series-grid',{'two-series':[2,4].includes(section.products.length),'one-series':section.products.length===1}]}>{section.products.map(item=><article class="series-card"><a class="series-image" href={routeFor(language,item.contentKey)}><ResponsiveMedia media={media(item)} eager={index===0}/></a><div class="series-info"><h3><a href={routeFor(language,item.contentKey)}>{contentText(localizedEntry(language,item.contentKey).title)}</a></h3><a class="details-link" href={routeFor(language,item.contentKey)}>{t.details} <span>↗</span></a></div></article>)}</div></section>)}
  {groupSlug==='foodservice-supplies' && category==='paper-straws' && <StrawProcurement language={language} page={page} />}
+ {groupSlug==='food-boxes-containers' && category==='wrap-boxes' && <WrapFormatComparison language={language} />}
  {selectionNote && <section id="selection-note" class="selection-note" aria-labelledby="selection-note-title"><h2 id="selection-note-title">{selectionNote.title}</h2>{selectionNote.text.map(text=><p>{text}</p>)}<a href={quote}>{ui.requestQuote} ↗</a></section>}
  <section id="ordering" class="ordering food-ordering"><div class="ordering-lead"><p class="eyebrow">{t.ordering}</p><h2>{t.orderTitle}</h2><p>{t.orderIntro}</p><a href={quote}>{ui.requestQuote} <span>↗</span></a></div><div class="ordering-steps">{[1,2,3].map(n=><article><span>0{n}</span><div><h3>{t[`step${n}`]}</h3><p>{t[`step${n}Text`]}</p></div></article>)}<details><summary>{t.confirm}</summary><p>{t.terms}</p></details></div></section>
  <nav class="sibling-links" aria-label={t.more}><span>{t.more}</span><a href={group.route}>{contentText(group.title)} ↗</a><a href={nextPage.route}>{contentText(nextPage.title)} ↗</a></nav>

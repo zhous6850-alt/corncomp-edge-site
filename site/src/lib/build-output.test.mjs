@@ -15,6 +15,7 @@ import { COMPANY_ADDRESS, COMPANY_MAPS_URL } from './company-location.mjs';
 import { blogCoverAlt, blogCoverPath } from './blog-media.mjs';
 import records from '../data/records.json' with { type: 'json' };
 import { PRODUCT_CATEGORIES, PRODUCT_GROUPS, categoryForProduct } from './site-architecture.mjs';
+import { withBpiDirectoryLookup } from '../data/bpi-directory-lookup.mjs';
 
 function escapeRegExp(value) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -528,7 +529,7 @@ test('blog articles retain imported content and expose working heading navigatio
       const coverAlt = hero.match(/<img[^>]+alt="([^"]*)"/)?.[1];
       if (generatedCover || certificatePreview) assert.equal(coverAlt, blogCoverAlt(post, language), `${entry.route}: cover alt`);
       else assert.ok(contentText(coverAlt).includes(language === 'en' ? post.featuredMedia.alt : entry.alt), `${entry.route}: localized cover alt`);
-      const original = normalizeBodyHeadings(localizeInternalLinks(language === 'en' ? post.body : entry.bodyHtml, language, entry.route));
+      const original = normalizeBodyHeadings(localizeInternalLinks(language === 'en' ? withBpiDirectoryLookup(post.slug, language, post.body) : entry.bodyHtml, language, entry.route));
       const body = html.match(/<div class="wordpress-content blog-article__body">([\s\S]*?)<\/div>\s*<\/div>/)?.[1] || '';
       assert.equal(contentText(body), contentText(original), `${entry.route}: imported article copy intact`);
       for (const [, href] of original.matchAll(/href="([^"]+)"/g)) assert.ok(body.includes(`href="${href}"`), `${entry.route}: source and internal links intact`);
