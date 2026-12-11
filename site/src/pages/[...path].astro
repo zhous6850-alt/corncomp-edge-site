@@ -18,6 +18,7 @@ import EditorialCard from '../components/EditorialCard.astro';
 import ResponsiveMedia from '../components/ResponsiveMedia.astro';
 import CupCategoryLanding from '../components/CupCategoryLanding.astro';
 import FoodCategoryLanding from '../components/FoodCategoryLanding.astro';
+import { saladFaqSchema } from '../data/salad-bowl-de.mjs';
 import { SERVICE_CATEGORY_PREVIEWS } from '../data/service-category-preview.mjs';
 import { BAGASSE_CATEGORY_PREVIEWS } from '../data/bagasse-category-preview.mjs';
 import ProductGroupLanding from '../components/ProductGroupLanding.astro';
@@ -96,7 +97,7 @@ const quoteHref = entry ? `${contactRoute}?${new URLSearchParams({ product: cont
 const breadcrumbs = entry ? [[homeLabel, routeFor(language, 'home')], ...(product ? [[productsLabel, routeFor(language, 'architecture:products')], [groupPage.title, groupPage.route], [categoryPage.title, categoryPage.route]] : post ? [[blogLabel, language === 'en' ? '/blog/' : `/${language}/blog/`]] : architecture?.kind?.startsWith('product-') ? [[productsLabel, routeFor(language, 'architecture:products')]] : []), [entry.title, entry.route]] : [];
 const breadcrumbSchema = breadcrumbs.length > 1 ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: breadcrumbs.map(([name, route], index) => ({ '@type': 'ListItem', position: index + 1, name: contentText(name), item: `https://corn-comp.com${route}` })) } : null;
 const productSchema = product ? { '@context': 'https://schema.org', '@type': 'Product', name: contentText(entry.title), url: `https://corn-comp.com${entry.route}`, image: product.featuredMedia ? new URL(product.featuredMedia.localPath, 'https://corn-comp.com').href : undefined, description: localized ? entry.description : contentDescription(product), category: categoryPage.title, brand: { '@type': 'Brand', name: 'Corncomp' }, sku: itemCodes.length === 1 ? itemCodes[0] : undefined, additionalProperty: itemCodes.map((value) => ({ '@type': 'PropertyValue', name: 'Item number', value })) } : null;
-const listingSchema = architectureCategory ? { '@context': 'https://schema.org', '@type': 'ItemList', name: contentText(page.title), itemListElement: architectureProducts.map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: contentText(localizedEntry(language, item.contentKey).title), url: `https://corn-comp.com${routeFor(language, item.contentKey)}` })) } : null;
+const listingSchema = architectureCategory ? { '@context': 'https://schema.org', '@type': 'ItemList', name: contentText(page.h1 || page.title), itemListElement: architectureProducts.map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: contentText(localizedEntry(language, item.contentKey).title), url: `https://corn-comp.com${routeFor(language, item.contentKey)}` })) } : null;
 const articleSchema = post || architecture?.kind === 'guide' ? { '@context': 'https://schema.org', '@type': 'Article', name: contentText(entry.title), headline: contentText(entry.title), description: entry.description, mainEntityOfPage: `https://corn-comp.com${entry.route}`, image: post?.featuredMedia ? new URL(blogCoverPath(post), 'https://corn-comp.com').href : undefined, datePublished: post?.datePublished, dateModified: post ? post.dateModified : entry.dateModified || entry.reviewedDate, author: { '@id': 'https://corn-comp.com/#organization' }, publisher: { '@id': 'https://corn-comp.com/#organization' } } : null;
 const webPageSchema = architecture && !listingSchema && !articleSchema ? { '@context': 'https://schema.org', '@type': 'WebPage', name: architecture.kind === 'contact' ? `${CONTACT_DESIGN_LABELS[language].title1} ${CONTACT_DESIGN_LABELS[language].title2}` : architecture.kind === 'products' ? PRODUCT_DIRECTORY_TITLES[language] : contentText(page.title), url: `https://corn-comp.com${page.route}`, description: page.description } : null;
 if (architecture?.kind === 'contact') {
@@ -110,8 +111,9 @@ if (architecture?.kind === 'contact') {
     breadcrumb:{'@id':`${contactUrl}#breadcrumb`},
   });
 }
-const structuredData = [productSchema, listingSchema, articleSchema, webPageSchema, breadcrumbSchema].filter(Boolean);
-const pageTitle = entry ? (localized ? `${entry.title} | Corncomp` : source.type === 'architecture' ? `${source.title} | Corncomp` : contentTitle(source)) : `${archive === 'shop' ? productsLabel : blogLabel} | Corncomp`;
+const saladFaq = language === 'de' && architectureCategory?.slug === 'salad-bowls' ? saladFaqSchema() : null;
+const structuredData = [productSchema, listingSchema, articleSchema, webPageSchema, breadcrumbSchema, saladFaq].filter(Boolean);
+const pageTitle = entry ? (localized ? `${entry.seoTitle || entry.title} | Corncomp` : source.type === 'architecture' ? `${source.title} | Corncomp` : contentTitle(source)) : `${archive === 'shop' ? productsLabel : blogLabel} | Corncomp`;
 const pageDescription = entry ? (localized ? entry.description : source.description || contentDescription(source)) : archive === 'shop' ? `${productsLabel} Corncomp` : `${blogLabel} Corncomp`;
 const pagePath = entry?.route || archiveRoutes.find(([lang, kind]) => lang === language && kind === archive)?.[2];
 const pageImage = product?.featuredMedia?.localPath || (post ? blogCoverPath(post) : undefined);

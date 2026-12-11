@@ -354,8 +354,10 @@
     "architecture:products/cups-bowls/salad-bowls": {
       "route": "/de/products/cups-bowls/salad-bowls/",
       "title": "Salatschalen",
-      "description": "Vergleichen Sie Salatschalen aus Kraftpapier und weißem Karton mit 500–1500 mL Nennvolumen: Artikelmaße und Deckeloptionen aus Papier, PLA, PP und PET.",
-      "intro": "Vergleichen Sie Salatschalen aus Kraftpapier und weißem Karton mit 500–1500 mL Nennvolumen: Artikelmaße und Deckeloptionen aus Papier, PLA, PP und PET.",
+      "seoTitle": "Salatschalen, Salatboxen & Bowl Verpackung",
+      "h1": "Salatschalen und Salatboxen für Bowls und Salate to go",
+      "description": "Salatschalen für Bowls to go: Kraftpapier oder Weißkarton, 500–1500 mL, PE-, PLA- oder wasserbasierte Beschichtung, passende Deckel. Auch Salatboxen mit Fenster.",
+      "intro": "Salatschalen für Bowls to go: Kraftpapier oder Weißkarton, 500–1500 mL, PE-, PLA- oder wasserbasierte Beschichtung, passende Deckel. Auch Salatboxen mit Fenster.",
       "sourceHash": "185c3584428e24a95dc4d00f3c0413c392d56930a24f57384cf1a58b60704bde",
       "sections": [
         {
@@ -1421,7 +1423,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Was sind die Dimensionen?</strong> 170 x 170 x 130 mm.</p><p><strong>Was ist die Konditionierung?</strong> 50 Stück pro Plastikbeutel, vier Beutel pro Karton oder 200 Kisten.</p><p><strong>Ist das Fenster transparent?</strong> Ja, das PLA-Fenster zeigt den Pizza-Teil.</p>",
       "documentScope": "Corncomp kann auf Anfrage relevante Firmen- und Fabrikdokumente zur Verfügung stellen. Vor dem Kauf bestätigen Sie die Zertifizierungs-, Material-, Kennzeichnungs- und Bestellanforderungen für das ausgewählte Produkt.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Kraftbox für Pizza mit transparentem PLA Fenster"
     },
     "product:natural-kraft-closed-snack-cup": {
@@ -1447,9 +1449,9 @@
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Ungefähres Randvollvolumen, berechnet mit 60 mm Boden, 90 mm Randdurchmesser und dem Mittel aus vorderer und hinterer Höhe: CC01OWC100K ca. 360 ml; CC01OWC5.5K ca. 430 ml; CC01OWC135K ca. 510 ml; CC01OWC160K ca. 630 ml. Es handelt sich um Schätzwerte, nicht um gemessene Füllmengen; prüfen Sie ein Muster mit Ihrem Produkt.</p><p>Das Kartongewicht ist von 250 bis 320 g/m² wählbar. Corncomp kann FSC-Dokumente zur Produktkette (Chain of Custody) bereitstellen; ob FSC-Material und -Kennzeichnung für Ihre Bestellung gelten, ist zu bestätigen.</p><p>Die vier Formate eignen sich für Catering-Trucks, Take-Out-Schalter, Cafés, Festivals und Caterer. Verwenden Sie sie für Burritos und Tortilla-Wraps, Pommes frites und andere trockene Snacks, Hot Dogs oder Paninis. Das Kraft-Finish sorgt für eine schlichte Präsentation.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Was ist ein Burrito-Sleeve?</strong> Ein Burrito-Sleeve ist ein oben offener Papierbecher, der einen Burrito oder Wrap aufrecht hält, sodass er aus der Hand gegessen werden kann und sichtbar bleibt. Diese Kraftpapier-Ausführung hat eine niedrige Vorder- und eine höhere Rückseite und einen Boden von 60 mm. Sie ist in vier Größen mit ca. 360, 430, 510 und 630 ml randvoll erhältlich (Schätzwerte, keine gemessenen Füllmengen); das Kartongewicht ist von 250 bis 320 g/m² wählbar. Dieselbe Form gibt es auch in Weiß: <a href=\"/de/products/food-boxes-containers/wrap-boxes/white-open-wrap-cup/\">Offene Wrapbecher aus weißem Karton</a>.</p><p><strong>Was ist der Unterschied zu einer Wrapbox?</strong> Der Burrito-Sleeve ist oben offen, hat kein Fenster und wird beim Essen in der Hand gehalten. Eine Wrapbox wie die <a href=\"/de/products/cardboard-wrap-box-pla-window/\">Wrapbox mit PLA-Fenster</a> ist eine Kartonbox mit transparentem PLA-Fenster, in der Wraps, Burritos und gerollte Sandwiches aufrecht präsentiert und mitgenommen werden.</p><p><strong>Was sind die Dimensionen?</strong> Vier Größen mit Vorder- / Hinterhöhen von 60/100mm bis 120/160mm und einem 60mm Boden.</p><p><strong>Ist Drucken möglich?</strong> Optionen können verfügbar sein. Bestätigen Sie die visuelle, Material, Mindestmenge und Zeit für jede Bestellung.</p>",
+      "faq": "<p><strong>Was ist ein Burrito-Sleeve?</strong> Ein Burrito-Sleeve ist ein oben offener Papierbecher, der einen Burrito oder Wrap aufrecht hält, sodass er aus der Hand gegessen werden kann und sichtbar bleibt. Diese Kraftpapier-Ausführung hat eine niedrige Vorder- und eine höhere Rückseite und einen Boden von 60 mm. Sie ist in vier Größen mit ca. 360, 430, 510 und 630 ml randvoll erhältlich (Schätzwerte, keine gemessenen Füllmengen); das Kartongewicht ist von 250 bis 320 g/m² wählbar. Dieselbe Form gibt es auch in Weiß: <a href=\"/de/products/food-boxes-containers/wrap-boxes/white-open-wrap-cup/\">Offene Wrapbecher aus weißem Karton</a>.</p><p><strong>Was ist der Unterschied zu einer Wrapbox?</strong> Der Burrito-Sleeve ist oben offen, hat kein Fenster und wird beim Essen in der Hand gehalten. Eine Wrapbox wie die <a href=\"/de/products/cardboard-wrap-box-pla-window/\">Wrapbox mit PLA-Fenster</a> ist eine Kartonbox mit transparentem PLA-Fenster, in der Wraps, Burritos und gerollte Sandwiches aufrecht präsentiert und mitgenommen werden.</p><p><strong>Was sind die Dimensionen?</strong> Vier Größen mit Vorder- / Hinterhöhen von 60/100mm bis 120/160mm und einem 60mm Boden.</p><p><strong>Ist ein Druck möglich?</strong> Druckoptionen können verfügbar sein. Bestätigen Sie Druckmotiv, Material, Mindestmenge und Lieferzeit für jede Bestellung.</p>",
       "documentScope": "Corncomp kann Informationen zu ISO 9001 Qualitätsmanagement, BRCGS Packaging Materials, zur FSC-Produktkette (Chain of Custody) und zu amfori BSCI bereitstellen. Diese Dokumente betreffen das Unternehmen, die Fabrik oder die Rückverfolgbarkeitssysteme; sie zertifizieren nicht allein jedes Produkt. Bestätigen Sie ihre Anwendbarkeit auf Referenz, Material, Kennzeichnung und Bestellung.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Offener Burritohalter aus Kraftpapier mit Pommes frites"
     },
     "product:frite-cone-black": {
@@ -1491,7 +1493,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie viele Formate sind verfügbar?</strong> Neun Boxgrößen, jeweils mit den entsprechenden Fensterabmessungen.</p><p><strong>Sind beide Farben verfügbar?</strong> Die Produktinformationen zeigen schwarz-weiße Kartonversionen mit PLA-Fenster.</p>",
       "documentScope": "Corncomp kann auf Anfrage relevante Firmen- und Fabrikdokumente zur Verfügung stellen. Vor dem Kauf bestätigen Sie die Zertifizierungs-, Material-, Kennzeichnungs- und Bestellanforderungen für das ausgewählte Produkt.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Schwarz-weiße Sushi-Boxen aus Pappe mit transparenten PLA-Fenstern"
     },
     "product:corrugated-board-cup-sleeve-8-12-16-20oz": {
@@ -1519,7 +1521,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie wählt man den richtigen Deckel?</strong> Überprüfen Sie den Durchmesser der Kante und die genaue Kombination. Siehe <a href=\"/de/products/cups-bowls/paper-cups/\">Palette von Papierbechern</a>.</p>",
       "documentScope": "Bestätigen Sie die Dokumente, die für die genauen Spezifikationen und die Bestellung gelten, mit Corncomp.",
-      "orderTerms": "Geben Sie den Bezug und den Durchmesser an, um ein Angebot oder eine Probe anzufordern. Corncomp wird die Kompatibilität, die aktuelle Mindestmenge, die Verpackung, die Zeit und die Dokumente der Bestellung vor der Produktion bestätigen.",
+      "orderTerms": "Geben Sie den Bezug und den Durchmesser an, um ein Angebot oder eine Probe anzufordern. Corncomp wird die Kompatibilität, die aktuelle Mindestmenge, die Verpackung, die Lieferzeit und die Dokumente der Bestellung vor der Produktion bestätigen.",
       "alt": "Schwarzer PLA-Deckel für Kaffeebecher, auf weißem Hintergrund"
     },
     "product:pla-lid-for-coffee-cup-white": {
@@ -1533,7 +1535,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie wählt man den richtigen Deckel?</strong> Überprüfen Sie den Durchmesser der Kante und die genaue Kombination. Siehe <a href=\"/de/products/cups-bowls/paper-cups/\">Palette von Papierbechern</a>.</p>",
       "documentScope": "Bestätigen Sie die Dokumente, die für die genauen Spezifikationen und die Bestellung gelten, mit Corncomp.",
-      "orderTerms": "Geben Sie den Bezug und den Durchmesser an, um ein Angebot oder eine Probe anzufordern. Corncomp wird die Kompatibilität, die aktuelle Mindestmenge, die Verpackung, die Zeit und die Dokumente der Bestellung vor der Produktion bestätigen.",
+      "orderTerms": "Geben Sie den Bezug und den Durchmesser an, um ein Angebot oder eine Probe anzufordern. Corncomp wird die Kompatibilität, die aktuelle Mindestmenge, die Verpackung, die Lieferzeit und die Dokumente der Bestellung vor der Produktion bestätigen.",
       "alt": "Weißer PLA-Deckel für Kaffeebecher, auf weißem Hintergrund"
     },
     "product:ripple-natural-kraft-paper-cup-horizon-style": {
@@ -1547,7 +1549,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wo kann man andere Formate vergleichen?</strong> Siehe <a href=\"/de/products/cups-bowls/paper-cups/\">Palette von Papierbechern</a> oder leiten Sie Ihre Spezifikationen an Corncomp weiter.</p>",
       "documentScope": "Bestätigen Sie die Dokumente, die für die genauen Spezifikationen und die Bestellung gelten, mit Corncomp.",
-      "orderTerms": "Angabe der Referenz-, Mengen- und Druckanforderungen. Corncomp bestätigt die verfügbaren Proben, die Mindestmenge, die Zeit, die erforderlichen Grafikdateien und die anwendbaren Dokumente.",
+      "orderTerms": "Angabe der Referenz-, Mengen- und Druckanforderungen. Corncomp bestätigt die verfügbaren Proben, die Mindestmenge, die Lieferzeit, die erforderlichen Grafikdateien und die anwendbaren Dokumente.",
       "alt": "Naturkraftbecher mit horizontalen Wellen auf weißem Hintergrund"
     },
     "product:ripple-natural-kraft-paper-cup-vertical-style": {
@@ -1561,7 +1563,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wo kann man andere Formate vergleichen?</strong> Siehe <a href=\"/de/products/cups-bowls/paper-cups/\">Palette von Papierbechern</a> oder leiten Sie Ihre Spezifikationen an Corncomp weiter.</p>",
       "documentScope": "Bestätigen Sie die Dokumente, die für die genauen Spezifikationen und die Bestellung gelten, mit Corncomp.",
-      "orderTerms": "Angabe der Referenz-, Mengen- und Druckanforderungen. Corncomp bestätigt die verfügbaren Proben, die Mindestmenge, die Zeit, die erforderlichen Grafikdateien und die anwendbaren Dokumente.",
+      "orderTerms": "Angabe der Referenz-, Mengen- und Druckanforderungen. Corncomp bestätigt die verfügbaren Proben, die Mindestmenge, die Lieferzeit, die erforderlichen Grafikdateien und die anwendbaren Dokumente.",
       "alt": "Naturkraftbecher mit vertikalen Wellen auf weißem Hintergrund"
     },
     "product:double-wall-white-cardboard-paper-cup": {
@@ -1575,7 +1577,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Welche Formate sind verfügbar?</strong> Fünf Formate von 240ml bis 600ml.</p><p><strong>Können wir die Becher drucken?</strong> Ja. Übertragen Sie Dimensionen, Mengen und Grafikdateien, um ein Angebot zu erhalten.</p>",
       "documentScope": "Unternehmensdokumente und Fertigungssysteme können für einen bestimmten Auftrag geprüft werden. Ihre Anwendbarkeit muss für den Artikel und die bestellten Spezifikationen bestätigt werden.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Weißer Becher, mit hellbraunem Getränk gefüllt, auf weißem Hintergrund"
     },
     "product:single-wall-white-cardboard-paper-cup": {
@@ -1589,7 +1591,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Welche Formate sind verfügbar?</strong> Sieben Formate von 120ml bis 600ml.</p><p><strong>Können wir die Becher drucken?</strong> Ja. Übertragen Sie Dimensionen, Mengen und Grafikdateien, um ein Angebot zu erhalten.</p>",
       "documentScope": "Unternehmensdokumente und Fertigungssysteme können für einen bestimmten Auftrag geprüft werden. Ihre Anwendbarkeit muss für den Artikel und die bestellten Spezifikationen bestätigt werden.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Weißer Becher, mit hellbraunem Getränk gefüllt, auf weißem Hintergrund"
     },
     "product:kraft-colour-ice-cream-cup": {
@@ -1601,9 +1603,9 @@
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Vergleichen Sie die Eisbecher mit 75 mm, 85 mm und 95 mm oberem Durchmesser mit den Varianten mit 103 mm und 105 mm, je nach geplanter Portion. Der Katalog nennt einen Eisbecher in Kraftfarbe, legt aber keine feste Mindestmenge fest und macht keine Angaben zur Leistung der Beschichtung oder zu einer Produktzertifizierung für diese Artikel.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Wie wählt man die richtige Referenz aus?</strong> Verwenden Sie die Tabelle Referenz und Abmessungen, dann bestätigen Sie die von Corncomp bestellten Spezifikationen.</p><p><strong>Was sind die Mindestmengen und -fristen?</strong> Bitten Sie um ein Angebot für die ausgewählte Referenz; Diese Regelungen hängen von der Reihenfolge ab und sind nicht durch den Katalog festgelegt.</p>",
+      "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Fordern Sie ein Angebot für die ausgewählte Artikelnummer an. Beide Angaben hängen von der Bestellung ab und sind nicht im Katalog festgelegt.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Kraftfarbene Eisbecher in sechs Größen"
     },
     "product:cpla-cutlery": {
@@ -1615,9 +1617,9 @@
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Geben Sie die Referenz des Messers, der Gabel oder des Löffels an. Fragen Sie nach Material, Nutzungstemperatur und Lebensendedokumenten für den genauen Artikel: Die Katalogtabelle legt diese Eigenschaften nicht fest.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Wie wählt man die richtige Referenz aus?</strong> Verwenden Sie die Tabelle Referenz und Abmessungen, dann bestätigen Sie die von Corncomp bestellten Spezifikationen.</p><p><strong>Was sind die Mindestmengen und -fristen?</strong> Bitten Sie um ein Angebot für die ausgewählte Referenz; Diese Regelungen hängen von der Reihenfolge ab und sind nicht durch den Katalog festgelegt.</p>",
+      "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Fordern Sie ein Angebot für die ausgewählte Artikelnummer an. Beide Angaben hängen von der Bestellung ab und sind nicht im Katalog festgelegt.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Gabel, Messer und Löffel aus CPLA"
     },
     "product:wooden-bamboo-cutlery": {
@@ -1629,9 +1631,9 @@
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Wählen Sie die Länge von 140 mm oder 160 mm und Referenz. Der Katalog gibt nicht an, ob es sich um Bambus oder Birke handelt: bestätigen Sie das Wesen und die Dokumente, die für den Auftrag von Corncomp spezifisch sind.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Wie wählt man die richtige Referenz aus?</strong> Verwenden Sie die Tabelle Referenz und Abmessungen, dann bestätigen Sie die von Corncomp bestellten Spezifikationen.</p><p><strong>Was sind die Mindestmengen und -fristen?</strong> Bitten Sie um ein Angebot für die ausgewählte Referenz; Diese Regelungen hängen von der Reihenfolge ab und sind nicht durch den Katalog festgelegt.</p>",
+      "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Fordern Sie ein Angebot für die ausgewählte Artikelnummer an. Beide Angaben hängen von der Bestellung ab und sind nicht im Katalog festgelegt.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Holzgabeln, Messer und Löffel von 140 mm und 160 mm"
     },
     "product:kraft-paper-box-pet-window": {
@@ -1645,7 +1647,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Welche Höhen stehen zur Verfügung?</strong> 45 mm, 48 mm, 50 mm und 66 mm.</p><p><strong>Welches Fenster wird verwendet?</strong> Das Blatt zeigt ein PET-Fenster an.</p><p><strong>Was ist die Konditionierung?</strong> 200 Sätze pro Karton für jedes Format.</p>",
       "documentScope": "Corncomp kann auf Anfrage relevante Firmen- und Fabrikdokumente zur Verfügung stellen. Vor dem Kauf bestätigen Sie die Zertifizierungs-, Material-, Kennzeichnungs- und Bestellanforderungen für das ausgewählte Produkt.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Kraftpapier-Lebensmittelbox mit transparentem PET-Fenster"
     },
     "product:kraft-paper-salad-box-pla-window": {
@@ -1659,7 +1661,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie viele Formate sind verfügbar?</strong> Vier, mit Höhen von 48 mm bis 64 mm.</p><p><strong>Welches Fenster wird verwendet?</strong> Das Blatt zeigt ein Fenster in PLA an.</p><p><strong>Was ist die Konditionierung?</strong> 300 Stück pro Karton für jedes Format.</p>",
       "documentScope": "Corncomp kann auf Anfrage relevante Firmen- und Fabrikdokumente zur Verfügung stellen. Vor dem Kauf bestätigen Sie die Zertifizierungs-, Material-, Kennzeichnungs- und Bestellanforderungen für das ausgewählte Produkt.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Kraft Salatbox mit transparentem PLA Fenster"
     },
     "product:cardboard-wrap-box-pla-window": {
@@ -1673,7 +1675,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Welche Dimensionen werden vorgeschlagen?</strong> 150 x 95 x 53 mm und 150 x 140 x 53 mm.</p><p><strong>Was ist die Konditionierung?</strong> CC01WRAP9SW: 600 Stück pro Karton. CC01WRAP140W: 1000 Stück pro Karton.</p><p><strong>Welches Fenster wird verwendet?</strong> Die Karte zeigt die PLA an.</p>",
       "documentScope": "Corncomp kann auf Anfrage relevante Firmen- und Fabrikdokumente zur Verfügung stellen. Vor dem Kauf bestätigen Sie die Zertifizierungs-, Material-, Kennzeichnungs- und Bestellanforderungen für das ausgewählte Produkt.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Kartonverpackung mit transparentem PLA-Fenster"
     },
     "product:natural-kraft-sandwich-box-pla-window": {
@@ -1687,7 +1689,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Wie viele Formate gibt es im Katalog?</strong> Vier Referenzen mit ihren Dimensionen.</p><p><strong>Welches Fenster wird verwendet?</strong> Die Karte zeigt die PLA an.</p><p><strong>Was ist die Konditionierung?</strong> Jede Größe ist mit 500 Stück in einer Plastiktüte verpackt.</p>",
       "documentScope": "Corncomp kann auf Anfrage relevante Firmen- und Fabrikdokumente zur Verfügung stellen. Vor dem Kauf bestätigen Sie die Zertifizierungs-, Material-, Kennzeichnungs- und Bestellanforderungen für das ausgewählte Produkt.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Natural Power Sandwich Box mit transparentem PLA Fenster"
     },
     "product:natural-kraft-hamburger-box": {
@@ -1701,7 +1703,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Welche Dimensionen werden vorgeschlagen?</strong> Fünf Formate, 105 x 105 x 85mm bis 180 x 165 x 75mm.</p><p><strong>Können wir Proben vergleichen?</strong> Ja, geben Sie die Referenzen in Ihrer Bewerbung an.</p><p><strong>Können wir die Boxen drucken?</strong> Bestätigen Sie die erforderlichen Optionen, Dateien, Mindestmenge und Zeitrahmen.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Natürliche offene und geschlossene Kraft Burger Box"
     },
     "product:natural-kraft-menu-box": {
@@ -1715,7 +1717,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Welche Formate sind verfügbar?</strong> Sieben Formate, darunter eine kompakte Minibox und mehrere größere Formate.</p><p><strong>Können wir Proben vergleichen?</strong> Ja, geben Sie die gewünschten Referenzen in Ihrer Anwendung an.</p><p><strong>Ist Drucken möglich?</strong> Bestätigen Sie die erforderlichen Optionen, Dateien, Mindestmenge und Zeitrahmen für die ausgewählte Referenz.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Natural Power Lunch Box offen und geschlossen"
     },
     "product:doner-box": {
@@ -1743,7 +1745,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Worum geht es bei Anse?</strong> Der Katalog zeigt einen Metallgriff an.</p><p><strong>Welche Höhen werden vorgeschlagen?</strong> 85mm, 101mm und 110mm.</p><p><strong>Können wir um Muster oder einen Druck bitten?</strong> Ja. Geben Sie die Referenz an; Druck, Mindestmenge und Frist werden für die Bestellung bestätigt.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Weiße Karton-Lebensmittelbox mit Metallgriff"
     },
     "product:kraft-square-food-bow-pp-handle": {
@@ -1757,7 +1759,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Worum geht es bei Anse?</strong> Das Modell ist eine quadratische Kraft-Food-Box mit PP-Griff.</p><p><strong>Welche Höhen werden vorgeschlagen?</strong> Vier Größen von 63mm bis 110mm.</p><p><strong>Können wir um Muster oder einen Druck bitten?</strong> Ja. Geben Sie die Referenz an; Druck, Mindestmenge und Frist werden für die Bestellung bestätigt.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Natural Power Food Box mit PP Klappgriff"
     },
     "product:bendy": {
@@ -1911,7 +1913,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Welche Referenzen haben eine Höhe von 96 mm?</strong> CC01BOWLK8, CC01BOWLK12 und CC01BOWLK16.</p><p><strong>Welche Referenzen haben eine Höhe von 115 mm?</strong> CC01BOWLK26 und CC01BOWLK32.</p><p><strong>Ist der Deckel inbegriffen?</strong> Der Katalog stellt sie separat dar. Bestätigen Sie die Kombination und die kommerziellen Bedingungen im Angebot.</p>",
       "documentScope": "Fragen Sie nach Produkt- und Materialdokumenten, die sich auf die genaue Referenz und die Anforderungen des Zielmarktes beziehen. Bestätigen Sie den Zertifizierungs- und Kennzeichnungsumfang für die Bestellung.",
-      "orderTerms": "Abmessungen und Mengen pro Karton folgen dem Corncomp-Katalog. Druck, Kennzeichnung, Materialdokumente, Zertifizierungsumfang, Mindestmenge und Zeitpunkt hängen von den numerischen Spezifikationen und der Reihenfolge ab. Fordern Sie eine schriftliche Bestätigung an, wenn diese Punkte Ihr Projekt betreffen.",
+      "orderTerms": "Abmessungen und Mengen pro Karton folgen dem Corncomp-Katalog. Druck, Kennzeichnung, Materialdokumente, Zertifizierungsumfang, Mindestmenge und Lieferzeit hängen von den numerischen Spezifikationen und der Bestellung ab. Fordern Sie eine schriftliche Bestätigung an, wenn diese Punkte Ihr Projekt betreffen.",
       "alt": "Suppenbecher aus Kraftpapier mit Papierdeckel und transparenten Deckeln"
     },
     "product:paper-lid": {
@@ -1923,9 +1925,9 @@
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Vergleichen Sie 150 mm und 185 mm Deckel mit dem <a href=\"/de/products/kraft-paper-bowl/\">Kraftbehälter</a> und <a href=\"/de/products/cardboard-bamboo-bowl/\">weiße Kartonschale</a>Bestätigen Sie die genauen Assoziations- und Materialdokumente vor der Bestellung.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Wie wählt man die richtige Referenz aus?</strong> Verwenden Sie die Tabelle Referenz und Abmessungen, dann bestätigen Sie die von Corncomp bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Bitte kontaktieren Sie uns, um die Mindestbestellmenge und Lieferzeit für den gewählten Deckel zu bestätigen. Deckel werden in der Regel unbedruckt geliefert. Bei besonderen Druckwünschen kontaktieren Sie uns bitte, um die Machbarkeit und Bestellbedingungen zu klären.</p>",
+      "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Bitte kontaktieren Sie uns, um die Mindestbestellmenge und Lieferzeit für den gewählten Deckel zu bestätigen. Deckel werden in der Regel unbedruckt geliefert. Bei besonderen Druckwünschen kontaktieren Sie uns bitte, um die Machbarkeit und Bestellbedingungen zu klären.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Papierumschläge für Salatschalen, Kraft- und Kartonserien"
     },
     "product:pla-lid": {
@@ -1937,9 +1939,9 @@
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Wählen Sie den 150 mm oder 185 mm Deckel, abhängig vom oberen Durchmesser des <a href=\"/de/products/kraft-paper-bowl/\">Kraftbehälter</a> oder <a href=\"/de/products/cardboard-bamboo-bowl/\">weiße Kartonschale</a>Bestätigen Sie die Anpassungs- und Material- oder End-of-Life-Dokumente für die genaue Referenz.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Wie wählt man die richtige Referenz aus?</strong> Verwenden Sie die Tabelle Referenz und Abmessungen, dann bestätigen Sie die von Corncomp bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Bitte kontaktieren Sie uns, um die Mindestbestellmenge und Lieferzeit für den gewählten Deckel zu bestätigen. Deckel werden in der Regel unbedruckt geliefert. Bei besonderen Druckwünschen kontaktieren Sie uns bitte, um die Machbarkeit und Bestellbedingungen zu klären.</p>",
+      "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Bitte kontaktieren Sie uns, um die Mindestbestellmenge und Lieferzeit für den gewählten Deckel zu bestätigen. Deckel werden in der Regel unbedruckt geliefert. Bei besonderen Druckwünschen kontaktieren Sie uns bitte, um die Machbarkeit und Bestellbedingungen zu klären.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "PLA-Deckel für 150 und 185 mm Salatschalen"
     },
     "product:pp-lid": {
@@ -1951,9 +1953,9 @@
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Wählen Sie den 150 mm oder 185 mm Deckel, abhängig vom oberen Durchmesser der Schüssel. Bestätigen Sie die Variante und Passform vor der Bestellung. Schalen vergleichen <a href=\"/de/products/kraft-paper-bowl/\">Kraft</a> und <a href=\"/de/products/cardboard-bamboo-bowl/\">aus weißem Karton</a>.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Wie wählt man die richtige Referenz aus?</strong> Verwenden Sie die Tabelle Referenz und Abmessungen, dann bestätigen Sie die von Corncomp bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Bitte kontaktieren Sie uns, um die Mindestbestellmenge und Lieferzeit für den gewählten Deckel zu bestätigen. Deckel werden in der Regel unbedruckt geliefert. Bei besonderen Druckwünschen kontaktieren Sie uns bitte, um die Machbarkeit und Bestellbedingungen zu klären.</p>",
+      "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Bitte kontaktieren Sie uns, um die Mindestbestellmenge und Lieferzeit für den gewählten Deckel zu bestätigen. Deckel werden in der Regel unbedruckt geliefert. Bei besonderen Druckwünschen kontaktieren Sie uns bitte, um die Machbarkeit und Bestellbedingungen zu klären.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "PP-Deckel für 150- und 185-mm-Salatschalen"
     },
     "product:pet-lid": {
@@ -1965,9 +1967,9 @@
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Die Durchmesser von 150 mm und 185 mm entsprechen denen für <a href=\"/de/products/kraft-paper-bowl/\">Kraftschalen</a> und <a href=\"/de/products/cardboard-bamboo-bowl/\">weiße Kartonschalen</a>Bestätigen Sie die Passform der bestellten Kombination.</p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Wie wählt man die richtige Referenz aus?</strong> Verwenden Sie die Tabelle Referenz und Abmessungen, dann bestätigen Sie die von Corncomp bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Bitte kontaktieren Sie uns, um die Mindestbestellmenge und Lieferzeit für den gewählten Deckel zu bestätigen. Deckel werden in der Regel unbedruckt geliefert. Bei besonderen Druckwünschen kontaktieren Sie uns bitte, um die Machbarkeit und Bestellbedingungen zu klären.</p>",
+      "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Bitte kontaktieren Sie uns, um die Mindestbestellmenge und Lieferzeit für den gewählten Deckel zu bestätigen. Deckel werden in der Regel unbedruckt geliefert. Bei besonderen Druckwünschen kontaktieren Sie uns bitte, um die Machbarkeit und Bestellbedingungen zu klären.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Transparente PET-Deckel für 150 mm und 185 mm Salatschalen"
     },
     "product:cardboard-bamboo-bowl": {
@@ -1979,9 +1981,9 @@
       "specificationHeading": "Spezifikationen des Katalogs",
       "comparisonHtml": "<p>Der weiße Bereich hat Höhen von 50 bis 84 mm. Vergleichen Sie Durchmesser und Referenz mit dem <a href=\"/de/products/kraft-paper-bowl/\">Kraftbehälter</a> und den Salatdeckel vor der Bestellung ausgewählt.</p><p><a href=\"/de/products/cups-bowls/salad-bowls/#salad-specifications\">Alle sechs Salatschalengrößen vergleichen</a></p>",
       "orderingHeading": "Fragen vor der Bestellung",
-      "faq": "<p><strong>Wie wählt man die richtige Referenz aus?</strong> Verwenden Sie die Tabelle Referenz und Abmessungen, dann bestätigen Sie die von Corncomp bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Die Mindestbestellmenge beträgt 30 000 Stück pro Artikel bzw. 50 000 Stück pro Artikel bei Aufträgen mit individuellem Druck. Die Lieferzeit beträgt etwa 30 Tage nach Auftragsbestätigung.</p>",
+      "faq": "<p><strong>Wie wählt man die richtige Artikelnummer aus?</strong> Verwenden Sie die Artikelnummer und die Abmessungen in der Tabelle und bestätigen Sie anschließend mit Corncomp die bestellten Spezifikationen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Die Mindestbestellmenge beträgt 30 000 Stück pro Artikel bzw. 50 000 Stück pro Artikel bei Aufträgen mit individuellem Druck. Die Lieferzeit beträgt etwa 30 Tage nach Auftragsbestätigung.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Weiße Kartonsalatschale, 150 mm und 185 mm im Katalog"
     },
     "product:kraft-paper-bowl": {
@@ -1995,7 +1997,7 @@
       "orderingHeading": "Fragen vor der Bestellung",
       "faq": "<p><strong>Gibt es eine weiße Schüssel?</strong> Die <a href=\"/de/products/cardboard-bamboo-bowl/\">weiße Kartonschale</a> wird in den gleichen sechs Dimensionen vorgeschlagen.</p><p><strong>Wie hoch sind Mindestbestellmenge und Lieferzeit?</strong> Die Mindestbestellmenge beträgt 30 000 Stück pro Artikel bzw. 50 000 Stück pro Artikel bei Aufträgen mit individuellem Druck. Die Lieferzeit beträgt etwa 30 Tage nach Auftragsbestätigung.</p>",
       "documentScope": "Die relevanten Firmen- und Fabrikdokumente werden auf der Corncomp-Zertifizierungsseite präsentiert. Fragen Sie, welche die ausgewählte Referenz, Material, Kennzeichnung und Bestellung abdecken.",
-      "orderTerms": "Bestätigen Sie mit Corncomp die Muster, Druckmöglichkeiten, Material, Mindestmenge, Zeit und Anforderungen der Bestellung. Diese Modalitäten hängen von der Referenz, den Grafikdateien und der Bestellung ab.",
+      "orderTerms": "Bestätigen Sie mit Corncomp Muster, Druckmöglichkeiten, Material, Mindestmenge, Lieferzeit und Anforderungen Ihrer Bestellung. Diese Angaben hängen von der Artikelnummer, den Grafikdateien und der Bestellung ab.",
       "alt": "Kraftpapierschale mit Salat, Größe 150 und 185 mm im Katalog"
     },
     "post:us-state-plastic-packaging-laws-explained": {

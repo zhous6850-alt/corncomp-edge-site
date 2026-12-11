@@ -1,0 +1,11 @@
+---
+import { SALAD_DE, SALAD_BOX_ROUTE } from '../data/salad-bowl-de.mjs';
+const { part } = Astro.props;
+---
+{part === 'coatings' && <section id={SALAD_DE.coatings.id} class="salad-de"><h2>{SALAD_DE.coatings.title}</h2><p>{SALAD_DE.coatings.text}</p></section>}
+{part === 'versus' && <section id={SALAD_DE.versus.id} class="salad-de"><h2>{SALAD_DE.versus.title}</h2><div class="salad-de-pair"><article><h3>Salatschale</h3><p>{SALAD_DE.versus.bowl}</p></article><article><h3>Salatbox</h3><p>{SALAD_DE.versus.box}</p><p><a href={SALAD_BOX_ROUTE}>{SALAD_DE.versus.cta} <span aria-hidden="true">→</span></a></p></article></div></section>}
+{part === 'faq' && <section id="salad-faq" class="salad-de"><h2>{SALAD_DE.faqTitle}</h2><div class="salad-de-faq">{SALAD_DE.faq.map(([question, answer]) => <article><h3>{question}</h3><p>{answer}</p></article>)}</div></section>}
+<style>
+  .salad-de{padding:40px 0 10px;color:#1c3927;scroll-margin-top:130px}.salad-de h2{font-size:clamp(28px,3vw,36px);letter-spacing:-.03em;line-height:1.15;margin:0 0 16px}.salad-de h3{font-size:21px;letter-spacing:-.02em;line-height:1.25;margin:0 0 10px}.salad-de p{font-size:15px;line-height:1.65;color:#617065;margin:0 0 14px;max-width:850px}.salad-de a{font-weight:700;text-underline-offset:4px}.salad-de-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.salad-de-pair article,.salad-de-faq article{border:1px solid #dce3da;background:#fff;padding:24px}.salad-de-faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.salad-de-faq p,.salad-de-pair p{margin-bottom:0}.salad-de-pair p+p{margin-top:14px}
+  @media(max-width:680px){.salad-de{padding-top:30px}.salad-de-pair,.salad-de-faq{grid-template-columns:1fr}.salad-de p{font-size:14px}}
+</style>
