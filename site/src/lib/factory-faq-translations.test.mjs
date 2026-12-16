@@ -80,13 +80,13 @@ test('localized technical answers retain numeric limits, named materials and dis
   }
 });
 
-test('translations retain the certificate scope qualifications and sample-charge conditions', () => {
+test('translations retain the certificate scope qualifications and the confirmed sample policy', () => {
   const qualifications = {
-    fr: { certificate: [/titulaires différents/, /pas l’ensemble des produits finis/], samples: [/disponibilité/, /éventuels frais/, /avant l’envoi/], compostability: /n’affirmons pas/ },
-    es: { certificate: [/titulares distintos/, /no todos los productos terminados/], samples: [/disponibilidad/, /posibles cargos/, /antes del envío/], compostability: /No afirmamos/ },
-    ar: { certificate: [/حاملان مختلفان/, /وليس جميع المنتجات النهائية/], samples: [/توافر/, /أي رسوم/, /قبل الإرسال/], compostability: /ولا ندّعي/ },
-    zh: { certificate: [/持有人不同/, /并非覆盖所有成品/], samples: [/是否可提供/, /样品费或定制费/, /发出前/], compostability: /不声称/ },
-    de: { certificate: [/unterschiedliche Inhaber/, /nicht sämtliche Fertigprodukte/], samples: [/Musterverfügbarkeit/, /etwaige Muster- oder Anpassungskosten/, /vor dem Versand/], compostability: /behaupten nicht/ },
+    fr: { certificate: [/titulaires différents/, /pas l’ensemble des produits finis/], samples: [/disponibilité des échantillons avant l’envoi/, /Les échantillons sont gratuits, dans la limite d’un tube par article/, /l’acheteur paie le transport express international/, /frais de cliché/], compostability: /n’affirmons pas/ },
+    es: { certificate: [/titulares distintos/, /no todos los productos terminados/], samples: [/disponibilidad de muestras antes del envío/, /Las muestras son gratuitas, hasta una manga por artículo/, /el comprador paga la mensajería internacional/, /coste de cliché/], compostability: /No afirmamos/ },
+    ar: { certificate: [/حاملان مختلفان/, /وليس جميع المنتجات النهائية/], samples: [/توافر العينات قبل الإرسال/, /العينات مجانية، بحد أقصى حزمة واحدة لكل صنف/, /يتحمل المشتري تكلفة البريد السريع الدولي/, /رسوم كليشيه/], compostability: /ولا ندّعي/ },
+    zh: { certificate: [/持有人不同/, /并非覆盖所有成品/], samples: [/确认样品是否可提供。/, /样品免费，每个型号最多一提/, /国际快递费由买方支付/, /版费/], compostability: /不声称/ },
+    de: { certificate: [/unterschiedliche Inhaber/, /nicht sämtliche Fertigprodukte/], samples: [/vor dem Versand die Musterverfügbarkeit\./, /Muster sind kostenlos, bis zu einer Stange pro Artikel/, /die internationale Kuriergebühr trägt der Käufer/, /Klischeegebühr/], compostability: /behaupten nicht/ },
   };
   for (const language of languages) {
     const dictionary = FAQ_TRANSLATIONS[language];
