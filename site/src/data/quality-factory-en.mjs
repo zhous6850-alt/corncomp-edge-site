@@ -5,7 +5,7 @@
 // /quality/), founding year 2018 and the two factories (/about/factory/).
 export const QUALITY_EN = {
   title: 'Quality & Certificates: ISO 9001, BRCGS, FSC, BPI | Corncomp',
-  description: 'Company certificates of Ningbo Corncomp Tech Co., Ltd.: ISO 9001:2015 (Ningbo site), BRCGS Packaging Materials, FSC Chain of Custody, BPI for listed printed paper straws. Check scopes.',
+  description: 'Ningbo Corncomp Tech Co., Ltd. certificates: ISO 9001:2015 (Ningbo site), BRCGS Packaging Materials, FSC Chain of Custody, BPI for printed paper straws.',
   facts: [
     { term: 'ISO 9001:2015', text: 'Quality-management certificate 01526Q60104R001, covering the Ningbo site only.' },
     { term: 'BRCGS Packaging Materials', text: 'Certificate CN24/00006923, Grade B, for the Ningbo site activities listed on the certificate.' },
@@ -17,6 +17,6 @@ export const QUALITY_EN = {
 
 export const FACTORY_EN = {
   title: 'Paper Packaging Factory in Ningbo, China & Cambodia | Corncomp',
-  description: 'Corncomp was founded in Ningbo in 2018 and runs its own factories in Ningbo (China) and Cambodia, making paper straws, cups and bowls. See the Ningbo site and production stages.',
+  description: 'Corncomp, founded in Ningbo in 2018, has its own factories in Ningbo (China) and Cambodia making paper straws, cups and bowls. Explore the Ningbo site.',
   facts: 'Corncomp is a paper food-packaging manufacturer founded in Ningbo in 2018, focused on paper straws and paper tableware such as cups and bowls. It operates its own factories in Ningbo (China) and Cambodia. The ISO 9001:2015 certificate held by Ningbo Corncomp Tech Co., Ltd. covers the Ningbo site only.',
 };
