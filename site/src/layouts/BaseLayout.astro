@@ -11,6 +11,7 @@ import { pageAlternates } from '../lib/site-config.mjs';
 import { uiFor } from '../lib/localization.mjs';
 import { resourceContext, resourceText, localizeResourceHtml, localizeResourceSchema } from '../lib/resource-localization.mjs';
 import { applicationContext, applicationText, localizeApplicationHtml, localizeApplicationSchema } from '../lib/application-localization.mjs';
+import { applyEsFastFoodContent, esFastFoodFaqSchema, isEsFastFoodRoute } from '../data/fast-food-es-menu.mjs';
 import { ES_TAKEAWAY_DESCRIPTION, ES_TAKEAWAY_TITLE, applyEsTakeawayCopy, isEsTakeawayRoute } from '../data/takeaway-es-comida-preparada.mjs';
 import { COMPANY_MAPS_URL, COMPANY_POSTAL_ADDRESS } from '../lib/company-location.mjs';
 
@@ -27,7 +28,8 @@ const retiredRoutes = new Set([...SUPPORTED_LANGUAGES.flatMap(code => [...RETIRE
 const pageContent = removeRetiredGuideLinks(await Astro.slots.render('default'), retiredRoutes);
 const resourceContent = resource ? localizeResourceHtml(pageContent,language) : null;
 const translatedApplication = localApplication ? localizeApplicationHtml(pageContent, language) : null;
-const applicationContent = translatedApplication && esTakeaway ? applyEsTakeawayCopy(translatedApplication) : translatedApplication;
+const esFastFood = isEsFastFoodRoute(Astro.url.pathname);
+const applicationContent = translatedApplication && esTakeaway ? applyEsTakeawayCopy(translatedApplication) : translatedApplication && esFastFood ? applyEsFastFoodContent(translatedApplication) : translatedApplication;
 const structuredData = resource ? localizeResourceSchema(sourceSchemas,language,resourceContent.heading) : localApplication ? localizeApplicationSchema(sourceSchemas, language, applicationContent.heading) : sourceSchemas;
 const canonical = canonicalUrl(pathname);
 const socialImage = new URL(image, 'https://corn-comp.com').href;
@@ -39,7 +41,7 @@ const organization = {
   sameAs: ['https://www.facebook.com/profile.php?id=61592477933421', 'https://www.instagram.com/zxh_0927', 'https://www.linkedin.com/in/sam-zhou-431ab9424/', ...(organizationCredentials ? ['https://products.bpiworld.org/companies/ningbo-corncomp-tech-co-ltd'] : [])],
   ...(organizationCredentials ? { hasCredential: organizationCredentials } : {}),
 };
-const schemas = [organization, ...(Array.isArray(structuredData) ? structuredData : structuredData ? [structuredData] : [])];
+const schemas = [organization, ...(Array.isArray(structuredData) ? structuredData : structuredData ? [structuredData] : []), ...(esFastFood ? [esFastFoodFaqSchema()] : [])];
 const measurementId = 'G-R1SHNYEBN8';
 const ui = uiFor(language);
 const ogLocales = { en: 'en_US', fr: 'fr_FR', es: 'es_ES', ar: 'ar_AR', zh: 'zh_CN', de: 'de_DE' };
