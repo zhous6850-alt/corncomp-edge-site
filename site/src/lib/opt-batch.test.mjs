@@ -23,7 +23,7 @@ test('English white square cardboard food box: title, H1, meta and lid FAQ', () 
   assert.equal(h1(html), 'White Square Cardboard Food Box');
   assert.match(title(html), /White Square Cardboard Food Box/);
   assert.match(description(html), /^White square cardboard food box/);
-  assert.match(description(html), /no separate lid is needed/);
+  assert.match(description(html), /no separate lid needed/);
   const text = mainText(html);
   assert.ok(text.includes(WHITE_SQUARE_FOOD_BOX_FAQ.question));
   assert.ok(text.includes(WHITE_SQUARE_FOOD_BOX_FAQ.answer));

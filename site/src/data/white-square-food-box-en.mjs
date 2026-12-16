@@ -7,7 +7,7 @@ export const WHITE_SQUARE_FOOD_BOX_SLUG = 'white-cardboard-food-box';
 export const WHITE_SQUARE_FOOD_BOX_EN = {
   h1: 'White Square Cardboard Food Box',
   seoTitle: 'White Square Cardboard Food Box, Fold-Top, 4 Sizes | Corncomp',
-  description: 'White square cardboard food box with a fold-top closure: the top flaps lock closed, so no separate lid is needed. Four sizes (CC01PAIL8 to CC01PAIL32), 63–110 mm high.',
+  description: 'White square cardboard food box with fold-top closure: top flaps lock closed, no separate lid needed. Four sizes (CC01PAIL8–CC01PAIL32), 63–110 mm high.',
 };
 
 export const WHITE_SQUARE_FOOD_BOX_FAQ = {
