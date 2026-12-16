@@ -2,6 +2,7 @@
 import { PAPER_FOOD_BOX_SIZE_ROWS, PAPER_FOOD_BOX_SIZE_TEXT } from '../data/paper-food-box-size-table.mjs';
 import { englishInventory, localizedEntry } from '../lib/localization.mjs';
 import { contentText } from '../lib/content-routes.mjs';
+import { whiteSquareFoodBoxCardTitle } from '../data/white-square-food-box-en.mjs';
 const { language = 'en' } = Astro.props;
 const t = PAPER_FOOD_BOX_SIZE_TEXT[language];
 const marks = { k05: '¹', confirm: '²', lw: '³', inferred: '†' };
@@ -9,7 +10,7 @@ const inventory = englishInventory();
 const rows = t ? PAPER_FOOD_BOX_SIZE_ROWS.map((row) => {
   const product = inventory.find((item) => item.type === 'product' && item.slug === row.slug);
   const entry = language === 'en' ? product : localizedEntry(language, product.contentKey);
-  return { ...row, title: contentText(entry.title), route: entry.route };
+  return { ...row, title: contentText(whiteSquareFoodBoxCardTitle(row.slug, language, entry.title)), route: entry.route };
 }) : [];
 ---
 {t && <section class="size-summary" aria-labelledby="size-summary-title">
