@@ -177,7 +177,7 @@
   "What artwork do you need from me?": "需要提供哪些设计稿资料？",
   "Editable vector artwork if available, with fonts or outlined text, colour references and any required marks. We will share the artwork template and print area for your chosen cup before you finalise the file.": "如有可编辑矢量设计稿，请提供文件、字体或已转曲的文字、颜色参考及所需标识。文件定稿前，我们会提供所选杯型的设计模板和印刷区域。",
   "Can I see a proof or sample before production?": "生产前可以查看电子校样或实物样品吗？",
-  "Yes. We agree the review method with you: a digital proof, an existing unprinted sample or a custom printed sample. A digital proof checks layout only. Sample scope, cost and timing are agreed before we proceed.": "可以。我们会与您约定评审方式：电子校样、现有未印刷样品或定制印刷样品。电子校样仅用于核对版式。样品范围、费用和时间均在执行前商定。",
+  "Yes. We agree the review method with you: a digital proof, an existing unprinted sample or a custom printed sample. A digital proof checks layout only. The custom printing sample scope and plate fee are agreed before we proceed.": "可以。我们会与您约定评审方式：电子校样、现有未印刷样品或定制印刷样品。电子校样仅用于核对版式。定制印刷样品的范围和版费均在执行前商定。",
   "Do your certificates cover my printed cups?": "你们的证书是否适用于我的定制印刷纸杯？",
   "Company certificates do not automatically cover every cup, lid or coating. Tell us the items and destination market, and we will confirm which documents apply to your order.": "公司证书并不自动适用于所有纸杯、杯盖或涂层。请告知产品和目标市场，我们会确认哪些文件适用于您的订单。",
   "What should I include in a quote request?": "询价时需要提供哪些信息？",
@@ -251,7 +251,7 @@
   "2. Prepare the artwork": "2. 准备图稿",
   "Send editable vector artwork if available, fonts or outlined text, colour references and required marks. Confirm the selected item’s artwork template, print area, seams and margins before finalising the file. A reference image alone is not a production file.": "如有，请提供可编辑矢量文件、字体或转曲文字、颜色参考和所需标识。定稿前确认具体货号的刀版、印刷区域、接缝与留边。参考图片不能直接视为生产文件。",
   "3. Agree the proof and sample": "3. 确认校稿与样品",
-  "Confirm whether the review uses a digital proof, an existing unprinted sample or a custom printed sample. A digital proof checks layout; it does not verify colour, material performance or fit. Agree sample scope, cost and timing before proceeding.": "约定采用电子校稿、现有未印刷样品还是定制印刷样品。电子稿用于检查排版，不能验证实物颜色、材料性能或扣合。制作前确认样品范围、费用和时间。",
+  "Confirm whether the review uses a digital proof, an existing unprinted sample or a custom printed sample. A digital proof checks layout; it does not verify colour, material performance or fit. Agree the custom printing sample scope and plate fee before proofing.": "约定采用电子校稿、现有未印刷样品还是定制印刷样品。电子稿用于检查排版，不能验证实物颜色、材料性能或扣合。打样前确认定制印刷样品的范围和版费。",
   "4. Approve the order specification": "4. 确认订单规格",
   "Check the artwork revision, item reference, dimensions, materials, accessories, packing, quantity and required documents. Record approval of the agreed files and samples before confirming production terms. Minimum order, price and lead time are confirmed for the items and quantity you choose.": "核对图稿版本、货号、尺寸、材料、配件、包装、数量和所需文件。记录约定文件及样品的确认结果，再确认生产条款。起订量、价格和交期按您所选产品及数量确认。"
 }
