@@ -11,6 +11,7 @@ import { pageAlternates } from '../lib/site-config.mjs';
 import { uiFor } from '../lib/localization.mjs';
 import { resourceContext, resourceText, localizeResourceHtml, localizeResourceSchema } from '../lib/resource-localization.mjs';
 import { applicationContext, applicationText, localizeApplicationHtml, localizeApplicationSchema } from '../lib/application-localization.mjs';
+import { ES_TAKEAWAY_DESCRIPTION, ES_TAKEAWAY_TITLE, applyEsTakeawayCopy, isEsTakeawayRoute } from '../data/takeaway-es-comida-preparada.mjs';
 import { COMPANY_MAPS_URL, COMPANY_POSTAL_ADDRESS } from '../lib/company-location.mjs';
 
 const { title: sourceTitle, description: sourceDescription = '', language: sourceLanguage = 'en', pathname: sourcePath = Astro.url.pathname, bodyClass = '', image = '/media/corncomp-logo.png', structuredData: sourceSchemas, ogType = 'website', headerOverlay = false, noindex = false, organizationCredentials = null } = Astro.props;
@@ -19,12 +20,14 @@ const localApplication = application && application.language !== 'en' ? applicat
 const resource = resourceContext(Astro.url.pathname);
 const language = resource?.language || localApplication?.language || sourceLanguage;
 const pathname = resource?.route || localApplication?.route || sourcePath;
-const title = resource ? resourceText(sourceTitle,language) : localApplication ? applicationText(sourceTitle, language) : sourceTitle;
-const description = resource ? resourceText(sourceDescription,language) : localApplication ? applicationText(sourceDescription, language) : sourceDescription;
+const esTakeaway = isEsTakeawayRoute(Astro.url.pathname);
+const title = esTakeaway ? ES_TAKEAWAY_TITLE : resource ? resourceText(sourceTitle,language) : localApplication ? applicationText(sourceTitle, language) : sourceTitle;
+const description = esTakeaway ? ES_TAKEAWAY_DESCRIPTION : resource ? resourceText(sourceDescription,language) : localApplication ? applicationText(sourceDescription, language) : sourceDescription;
 const retiredRoutes = new Set([...SUPPORTED_LANGUAGES.flatMap(code => [...RETIRED_GUIDE_KEYS].map(key => routeFor(code, key))), ...['resources', 'paper-cup-sizes', 'custom-cup-guide', 'certification-guide'].map(slug => '/design-preview/' + slug + '/')]);
 const pageContent = removeRetiredGuideLinks(await Astro.slots.render('default'), retiredRoutes);
 const resourceContent = resource ? localizeResourceHtml(pageContent,language) : null;
-const applicationContent = localApplication ? localizeApplicationHtml(pageContent, language) : null;
+const translatedApplication = localApplication ? localizeApplicationHtml(pageContent, language) : null;
+const applicationContent = translatedApplication && esTakeaway ? applyEsTakeawayCopy(translatedApplication) : translatedApplication;
 const structuredData = resource ? localizeResourceSchema(sourceSchemas,language,resourceContent.heading) : localApplication ? localizeApplicationSchema(sourceSchemas, language, applicationContent.heading) : sourceSchemas;
 const canonical = canonicalUrl(pathname);
 const socialImage = new URL(image, 'https://corn-comp.com').href;

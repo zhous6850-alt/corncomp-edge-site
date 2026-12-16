@@ -1,5 +1,7 @@
 ---
 const { preview = true, language = 'en' } = Astro.props;
+import { QUALITY_EN } from '../data/quality-factory-en.mjs';
+const englishOnly = language === 'en';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import QualityStatement from './QualityStatement.astro';
 import ResponsiveMedia from '../components/ResponsiveMedia.astro';
@@ -21,10 +23,10 @@ const schema = approved ? qualityPageSchema() : [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://corn-comp.com/' }, { '@type': 'ListItem', position: 2, name: 'Quality & certifications', item: 'https://corn-comp.com/quality/' }] },
 ];
 ---
-<BaseLayout title={preview ? 'Quality & Certifications - Design Preview | Corncomp' : approved ? QUALITY_DOCUMENT_TITLE : 'Quality & Certificates: ISO 9001, BRCGS, FSC, BPI | Corncomp'} description={approved ? QUALITY_META_DESCRIPTION : 'Corncomp company certificates: ISO 9001:2015, BRCGS Packaging Materials and FSC Chain of Custody, plus BPI for listed printed paper straws. Check scopes.'} pathname="/quality/" bodyClass="architecture-site" structuredData={schema} image={records[0].image.src} organizationCredentials={approved ? QUALITY_CREDENTIALS : undefined}>
+<BaseLayout title={preview ? 'Quality & Certifications - Design Preview | Corncomp' : approved ? (englishOnly ? QUALITY_EN.title : QUALITY_DOCUMENT_TITLE) : 'Quality & Certificates: ISO 9001, BRCGS, FSC, BPI | Corncomp'} description={approved ? (englishOnly ? QUALITY_EN.description : QUALITY_META_DESCRIPTION) : 'Corncomp company certificates: ISO 9001:2015, BRCGS Packaging Materials and FSC Chain of Custody, plus BPI for listed printed paper straws. Check scopes.'} pathname="/quality/" bodyClass="architecture-site" structuredData={schema} image={records[0].image.src} organizationCredentials={approved ? QUALITY_CREDENTIALS : undefined}>
   {preview && <div class="preview-note">DESIGN PREVIEW · 质量与认证页 · 正式站未修改</div>}
   <div class="quality-preview">
-    {approved && <QualityStatement records={records} supplierDocuments={supplierDocuments} enquiry={enquiry} />}
+    {approved && <QualityStatement records={records} supplierDocuments={supplierDocuments} enquiry={enquiry} englishFacts={englishOnly} />}
     {!approved && <>
     <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Quality & certifications</span></nav>
     <header class="quality-hero">

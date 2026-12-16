@@ -666,7 +666,7 @@ test('the Quality page uses lazy decorative cards and omits unassigned media', a
 
 test('the English quality page publishes approved certificate facts, verification links and FAQ schema', async () => {
   const html = await readBuiltRoute('/quality/');
-  assert.match(html, /<title>BRCGS, FSC, ISO 9001 and BPI Certificates \| Corncomp<\/title>/);
+  assert.match(html, /<title>Quality &amp; Certificates: ISO 9001, BRCGS, FSC, BPI \| Corncomp<\/title>/);
   assert.equal(visibleH1(html), 'Certificates held by Ningbo Corncomp Tech Co., Ltd.');
   assert.match(html, /paper flexography printing was outsourced/);
   assert.match(html, /Ningbo CornComp Tech Co\., Ltd\./);

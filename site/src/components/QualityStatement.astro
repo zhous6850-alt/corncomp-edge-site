@@ -2,7 +2,8 @@
 import ResponsiveMedia from './ResponsiveMedia.astro';
 import { QUALITY_CERTIFICATES, QUALITY_FAQS, QUALITY_H1 } from '../data/quality-statement.mjs';
 
-const { records, supplierDocuments, enquiry } = Astro.props;
+import { QUALITY_EN } from '../data/quality-factory-en.mjs';
+const { records, supplierDocuments, enquiry, englishFacts = false } = Astro.props;
 const imageFor = new Map(records.map((record) => [record.key, record]));
 const ordered = QUALITY_CERTIFICATES.map((certificate) => ({ ...certificate, image: imageFor.get(certificate.key) }));
 const otherDocumentNotes = [
@@ -19,6 +20,10 @@ const otherDocumentNotes = [
     <p>Dates below are those printed on the displayed documents. Confirm current validity in the official directory, and confirm that the exact item, construction and intended use fall inside the stated scope, before relying on a claim.</p>
   </div>
 </header>
+{englishFacts && <aside class="certificate-facts" aria-label="Certificate facts at a glance">
+  <dl>{QUALITY_EN.facts.map((fact) => <div><dt>{fact.term}</dt><dd>{fact.text}</dd></div>)}</dl>
+  <p>{QUALITY_EN.note}</p>
+</aside>}
 <aside class="name-note">
   <p><strong>Name spelling:</strong> This website and the ISO, BRCGS and FSC certificates use <strong>Ningbo Corncomp Tech Co., Ltd.</strong> The BPI certificate and the <a href="https://products.bpiworld.org/companies/ningbo-corncomp-tech-co-ltd">BPI product catalog</a> use <strong>Ningbo CornComp Tech Co., Ltd.</strong> (capital C in “Comp”). These refer to the same company. When you verify a record, try both spellings if a search does not return a result.</p>
 </aside>
@@ -99,6 +104,12 @@ const otherDocumentNotes = [
 </section>
 
 <style>
+  .certificate-facts { margin: 0 0 24px; padding: 22px 26px; border: 1px solid var(--line); background: #f7f9f4; }
+  .certificate-facts dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 28px; margin: 0 0 12px; }
+  .certificate-facts dt { font-weight: 700; margin-bottom: 3px; }
+  .certificate-facts dd { margin: 0; color: var(--muted, #617065); line-height: 1.6; }
+  .certificate-facts p { margin: 0; font-size: 14px; line-height: 1.6; }
+  @media (max-width: 700px) { .certificate-facts dl { grid-template-columns: 1fr; } }
   .statement-hero { display: block; padding-bottom: 12px; }
   .statement-hero h1 { max-width: 18em; font-size: clamp(34px, 4vw, 52px); letter-spacing: -.04em; line-height: 1.12; margin: 0 0 22px; }
   h2 { font-size: clamp(28px, 3vw, 40px); letter-spacing: -.03em; line-height: 1.15; margin: 0 0 16px; }

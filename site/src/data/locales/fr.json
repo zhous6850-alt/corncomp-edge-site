@@ -2063,7 +2063,7 @@
     "architecture:products/bagasse": {
       "route": "/fr/products/bagasse/",
       "title": "Vaisselle en bagasse",
-      "description": "Vaisselle en bagasse。 Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
+      "description": "Vaisselle en bagasse. Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "intro": "Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "sections": [
         {
@@ -2085,7 +2085,7 @@
     "architecture:products/food-boxes-containers/paper-trays": {
       "route": "/fr/products/food-boxes-containers/paper-trays/",
       "title": "Barquettes en papier",
-      "description": "Barquettes en papier。 Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
+      "description": "Barquettes en papier. Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "intro": "Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "sections": [
         {
@@ -2107,7 +2107,7 @@
     "architecture:products/food-boxes-containers/square-food-boxes": {
       "route": "/fr/products/food-boxes-containers/square-food-boxes/",
       "title": "Boîtes alimentaires carrées",
-      "description": "Boîtes alimentaires carrées。 Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
+      "description": "Boîtes alimentaires carrées. Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "intro": "Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "sections": [
         {
@@ -2129,7 +2129,7 @@
     "architecture:products/food-boxes-containers/round-food-boxes": {
       "route": "/fr/products/food-boxes-containers/round-food-boxes/",
       "title": "Boîtes à fond rond",
-      "description": "Boîtes à fond rond。 Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
+      "description": "Boîtes à fond rond. Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "intro": "Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "sections": [
         {
@@ -2151,7 +2151,7 @@
     "architecture:products/food-boxes-containers/menu-boxes": {
       "route": "/fr/products/food-boxes-containers/menu-boxes/",
       "title": "Boîtes repas",
-      "description": "Boîtes repas。 Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
+      "description": "Boîtes repas. Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "intro": "Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "sections": [
         {
@@ -2173,7 +2173,7 @@
     "architecture:products/foodservice-supplies/paper-bags": {
       "route": "/fr/products/foodservice-supplies/paper-bags/",
       "title": "Sacs en papier",
-      "description": "Sacs en papier。 Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
+      "description": "Sacs en papier. Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "intro": "Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "sections": [
         {
@@ -2195,7 +2195,7 @@
     "architecture:products/foodservice-supplies/compostable-waste-bags": {
       "route": "/fr/products/foodservice-supplies/compostable-waste-bags/",
       "title": "Sacs à déchets compostables",
-      "description": "Sacs à déchets compostables。 Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
+      "description": "Sacs à déchets compostables. Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "intro": "Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "sections": [
         {
@@ -2217,7 +2217,7 @@
     "architecture:products/bagasse/bagasse-plates": {
       "route": "/fr/products/bagasse/bagasse-plates/",
       "title": "Assiettes rondes et compartimentées en bagasse",
-      "description": "Assiettes rondes et compartimentées en bagasse。 Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
+      "description": "Assiettes rondes et compartimentées en bagasse. Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "intro": "Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "sections": [
         {
@@ -2239,7 +2239,7 @@
     "architecture:products/bagasse/bagasse-bowls": {
       "route": "/fr/products/bagasse/bagasse-bowls/",
       "title": "Bols en bagasse",
-      "description": "Bols en bagasse。 Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
+      "description": "Bols en bagasse. Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "intro": "Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "sections": [
         {
@@ -2261,7 +2261,7 @@
     "architecture:products/bagasse/bagasse-trays": {
       "route": "/fr/products/bagasse/bagasse-trays/",
       "title": "Plateaux et assiettes carrées en bagasse",
-      "description": "Plateaux et assiettes carrées en bagasse。 Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
+      "description": "Plateaux et assiettes carrées en bagasse. Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "intro": "Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "sections": [
         {
@@ -2283,7 +2283,7 @@
     "architecture:products/bagasse/bagasse-clamshells": {
       "route": "/fr/products/bagasse/bagasse-clamshells/",
       "title": "Boîtes à charnière en bagasse",
-      "description": "Boîtes à charnière en bagasse。 Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
+      "description": "Boîtes à charnière en bagasse. Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "intro": "Consultez les modèles, références et dimensions du catalogue et demandez un devis pour votre sélection.",
       "sections": [
         {
