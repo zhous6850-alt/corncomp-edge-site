@@ -2071,7 +2071,7 @@
     "architecture:products/bagasse": {
       "route": "/es/products/bagasse/",
       "title": "Vajilla de bagazo",
-      "description": "Vajilla de bagazo。 Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
+      "description": "Vajilla de bagazo. Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "intro": "Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "sections": [
         {
@@ -2093,7 +2093,7 @@
     "architecture:products/food-boxes-containers/paper-trays": {
       "route": "/es/products/food-boxes-containers/paper-trays/",
       "title": "Bandejas de papel",
-      "description": "Bandejas de papel。 Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
+      "description": "Bandejas de papel. Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "intro": "Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "sections": [
         {
@@ -2115,7 +2115,7 @@
     "architecture:products/food-boxes-containers/square-food-boxes": {
       "route": "/es/products/food-boxes-containers/square-food-boxes/",
       "title": "Cajas cuadradas para alimentos",
-      "description": "Cajas cuadradas para alimentos。 Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
+      "description": "Cajas cuadradas para alimentos. Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "intro": "Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "sections": [
         {
@@ -2137,7 +2137,7 @@
     "architecture:products/food-boxes-containers/round-food-boxes": {
       "route": "/es/products/food-boxes-containers/round-food-boxes/",
       "title": "Cajas de base redonda",
-      "description": "Cajas de base redonda。 Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
+      "description": "Cajas de base redonda. Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "intro": "Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "sections": [
         {
@@ -2159,7 +2159,7 @@
     "architecture:products/food-boxes-containers/menu-boxes": {
       "route": "/es/products/food-boxes-containers/menu-boxes/",
       "title": "Cajas de comida",
-      "description": "Cajas de comida。 Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
+      "description": "Cajas de comida. Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "intro": "Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "sections": [
         {
@@ -2181,7 +2181,7 @@
     "architecture:products/foodservice-supplies/paper-bags": {
       "route": "/es/products/foodservice-supplies/paper-bags/",
       "title": "Bolsas de papel",
-      "description": "Bolsas de papel。 Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
+      "description": "Bolsas de papel. Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "intro": "Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "sections": [
         {
@@ -2203,7 +2203,7 @@
     "architecture:products/foodservice-supplies/compostable-waste-bags": {
       "route": "/es/products/foodservice-supplies/compostable-waste-bags/",
       "title": "Bolsas de residuos compostables",
-      "description": "Bolsas de residuos compostables。 Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
+      "description": "Bolsas de residuos compostables. Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "intro": "Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "sections": [
         {
@@ -2225,7 +2225,7 @@
     "architecture:products/bagasse/bagasse-plates": {
       "route": "/es/products/bagasse/bagasse-plates/",
       "title": "Platos redondos y compartimentados de bagazo",
-      "description": "Platos redondos y compartimentados de bagazo。 Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
+      "description": "Platos redondos y compartimentados de bagazo. Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "intro": "Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "sections": [
         {
@@ -2247,7 +2247,7 @@
     "architecture:products/bagasse/bagasse-bowls": {
       "route": "/es/products/bagasse/bagasse-bowls/",
       "title": "Cuencos de bagazo",
-      "description": "Cuencos de bagazo。 Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
+      "description": "Cuencos de bagazo. Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "intro": "Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "sections": [
         {
@@ -2269,7 +2269,7 @@
     "architecture:products/bagasse/bagasse-trays": {
       "route": "/es/products/bagasse/bagasse-trays/",
       "title": "Bandejas y platos cuadrados de bagazo",
-      "description": "Bandejas y platos cuadrados de bagazo。 Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
+      "description": "Bandejas y platos cuadrados de bagazo. Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "intro": "Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "sections": [
         {
@@ -2291,7 +2291,7 @@
     "architecture:products/bagasse/bagasse-clamshells": {
       "route": "/es/products/bagasse/bagasse-clamshells/",
       "title": "Cajas abatibles de bagazo",
-      "description": "Cajas abatibles de bagazo。 Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
+      "description": "Cajas abatibles de bagazo. Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "intro": "Consulte los modelos, referencias y dimensiones del catálogo y solicite presupuesto para su selección.",
       "sections": [
         {
