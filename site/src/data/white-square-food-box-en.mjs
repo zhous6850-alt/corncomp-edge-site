@@ -34,3 +34,9 @@ export function whiteSquareFoodBoxFaqSchema(product, language, route) {
     mainEntity: [{ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } }],
   };
 }
+
+// English-only display name for cards, related-product cards, the paper food box size table and category
+// ItemList entries that link to the white square food box. Matches the product page H1 and breadcrumb.
+// Other languages and other products keep their catalogue titles.
+export const whiteSquareFoodBoxCardTitle = (slug, language, title) =>
+  language === 'en' && slug === WHITE_SQUARE_FOOD_BOX_SLUG ? WHITE_SQUARE_FOOD_BOX_EN.h1 : title;

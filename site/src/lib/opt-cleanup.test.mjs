@@ -26,8 +26,8 @@ test('English white box breadcrumb ends with the H1 on the page and in Breadcrum
     const other = page(routeFor(language, 'product:white-cardboard-food-box'));
     assert.doesNotMatch(other, /White Square Cardboard Food Box/, language);
   }
-  // Cards on the English category page keep the catalogue name.
-  assert.match(page('/products/food-boxes-containers/square-food-boxes/'), />White Cardboard Box</);
+  // Superseded by small-fixes (2026-12-16): English category cards now use the product page name.
+  assert.match(page('/products/food-boxes-containers/square-food-boxes/'), />White Square Cardboard Food Box</);
 });
 
 test('English white box Product schema and /quality/ WebPage schema descriptions match the live meta description', () => {

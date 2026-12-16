@@ -119,6 +119,7 @@ test('German custom packaging hub gives bowl and Dönerbox MOQ as product-specif
   assert.match(hub, /Für Salatschalen und Dönerboxen beträgt die Mindestbestellmenge 30 000 Stück pro Artikel bzw\. 50 000 Stück pro Artikel bei individuellem Druck; die Lieferzeit beträgt etwa 30 Tage nach Auftragsbestätigung\. Für andere Artikel gelten die Angaben im Angebot\./);
   assert.doesNotMatch(hub, /Mindestmenge, Preis und Lieferzeit sind auftragsbezogen\./);
   assert.doesNotMatch(hub, /to-go|Burrito-Halter/);
-  assert.match(mainText(page('/de/custom-packaging/custom-paper-straws/')), /Mindestmenge, Preis und Lieferzeit sind auftragsbezogen\./);
+  // Superseded by small-fixes (2026-12-16): the German straw page now uses the neutral MOQ wording.
+  assert.match(mainText(page('/de/custom-packaging/custom-paper-straws/')), /Mindestmenge, Preis und Lieferzeit werden auftragsbezogen bestätigt; maßgeblich sind die Angaben in Ihrem Angebot\./);
   assert.doesNotMatch(mainText(page('/custom-packaging/')), /Salatschalen und Dönerboxen beträgt/);
 });
