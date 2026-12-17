@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BlogArticle from './BlogArticle.astro';
+import englishBody from '../data/manufacturer-checklist.html?raw';
+import { checklistArticle, checklistCopy, checklistSchema } from '../lib/manufacturer-checklist.mjs';
+import { blogLabelsFor, routeFor } from '../lib/localization.mjs';
+import { resourceUrl } from '../lib/resource-localization.mjs';
+const { language = 'en' } = Astro.props;
+const bodies = import.meta.glob('../data/manufacturer-checklist/*.html', { query: '?raw', import: 'default', eager: true });
+const article = checklistArticle(language);
+const copy = checklistCopy(language);
+const sourceBody = language === 'en' ? englishBody : bodies[`../data/manufacturer-checklist/${language}.html`];
+const bodyHtml = sourceBody.replace(/\bhref="([^"]+)"/g, (attribute, url) => `href="${/^(#|mailto:|tel:)/.test(url) ? url : resourceUrl(url, language)}"`);
+const schema = checklistSchema(language, bodyHtml);
+schema.find(node => node['@type'] === 'BreadcrumbList').itemListElement[0].item = 'https://corn-comp.com' + routeFor(language, 'home');
+const labels = { ...blogLabelsFor(language), insight: copy.insight };
+const published = new Intl.DateTimeFormat(language === 'zh' ? 'zh-CN' : language, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(new Date(article.datePublished + 'T00:00:00Z'));
+---
+<BaseLayout title={article.seo.title} description={article.seo.description} language={language} pathname={article.route} image={article.featuredMedia.localPath} structuredData={schema} ogType="article" bodyClass="architecture-site">
+  <BlogArticle source={article} entry={article} bodyHtml={`<p>${copy.published} <time datetime="${article.datePublished}">${published}</time></p>${bodyHtml}`} language={language} breadcrumbs={[[copy.home, routeFor(language, 'home')], [copy.blog, language === 'en' ? '/blog/' : `/${language}/blog/`], [article.seo.title, article.route]]} relatedPosts={[]} labels={labels} />
+</BaseLayout>

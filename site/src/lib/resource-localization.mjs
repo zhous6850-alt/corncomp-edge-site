@@ -1,3 +1,4 @@
+import { checklistLanguage, checklistRoute, checklistCopy } from './manufacturer-checklist.mjs';
 import { parseFragment, serialize } from 'parse5';
 import { contentText } from './content-routes.mjs';
 import { localizedEntry, routeFor, contentKeyFromRoute, normalizeLocalizedRoute } from './localization.mjs';
@@ -18,6 +19,8 @@ const dictionaries = {fr,es,ar,zh,de};
 const normalize = value => contentText(value).trim().replace(/\s+/g,' ');
 const translations = Object.fromEntries(Object.entries(dictionaries).map(([language,dictionary])=>[language,new Map(Object.entries({...CUSTOM_TRANSLATIONS[language],...FACTORY_TRANSLATIONS[language],...FAQ_TRANSLATIONS[language],...dictionary,...ABOUT_TRANSLATIONS[language],...QUALITY_TRANSLATIONS[language]}).map(([source,target])=>[normalize(source),target]))]));
 export function resourceText(value, language) {
+  if (normalize(value) === 'Sourcing') return checklistCopy(language).sourcing;
+  if (normalize(value) === checklistCopy('en').seoTitle) return checklistCopy(language).seoTitle;
   return translations[language]?.get(normalize(value)) || value;
 }
 const contexts = new Map(Object.keys(dictionaries).flatMap(language=>[
@@ -30,7 +33,8 @@ export function resourceUrl(value, language) {
   const url = new URL(value,'https://corn-comp.com');
   if(url.origin !== 'https://corn-comp.com') return value;
   const key = contentKeyFromRoute(url.pathname);
-  if (isFaqRoute(url.pathname)) url.pathname=faqRoute(language);
+  if (checklistLanguage(url.pathname)) url.pathname=checklistRoute(language);
+  else if (isFaqRoute(url.pathname)) url.pathname=faqRoute(language);
   else if (url.pathname === '/blog/') url.pathname='/'+language+'/blog/';
   else if(key) url.pathname=routeFor(language,key) || url.pathname;
   for(const name of ['source']) {

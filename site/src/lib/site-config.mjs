@@ -1,3 +1,4 @@
+import { checklistLanguage, checklistAlternates } from './manufacturer-checklist.mjs';
 import { faqAlternates, isFaqRoute, faqRoute } from './faq-routes.mjs';
 import { alternateGroup, contentKeyFromRoute, normalizeLocalizedRoute, routeFor } from './localization.mjs';
 import { applicationContext, applicationRoute } from './application-localization.mjs';
@@ -72,6 +73,7 @@ export function navigationFor(language = 'en') {
 }
 
 export function pageAlternates(pathname) {
+  if (checklistLanguage(pathname)) return checklistAlternates;
   if (isFaqRoute(pathname)) return faqAlternates;
   const application = applicationContext(pathname);
   if (application) return ['en', 'fr', 'es', 'ar', 'zh', 'de'].map((language) => ({ language, route: applicationRoute(language, application.scene) }));

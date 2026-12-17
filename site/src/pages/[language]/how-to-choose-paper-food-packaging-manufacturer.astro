@@ -1,0 +1,9 @@
+---
+import ManufacturerChecklistPage from '../../components/ManufacturerChecklistPage.astro';
+import { checklistLanguages } from '../../lib/manufacturer-checklist.mjs';
+export function getStaticPaths() {
+  return checklistLanguages.filter(language => language !== 'en').map(language => ({ params: { language }, props: { language } }));
+}
+const { language } = Astro.props;
+---
+<ManufacturerChecklistPage language={language} />

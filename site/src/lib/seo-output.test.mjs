@@ -68,7 +68,7 @@ test('sitemap includes localized archives and excludes retired commerce pages', 
   assert.equal(await readFile(new URL('../../dist/sitemap.xml', import.meta.url), 'utf8'), xml, 'built sitemap matches canonical inventory');
   const locations = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
   const expectedRoutes = [
-    '/how-to-choose-paper-food-packaging-manufacturer/',
+    ...['en', 'fr', 'es', 'ar', 'zh', 'de'].map(language => (language === 'en' ? '' : '/' + language) + '/how-to-choose-paper-food-packaging-manufacturer/'),
     ...allLocalizedEntries().map(({ route }) => normalizeLocalizedRoute(route)),
     '/blog/', '/fr/blog/', '/es/blog/', '/ar/blog/', '/zh/blog/', '/de/blog/',
     '/applications/supermarket-packaging/',

@@ -1,4 +1,5 @@
 ---
+import { checklistLanguage, checklistRoute } from '../lib/manufacturer-checklist.mjs';
 import {faqRoute,isFaqRoute} from '../lib/faq-routes.mjs';
 import homeImages from '../data/home-images.json';
 import { navigationFor } from '../lib/site-config.mjs';
@@ -12,7 +13,7 @@ const ui = uiFor(language);
 const languages = [['en', 'English'], ['fr', 'Français'], ['es', 'Español'], ['ar', 'العربية'], ['zh', '简体中文'], ['de', 'Deutsch']];
 const currentContentKey = contentKeyFromRoute(Astro.url.pathname);
 const currentApplication = applicationContext(Astro.url.pathname);
-const languageRoute = (code) => isFaqRoute(Astro.url.pathname) ? faqRoute(code) : currentApplication
+const languageRoute = (code) => checklistLanguage(Astro.url.pathname) ? checklistRoute(code) : isFaqRoute(Astro.url.pathname) ? faqRoute(code) : currentApplication
   ? applicationRoute(code, currentApplication.scene)
   : currentContentKey
   ? routeFor(code, currentContentKey)

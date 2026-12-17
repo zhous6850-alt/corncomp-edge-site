@@ -4,6 +4,7 @@ import SaladBowlComparison from './SaladBowlComparison.astro';
 import PaperCupComparison from './PaperCupComparison.astro';
 import SoupCupComparison from './SoupCupComparison.astro';
 import SaladBowlGerman from './SaladBowlGerman.astro';
+import { checklistArticle } from '../lib/manufacturer-checklist.mjs';
 import { SALAD_DE, SALAD_BOX_ROUTE, SALAD_BOX_LINK_TEXT } from '../data/salad-bowl-de.mjs';
 import { englishInventory, localizedEntry, routeFor, uiFor } from '../lib/localization.mjs';
 import { contentText } from '../lib/content-routes.mjs';
@@ -42,7 +43,7 @@ const siblings = Object.keys(CATEGORY_PREVIEWS).filter((slug) => slug !== catego
   {category === 'salad-bowls' && !deSalad && <SaladBowlComparison language={language} page={page} />}
   {category === 'paper-cups' && <PaperCupComparison language={language} page={page} />}
   {category === 'soup-cups' && <SoupCupComparison language={language} page={page} />}
-  {category === 'salad-bowls' && language === 'en' && <p><a href="/how-to-choose-paper-food-packaging-manufacturer/">Prepare your bowl enquiry with our manufacturer, RFQ and sample checklist.</a></p>}
+  {category === 'salad-bowls' && <p><a href={checklistArticle(language).route}>{checklistArticle(language).seo.title}</a></p>}
   <section id="ordering" class="ordering"><div class="ordering-lead"><p class="eyebrow">{t.ordering}</p><h2>{t.orderTitle}</h2><p>{t.orderIntro}</p><a href={quote}>{ui.requestQuote}<span>↗</span></a></div><div class="ordering-steps">{[1,2,3].map((n) => <article><span>0{n}</span><div><h3>{t[`step${n}`]}</h3><p>{t[`step${n}Text`]}</p></div></article>)}<details><summary>{t.confirm}</summary><p>{deSalad ? SALAD_DE.orderTerms : t.terms}</p></details></div></section>
   <nav class="sibling-links" aria-label={t.more}><span>{t.more}</span>{siblings.map((sibling) => <a href={sibling.route}>{contentText(sibling.title)} ↗</a>)}</nav>
 </div>
