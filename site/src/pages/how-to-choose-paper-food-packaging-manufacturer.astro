@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BlogArticle from '../components/BlogArticle.astro';
+import article from '../data/manufacturer-checklist.json';
+import schema from '../data/manufacturer-checklist-schema.json';
+import bodyHtml from '../data/manufacturer-checklist.html?raw';
+const labels = { breadcrumbs: 'Breadcrumb', insight: 'Buyer checklist', contents: 'On this page', related: 'Related articles' };
+---
+<BaseLayout title={article.seo.title} description={article.seo.description} pathname={article.route} image={article.featuredMedia.localPath} structuredData={schema} ogType="article" bodyClass="architecture-site">
+  <BlogArticle source={article} entry={article} bodyHtml={`<p>Published <time datetime="${article.datePublished}">17 December 2026</time></p>${bodyHtml}`} language="en" breadcrumbs={[["Home", "/"], ["Blog", "/blog/"], [article.seo.title, article.route]]} relatedPosts={[]} labels={labels} />
+</BaseLayout>

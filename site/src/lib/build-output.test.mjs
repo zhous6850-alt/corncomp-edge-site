@@ -500,7 +500,7 @@ test('all legacy blog records remain discoverable through the five featured arch
   assert.equal(allLocalizedEntries().filter(({contentKey})=>contentKey.startsWith('post:')).length,36);
   for(const language of SUPPORTED_LANGUAGES){
     const html=await readBuiltRoute(language==='en'?'/blog/':'/'+language+'/blog/');
-    assert.equal((html.match(/class="story"/g)||[]).length,posts.length);
+    assert.equal((html.match(/class="story"/g)||[]).length,posts.length + (language === 'en' ? 1 : 0));
     for(const post of posts)assert.ok(html.includes('href="'+routeFor(language,post.contentKey)+'"'));
     assert.match(html,/data-filter="Materials"/);
   }

@@ -1,3 +1,4 @@
+import manufacturerChecklist from '../data/manufacturer-checklist.json' with { type: 'json' };
 import {faqAlternates} from '../lib/faq-routes.mjs';
 import { canonicalUrl } from '../lib/routes.mjs';
 import { allLocalizedEntries, normalizeLocalizedRoute } from '../lib/localization.mjs';
@@ -6,6 +7,7 @@ import { blogArchives } from '../lib/site-config.mjs';
 export const prerender = true;
 
 const routes = [
+  manufacturerChecklist.route,
   ...allLocalizedEntries().map(({ route }) => normalizeLocalizedRoute(route)),
   ...blogArchives.map(({ route }) => route),
   '/applications/supermarket-packaging/',

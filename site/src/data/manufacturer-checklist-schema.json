@@ -1,0 +1,103 @@
+[
+  {
+    "@type": "Article",
+    "@id": "https://corn-comp.com/how-to-choose-paper-food-packaging-manufacturer/#article",
+    "headline": "How to Choose and Verify a Paper Food Packaging Manufacturer: An RFQ and Sample Checklist for Importers",
+    "name": "How to Choose a Paper Food Packaging Manufacturer",
+    "description": "Importer checklist for choosing a paper food packaging manufacturer: what to put in an RFQ, how to evaluate samples and which documents to verify.",
+    "inLanguage": "en",
+    "mainEntityOfPage": "https://corn-comp.com/how-to-choose-paper-food-packaging-manufacturer/",
+    "author": {
+      "@type": "Organization",
+      "@id": "https://corn-comp.com/#organization",
+      "name": "Corncomp",
+      "url": "https://corn-comp.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://corn-comp.com/#organization",
+      "name": "Corncomp",
+      "url": "https://corn-comp.com/"
+    },
+    "datePublished": "2026-12-17",
+    "dateModified": "2026-12-17",
+    "image": "https://corn-comp.com/media/wp/293-facility-photo-new.webp"
+  },
+  {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://corn-comp.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://corn-comp.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How to Choose a Paper Food Packaging Manufacturer",
+        "item": "https://corn-comp.com/how-to-choose-paper-food-packaging-manufacturer/"
+      }
+    ]
+  },
+  {
+    "@type": "FAQPage",
+    "@id": "https://corn-comp.com/how-to-choose-paper-food-packaging-manufacturer/#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What information should I include in a paper food packaging RFQ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Include the product type and item reference, size, material and finish, coating, lid, intended food and temperature, printing artwork if custom, quantity, packing, destination and required documents."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are samples free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Corncomp samples are free of charge, up to one sleeve per item, but the buyer pays the international courier. Custom-printed samples require a plate fee. Samples usually ship the same day, and delivery time depends on the destination."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the minimum order quantity?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Corncomp bowls and Dönerbox, the MOQ is 30,000 pieces per model, or 50,000 per model for custom printing. For other products, the MOQ is confirmed in the quotation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does production take?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For Corncomp bowls and Dönerbox, production takes about 30 days after order confirmation. For other products, the lead time is confirmed in the quotation. Shipping time is additional."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where are Corncomp products manufactured?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Corncomp operates its own factories in Ningbo, China, and Cambodia. Confirm the proposed manufacturing site for your order with the supplier."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which certificates does Corncomp hold?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ningbo Corncomp Tech Co., Ltd. holds ISO 9001:2015 certification covering the Ningbo site only, BRCGS Packaging Materials certification, FSC Chain of Custody certification, and BPI certification for printed paper straws up to 352 g/m². Their scopes differ and do not certify every product. Ask which documents cover your exact item."
+        }
+      }
+    ]
+  }
+]

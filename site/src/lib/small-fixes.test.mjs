@@ -54,7 +54,7 @@ test('English cards, related products, size table and ItemList name the white sq
   assert.match(page('/products/food-boxes-containers/paper-food-boxes/'), new RegExp(`<th scope="row"[^>]*><a href="${white}"[^>]*>White Square Cardboard Food Box</a></th>`));
   // No built page still labels the white square food box with the old name.
   // Only the product page itself still carries the catalogue name, in its image alt texts and evidence caption.
-  for (const file of htmlFiles()) if (relative(dist, file) !== white.slice(1) + 'index.html') assert.doesNotMatch(readFileSync(file, 'utf8'), OLD, relative(dist, file));
+  for (const file of htmlFiles()) if (relative(dist, file).replaceAll('\\', '/') !== white.slice(1) + 'index.html') assert.doesNotMatch(readFileSync(file, 'utf8'), OLD, relative(dist, file));
   // Unrelated products keep their names.
   assert.match(page('/products/food-boxes-containers/square-food-boxes/'), /White Cardboard Box-pp Handle/);
   // The product page keeps its image alt and evidence caption (not a card label), and other languages are unchanged.

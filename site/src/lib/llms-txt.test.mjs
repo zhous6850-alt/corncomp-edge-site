@@ -5,7 +5,7 @@ import { allLocalizedEntries, normalizeLocalizedRoute } from './localization.mjs
 import { blogArchives } from './site-config.mjs';
 import { canonicalUrl } from './routes.mjs';
 
-const source = await readFile(new URL('../../public/llms.txt', import.meta.url), 'utf8');
+const source = await readFile(new URL('../../public/llms.txt', import.meta.url), 'utf8').then(text => text.replaceAll('\r\n', '\n'));
 
 function listedUrls(text) {
   return [...text.matchAll(/\]\((https:\/\/[^)\s]+)\)/g)].map((match) => match[1]);
